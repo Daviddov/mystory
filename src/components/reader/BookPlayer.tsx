@@ -68,6 +68,7 @@ import {
 import { routes } from "@/lib/routes";
 import { applyTheme } from "@/lib/theme";
 import type { PublicBook } from "@/lib/public-book";
+import { LANGUAGES, LANGUAGE_CODES as LANGUAGE_LIST } from "@/lib/languages";
 import { bookLanguage, bookVersions, pageVersion, textDirection, type BookLanguage } from "@/lib/types";
 import { EndScreen } from "./EndScreen";
 import { ReaderSettings } from "./ReaderSettings";
@@ -264,7 +265,9 @@ function usePageHidden(): boolean {
 }
 
 /** Short label of the language switch: the language it switches to. */
-const LANGUAGE_CODES: Record<BookLanguage, string> = { he: "עב", en: "EN", ar: "عر" };
+const LANGUAGE_CODES: Record<BookLanguage, string> = Object.fromEntries(
+  LANGUAGE_LIST.map((code) => [code, LANGUAGES[code].switchLabel]),
+) as Record<BookLanguage, string>;
 
 const subscribeNever = () => () => {};
 

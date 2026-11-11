@@ -134,7 +134,10 @@ Pitfalls seen: a stale audio is returned when AI Studio silently ignores a Run (
 the receiver tab can stop answering (getFile retries); two receivers on one port serve the wrong folder; `Failed to generate` = quota, stop.
 The Download button also saves a "Generated Audio ... .wav" to the browser's Downloads when clicked by hand.
 
-### A second language (English text + English narration next to the Hebrew)
+### A further language (English, Arabic, ...) next to the Hebrew
+
+A new language is one entry in `src/lib/languages.ts` (name, direction, switch label, AI Studio narration style); `add-translation.ts --prepare`
+prints that style, to paste into `setStyle(...)`. Spoken dialects (e.g. Palestinian Arabic) go in the text and in `narrationStyle`, the code stays `ar`.
 
 Write `scripts/originals/translations/<slug>.en.json` (`{language, title, summary, pages: [one text per page]}`), then
 `npx tsx scripts/add-translation.ts <file> --prepare <dir>` stores the text (the reader gets an EN/עב switch) and writes

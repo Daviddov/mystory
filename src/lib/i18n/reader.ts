@@ -5,12 +5,13 @@
  * it is shown in the book's own language.
  */
 import type { CreditLine } from "../credits";
+import { LANGUAGES, LANGUAGE_CODES } from "../languages";
 import type { BookLanguage } from "../types";
 import { defineMessages } from "./define";
 import type { Locale } from "./locale";
 
-const LANGUAGE_IN_HE: Record<BookLanguage, string> = { he: "עברית", en: "אנגלית", ar: "ערבית" };
-const LANGUAGE_IN_EN: Record<BookLanguage, string> = { he: "Hebrew", en: "English", ar: "Arabic" };
+const LANGUAGE_IN_HE = Object.fromEntries(LANGUAGE_CODES.map((code) => [code, LANGUAGES[code].nameHe])) as Record<BookLanguage, string>;
+const LANGUAGE_IN_EN = Object.fromEntries(LANGUAGE_CODES.map((code) => [code, LANGUAGES[code].nameEn])) as Record<BookLanguage, string>;
 
 export const READER_MESSAGES = defineMessages(
   {

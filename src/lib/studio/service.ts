@@ -14,7 +14,21 @@ import type { MediaStore } from "../media/types";
 import { bookMediaPath, bookMediaPrefix, contentTypeForPath, isValidMediaPath } from "../media/url";
 import { assertOwnerCanAddBook, BookCapError } from "../owner-books";
 import { NotFoundError, type BookPatch, type Repository } from "../repo/types";
-import { IdSchema, type Book, type BookStatus, type BookWithPages, type Page, type User } from "../types";
+import {
+  bookLanguage,
+  IdSchema,
+  pageVersion,
+  withBookVersion,
+  withPageVersion,
+  type Book,
+  type BookLanguage,
+  type BookStatus,
+  type BookTranslation,
+  type BookWithPages,
+  type Page,
+  type PageTranslation,
+  type User,
+} from "../types";
 import {
   AUDIO_MAX_BYTES,
   IMAGE_MAX_BYTES,
@@ -25,6 +39,7 @@ import {
   type CreateBookInput,
   type PagesPayload,
   type UploadKind,
+  type VersionPayload,
 } from "./shared";
 import { sniffMedia } from "./upload";
 
@@ -487,4 +502,104 @@ export async function removeShareLink(ctx: StudioContext, id: string): Promise<B
   if (!book.shareToken) return book;
   const updated = await ctx.repo.updateBook(id, { shareToken: undefined });
   return { ...updated, pages: book.pages };
+}
+
+// ---------------------------------------------------------------------------
+// Other-language versions (text and narration next to the book's own language)
+// ---------------------------------------------------------------------------
+
+function cleanVersionText(text: string): string {
+  return text
+    .replace(/\r\n?/g, "\n")
+    .split("\n")
+    .map((line) => line.replace(/[ \t]+/g, " ").trim())
+    .filter((line) => line.length > 0)
+    .join("\n");
+}
+
+/** Every version of the book (title data and page by page), in the order they were added. */
+function currentVersions(book: BookWithPages): { head: BookTranslation; pages: (PageTranslation | undefined)[] }[] {
+  const heads = [book.translation, ...(book.extraTranslations ?? [])].filter((v): v is BookTranslation => v !== undefined);
+  return heads.map((head) => ({ head, pages: book.pages.map((page) => pageVersion(book, page, head.language)) }));
+}
+
+/** The book and its pages with exactly these versions, placed in the slots withBookVersion() gives them. */
+function withVersions(
+  book: BookWithPages,
+  versions: { head: BookTranslation; pages: (PageTranslation | undefined)[] }[],
+): { fields: Pick<Book, "translation" | "extraTranslations">; pages: Page[] } {
+  let fields: Pick<Book, "translation" | "extraTranslations"> = { translation: undefined, extraTranslations: undefined };
+  for (const { head } of versions) fields = withBookVersion(fields, head);
+  const bare = book.pages.map((page): Page => {
+    const { translation: _t, extraTranslations: _e, ...rest } = page;
+    return rest;
+  });
+  const pages = bare.map((page, i) =>
+    versions.reduce((acc, { head, pages: texts }) => withPageVersion(fields, acc, head.language, texts[i]), page),
+  );
+  return { fields, pages };
+}
+
+async function storeVersions(
+  ctx: StudioContext,
+  before: BookWithPages,
+  versions: { head: BookTranslation; pages: (PageTranslation | undefined)[] }[],
+): Promise<BookWithPages> {
+  const { fields, pages } = withVersions(before, versions);
+  await ctx.repo.replacePages(before.id, pages);
+  const updated = await ctx.repo.updateBook(before.id, fields);
+  const after: BookWithPages = { ...updated, pages };
+  await deleteDroppedMedia(ctx.media, before, after);
+  return (await ctx.repo.getBookById(before.id)) ?? after;
+}
+
+/**
+ * Adds or replaces the book's version in `payload.language`: title, summary and, per page, the text and an
+ * already uploaded narration file. Pages without text have no version; a page keeps its word timings only
+ * while its text and audio are unchanged. The book's own language and pages are not touched.
+ */
+export async function saveLanguageVersion(ctx: StudioContext, id: string, payload: VersionPayload): Promise<BookWithPages> {
+  if (!IdSchema.safeParse(id).success) throw new NotFoundError("book");
+  return withBookLock(id, async () => {
+    const book = await loadEditableBook(ctx, id);
+    assertContentEditable(book, ctx.user);
+    if (payload.language === bookLanguage(book)) throw new StudioError(400, "זו השפה של הספר עצמו");
+    if (payload.pages.length !== book.pages.length) {
+      throw new StudioError(400, `יש ${payload.pages.length} טקסטים לעמודים, ובספר ${book.pages.length} עמודים`);
+    }
+    const known = allMediaReferences(book);
+    const pages = payload.pages.map((input, i): PageTranslation | undefined => {
+      const text = cleanVersionText(input.text);
+      if (!text) return undefined;
+      const before = pageVersion(book, book.pages[i], payload.language);
+      if (input.audio) assertMediaField(book, known, input.audio, "audio", `ההקראה בעמוד ${i + 1}`);
+      if (!input.audio) return { text };
+      const same = before?.audio === input.audio && before.text === text;
+      return {
+        text,
+        audio: input.audio,
+        audioSource: same ? (before?.audioSource ?? "recorded") : "recorded",
+        ...(same && before?.wordTimings ? { wordTimings: before.wordTimings } : {}),
+      };
+    });
+    if (pages.every((page) => page === undefined)) throw new StudioError(400, "אין טקסט באף עמוד");
+
+    const all = currentVersions(book);
+    const old = all.find((v) => v.head.language === payload.language);
+    const { summary: _oldSummary, ...oldHead } = old?.head ?? {};
+    const head = { ...oldHead, language: payload.language, title: payload.title, ...(payload.summary ? { summary: payload.summary } : {}) };
+    return storeVersions(ctx, book, old ? all.map((v) => (v === old ? { head, pages } : v)) : [...all, { head, pages }]);
+  });
+}
+
+/** Removes the version in `language` with its narration files. The other versions move up if it held the first slot. */
+export async function removeLanguageVersion(ctx: StudioContext, id: string, language: BookLanguage): Promise<BookWithPages> {
+  if (!IdSchema.safeParse(id).success) throw new NotFoundError("book");
+  return withBookLock(id, async () => {
+    const book = await loadEditableBook(ctx, id);
+    assertContentEditable(book, ctx.user);
+    const all = currentVersions(book);
+    if (!all.some((v) => v.head.language === language)) throw new StudioError(400, "אין לספר גרסה בשפה הזו");
+    return storeVersions(ctx, book, all.filter((v) => v.head.language !== language));
+  });
 }

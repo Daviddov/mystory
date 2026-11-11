@@ -9,6 +9,7 @@ import { CATEGORY_SLUGS, THEME_SLUGS } from "../taxonomy";
 import {
   AgeGroupSchema,
   AudioSourceSchema,
+  BookLanguageSchema,
   needsTranslation,
   WordTimingSchema,
   type BookStatus,
@@ -357,3 +358,15 @@ export function publishProblems(book: PublishCheckBook): PublishProblem[] {
 export function narratedWords(page: Pick<Page, "text" | "textNikud">): string[] {
   return splitWords(page.textNikud && hasNikud(page.textNikud) ? page.textNikud : page.text);
 }
+
+/** One other-language version of a book: title, summary and, per page (same order as the book), the text and its narration. */
+export const VersionPayloadSchema = z.strictObject({
+  language: BookLanguageSchema,
+  title: z.string().trim().min(1, "חסר שם בספר בשפה הזו").max(200),
+  summary: z.string().trim().max(2000).optional(),
+  pages: z
+    .array(z.strictObject({ text: z.string().max(MAX_PAGE_TEXT), audio: optionalPath }))
+    .min(1)
+    .max(MAX_PAGES),
+});
+export type VersionPayload = z.infer<typeof VersionPayloadSchema>;

@@ -37,6 +37,7 @@ import { LocalMediaStore } from "../src/lib/media/local";
 import { bookMediaPath, extensionForContentType } from "../src/lib/media/url";
 import { isAllowedNarrationVoice } from "../src/lib/narration/voices";
 import { detectSpeech, estimateWordTimings } from "../src/lib/reader/estimate-timings";
+import { LANGUAGES } from "../src/lib/languages";
 import { LocalRepository } from "../src/lib/repo/local";
 import {
   BookLanguageSchema,
@@ -153,6 +154,7 @@ async function main(): Promise<void> {
     const out = path.join(prepareDir, `narration-${slug}-${input.language}.json`);
     writeFileSync(out, JSON.stringify(items, null, 1), "utf8");
     console.log(`${items.length} pages -> ${out}`);
+    console.log(`AI Studio style for ${input.language}: ${LANGUAGES[input.language].narrationStyle}`);
   }
 
   const audioDir = option(args, "--audio");

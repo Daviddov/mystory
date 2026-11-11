@@ -4,6 +4,7 @@ import { AArrowDown, AArrowUp, Moon, Timer } from "lucide-react";
 import { useLocale } from "@/components/i18n/LocaleProvider";
 import { Button, Chip, Dialog } from "@/components/ui";
 import { READER_MESSAGES } from "@/lib/i18n/reader";
+import { LANGUAGES, LANGUAGE_CODES } from "@/lib/languages";
 import { FONT_SIZES_REM, SLEEP_TIMER_MINUTES, formatCountdown } from "@/lib/reader/logic";
 import type { TextLayout } from "@/lib/reader/storage";
 import { textDirection, type BookLanguage } from "@/lib/types";
@@ -12,7 +13,9 @@ import { SpeedControl } from "./SpeedControl";
 const TEXT_LAYOUTS = ["side", "below", "hidden"] as const satisfies readonly TextLayout[];
 
 /** Letters of the text-size sample, in the language of the story being read. */
-const SAMPLES: Record<BookLanguage, string> = { he: "אבג", en: "Abc", ar: "أبج" };
+const SAMPLES: Record<BookLanguage, string> = Object.fromEntries(
+  LANGUAGE_CODES.map((code) => [code, LANGUAGES[code].sample]),
+) as Record<BookLanguage, string>;
 
 export interface ReaderSettingsProps {
   open: boolean;

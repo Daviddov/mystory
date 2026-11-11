@@ -5,7 +5,7 @@
  * may be missing; those calls report `available: false` instead of throwing.
  */
 import type { NarrationVoice } from "../generation/presets";
-import type { BookWithPages, Page } from "../types";
+import type { BookLanguage, BookWithPages, Page } from "../types";
 import type { DetailSuggestions } from "./details";
 import type { BookMetaPatch, CreateBookInput, PublishProblem, UploadKind } from "./shared";
 
@@ -124,6 +124,18 @@ export async function putBookPages(
   return (
     await request<{ book: BookWithPages }>(`${bookUrl(id)}/pages`, { ...init, ...keepaliveFor(init.body as string) })
   ).book;
+}
+
+/** Adds or replaces the book's version in another language (text, and narration files uploaded with uploadMedia). */
+export async function saveLanguageVersion(
+  id: string,
+  version: { language: BookLanguage; title: string; summary?: string; pages: { text: string; audio?: string }[] },
+): Promise<BookWithPages> {
+  return (await request<{ book: BookWithPages }>(`${bookUrl(id)}/versions`, json("PUT", version))).book;
+}
+
+export async function removeLanguageVersion(id: string, language: BookLanguage): Promise<BookWithPages> {
+  return (await request<{ book: BookWithPages }>(`${bookUrl(id)}/versions`, json("DELETE", { language }))).book;
 }
 
 export async function deleteBook(id: string): Promise<void> {

@@ -7,6 +7,7 @@
  * media path into a browser URL with mediaUrl() from "@/lib/media/url".
  */
 import { z } from "zod";
+import { LANGUAGES, LANGUAGE_CODES } from "./languages";
 
 // ---------------------------------------------------------------------------
 // Primitives
@@ -33,7 +34,7 @@ export const AudioSourceSchema = z.enum(AUDIO_SOURCES);
 export type AudioSource = z.infer<typeof AudioSourceSchema>;
 
 /** Languages a book's text can be in. Only LIBRARY_LANGUAGES may enter the public library. */
-export const BOOK_LANGUAGES = ["he", "en", "ar"] as const;
+export const BOOK_LANGUAGES = LANGUAGE_CODES;
 export const BookLanguageSchema = z.enum(BOOK_LANGUAGES);
 export type BookLanguage = z.infer<typeof BookLanguageSchema>;
 
@@ -50,7 +51,7 @@ export function isLibraryLanguage(language: BookLanguage): language is LibraryLa
 
 /** Writing direction of a language's text. */
 export function textDirection(language: BookLanguage): "rtl" | "ltr" {
-  return language === "en" ? "ltr" : "rtl";
+  return LANGUAGES[language].dir;
 }
 
 /** Lowercase latin letters, digits and single dashes. Also used as a folder name. */

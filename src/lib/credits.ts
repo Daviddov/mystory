@@ -5,6 +5,7 @@
  * A Creative Commons book must show who made it, who published it first,
  * under which license, and what was changed (e.g. "translated into Hebrew by").
  */
+import { LANGUAGES, LANGUAGE_CODES } from "./languages";
 import { bookVersions, type Book, type BookLanguage } from "./types";
 
 export type CreditBook = Pick<
@@ -13,8 +14,8 @@ export type CreditBook = Pick<
 > &
   Partial<Pick<Book, "translation" | "extraTranslations">>;
 
-export const LANGUAGE_NAMES_HE: Record<BookLanguage, string> = { he: "עברית", en: "אנגלית", ar: "ערבית" };
-export const LANGUAGE_NAMES_EN: Record<BookLanguage, string> = { he: "Hebrew", en: "English", ar: "Arabic" };
+export const LANGUAGE_NAMES_HE = Object.fromEntries(LANGUAGE_CODES.map((code) => [code, LANGUAGES[code].nameHe])) as Record<BookLanguage, string>;
+export const LANGUAGE_NAMES_EN = Object.fromEntries(LANGUAGE_CODES.map((code) => [code, LANGUAGES[code].nameEn])) as Record<BookLanguage, string>;
 
 /** The translator credit of a translation when no other person was named. */
 export const MACHINE_TRANSLATOR_CREDIT = "Dov Bar";

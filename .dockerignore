@@ -1,0 +1,49 @@
+# Build context for the Dockerfile (docs/deploy-cloud-run.md).
+# The image needs: package.json, package-lock.json, next.config.ts,
+# tsconfig.json, postcss/eslint configs, src/ and public/.
+
+# Installed and built inside the image
+node_modules
+.next
+out
+build
+*.tsbuildinfo
+next-env.d.ts
+
+# Secrets: never in the image. Runtime secrets come from Secret Manager.
+.env*
+*.pem
+
+# Local JSON data and media (35 MB+, written at runtime). Production runs in
+# Supabase mode; the container filesystem is not persistent.
+data
+
+# Tooling, workflow state and editor folders
+.git
+.gitignore
+.cc10x
+.claude
+.vercel
+.vscode
+.idea
+coverage
+
+# Content scripts and their outputs (run on a workstation, not by the server)
+scripts
+exports
+supabase
+
+# Notes and drafts
+docs
+*.md
+!README.md
+
+# Tests (vitest only; not part of the server build)
+src/**/*.test.ts
+src/**/*.test.tsx
+src/test
+vitest.config.mts
+
+# Docker files themselves
+Dockerfile
+.dockerignore

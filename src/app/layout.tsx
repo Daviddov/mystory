@@ -1,9 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import { Frank_Ruhl_Libre, Fredoka, Noto_Naskh_Arabic, Rubik } from "next/font/google";
-import { Analytics } from "@vercel/analytics/next";
-import { SpeedInsights } from "@vercel/speed-insights/next";
 import Script from "next/script";
 import type { ReactNode } from "react";
+import { VercelInsights } from "@/components/analytics/VercelInsights";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { LocaleProvider } from "@/components/i18n/LocaleProvider";
@@ -119,8 +118,7 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
           <SiteFooter />
           <AppShellExtras />
         </LocaleProvider>
-        <Analytics />
-        <SpeedInsights />
+        <VercelInsights />
         {plausibleDomain ? (
           // Cookieless and without personal data, so no consent banner is needed.
           <Script

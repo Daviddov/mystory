@@ -1,6 +1,10 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // Self-contained server in .next/standalone (server.js plus only the traced
+  // node_modules) for the Docker image (Dockerfile, docs/deploy-cloud-run.md).
+  // Vercel builds with its own adapter and is not affected.
+  output: "standalone",
   // Cache Components (and Partial Prefetching, which depends on it) are
   // deliberately OFF: pages read live data from the repository and the session
   // cookie on every request, and the classic model keeps that simple

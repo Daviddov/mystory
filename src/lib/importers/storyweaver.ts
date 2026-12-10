@@ -32,6 +32,7 @@ import type { MediaStore } from "../media/types";
 import { putImage, prepareImage } from "../media/optimize";
 import { bookMediaPath, bookMediaPrefix, extensionForContentType } from "../media/url";
 import type { Repository } from "../repo/types";
+import { LANGUAGES, LANGUAGE_CODES } from "../languages";
 import { SLUG_PATTERN, textDirection, type AgeGroup, type BookCredits, type BookLanguage, type BookWithPages, type Page } from "../types";
 import type { FetchLike } from "./fetch";
 import { getCcLicense } from "./cc";
@@ -49,7 +50,12 @@ export const STORYWEAVER = {
   /** The only host illustrations are downloaded from. */
   imageBase: "https://storage.googleapis.com/static.storyweaver.org.in/",
   /** Languages this site can hold, by their StoryWeaver name. */
-  languages: { Hebrew: "he", English: "en", Arabic: "ar" } as Readonly<Record<string, BookLanguage>>,
+  languages: Object.fromEntries(
+    LANGUAGE_CODES.flatMap((code) => {
+      const name: string | undefined = LANGUAGES[code].storyWeaver;
+      return name ? [[name, code]] : [];
+    }),
+  ) as Readonly<Record<string, BookLanguage>>,
 } as const;
 
 const MAX_TEXT_BYTES = 4 * 1024 * 1024;

@@ -83,6 +83,8 @@ export type WordTiming = z.infer<typeof WordTimingSchema>;
  */
 export const PageTranslationSchema = z.object({
   text: z.string(),
+  /** Same text with Hebrew vocalization marks, for a Hebrew version. */
+  textNikud: z.string().optional(),
   /** Media path of the narration in the second language. */
   audio: z.string().optional(),
   wordTimings: z.array(WordTimingSchema).optional(),
@@ -282,6 +284,15 @@ export function pageVersion(
   language: BookLanguage,
 ): PageTranslation | undefined {
   return book.translation?.language === language ? page.translation : page.extraTranslations?.[language];
+}
+
+/** True when the page has narration in `language`: its own audio for the book's language, else its version's audio. */
+export function pageHasAudioIn(
+  book: Pick<Book, "language" | "translation">,
+  page: Pick<Page, "audio" | "translation" | "extraTranslations">,
+  language: BookLanguage,
+): boolean {
+  return bookLanguage(book) === language ? !!page.audio : !!pageVersion(book, page, language)?.audio;
 }
 
 /**

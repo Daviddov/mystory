@@ -130,7 +130,7 @@ export interface BookPlayerProps {
   recorder?: { signedIn: boolean; loginHref: string; canShare: boolean };
   /** Recording id to start with (a "listen" link from the shelf). */
   initialVoice?: string;
-  /** Open in one of the book's other languages (see switchableLanguages), e.g. Arabic from the Arabic shelf. */
+  /** Open in this language: one of the book's other languages (e.g. Arabic from the Arabic shelf), or its own to turn a remembered version off. */
   startLanguage?: BookLanguage;
   /** Open on a cover screen that asks how to start: read, listen or download (books opened from their card). */
   startScreen?: boolean;
@@ -140,6 +140,10 @@ export interface BookPlayerProps {
   countView?: boolean;
   /** Shown on the end screen under its header: the publish panel for an editor reading an unpublished book. */
   endScreenStaffPanel?: ReactNode;
+  /** Rating and share controls on the end screen. */
+  endScreenFeedback?: ReactNode;
+  /** Comments section on the end screen. */
+  endScreenComments?: ReactNode;
   /** Called once when the reader reaches the end of the book (the bedtime queue then opens the next book). */
   onFinished?: () => void;
   className?: string;
@@ -350,6 +354,8 @@ function Player({
   downloadControl,
   countView = false,
   endScreenStaffPanel,
+  endScreenFeedback,
+  endScreenComments,
   onFinished,
   className,
 }: BookPlayerProps) {
@@ -431,7 +437,8 @@ function Player({
   // ---- Settings -----------------------------------------------------------
   const [prefs, setPrefs] = useState<ReaderPrefs>(() => ({
     ...(remember ? loadReaderPrefs() : {}),
-    ...(startLanguage ? { original: true, secondLanguage: startLanguage } : {}),
+    // Opened from a language shelf: read and narrate in that language (its own language turns the version off).
+    ...(startLanguage ? (startLanguage === bookLanguage(book) ? { original: false } : { original: true, secondLanguage: startLanguage }) : {}),
   }));
   const updatePrefs = (patch: ReaderPrefs) => {
     const next = { ...prefs, ...patch };
@@ -443,7 +450,7 @@ function Player({
   const autoAdvance = prefs.autoAdvance ?? true;
   const textLayout = prefs.textLayout ?? "side";
   // Living pictures are on by default; the device's reduced-motion setting always wins.
-  const liveImages = prefs.liveImages ?? true;
+  const liveImages = true;
   const reducedMotion = useReducedMotion();
   const animatePictures = liveImages && !reducedMotion;
   const nikudAvailable = useMemo(() => bookHasNikud(book), [book]);
@@ -456,7 +463,7 @@ function Player({
     prefs.secondLanguage && otherLanguages.includes(prefs.secondLanguage) ? prefs.secondLanguage : (otherLanguages[0] ?? null);
   const showOriginal = originalLanguage !== null && (prefs.original ?? false);
   // A page without source text (added after the translation) stays in the book's language.
-  const originalText = showOriginal && current && originalLanguage ? otherLanguageText(book, current, originalLanguage) : "";
+  const originalText = showOriginal && current && originalLanguage ? otherLanguageText(book, current, originalLanguage, nikudOn) : "";
   const inOriginal = originalText !== "";
   // A second-language version reads in its own voice (or not at all, never in the other language).
   const shownVersion = showOriginal && current && originalLanguage ? pageVersion(book, current, originalLanguage) : undefined;
@@ -515,8 +522,10 @@ function Player({
   const timings = storedTimings ?? estimatedTimings;
   const isLastPage = index === pageCount - 1;
 
+  const finishingRef = useRef(false);
   const handlePageEnded = useCallback(() => {
-    if (!autoAdvance) return;
+    // A finishing sleep timer turns the pages by itself, to reach the end of the story.
+    if (!autoAdvance && !finishingRef.current) return;
     clearAdvance();
     // A short breath between pages, so the turn does not feel abrupt.
     advanceTimer.current = window.setTimeout(() => turn(1), 700);
@@ -552,7 +561,7 @@ function Player({
     : book.soundtrack
       ? mediaUrl(book.soundtrack, book.updatedAt, shareToken)
       : sharedSoundtrackFor(book);
-  const [sleepFade, setSleepFade] = useState(1);
+  const sleepFade = 1;
   const { audioRef: soundtrackRef, unlock: unlockSoundtrack } = useSoundtrack(
     soundtrackSrc,
     narrating && !atEnd && !recordMode,
@@ -607,26 +616,45 @@ function Player({
   }, [narrating, autoAdvance, atEnd, audioSrc, currentWordCount, turn]);
 
   // ---- Sleep timer --------------------------------------------------------
+  // While the story is read aloud the top bar and the controls step aside so the picture and the
+  // words get the whole screen; a tap on the page brings them back for a few seconds.
+  const [peekBars, setPeekBars] = useState(false);
+  useEffect(() => {
+    if (!peekBars) return;
+    const timer = window.setTimeout(() => setPeekBars(false), 4000);
+    return () => window.clearTimeout(timer);
+  }, [peekBars]);
+  useEffect(() => {
+    if (!narrating) setPeekBars(false);
+  }, [narrating]);
+  const barsHidden = isPage && narrating && !peekBars && !atEnd;
   const [asleep, setAsleep] = useState(false);
   const [choosing, setChoosing] = useState(startScreen);
-  const handleSleepFire = useCallback(() => {
+  // When the timer runs out, a story being narrated is finished first: the screen goes dark
+  // only after the last page, never in the middle of the story.
+  const [finishing, setFinishing] = useState(false);
+  useEffect(() => {
+    finishingRef.current = finishing;
+  }, [finishing]);
+  const fallAsleep = useCallback(() => {
     clearAdvance();
     stopNarration();
     setSettingsOpen(false);
+    setFinishing(false);
     setAsleep(true);
   }, [clearAdvance, stopNarration]);
-  const handleSleepTick = useCallback(
-    (secondsLeft: number | null) => {
-      const audio = audioRef.current;
-      if (!audio) return;
-      // Fade out over the last ten seconds instead of cutting off mid-word.
-      const fade = secondsLeft !== null && secondsLeft < 10 ? Math.max(0.05, secondsLeft / 10) : 1;
-      audio.volume = fade;
-      setSleepFade(fade);
-    },
-    [audioRef],
-  );
-  const sleep = useSleepTimer(handleSleepFire, handleSleepTick);
+  const handleSleepFire = useCallback(() => {
+    if (narrating && !atEnd) {
+      setSettingsOpen(false);
+      setFinishing(true);
+    } else {
+      fallAsleep();
+    }
+  }, [narrating, atEnd, fallAsleep]);
+  useEffect(() => {
+    if (finishing && atEnd) fallAsleep();
+  }, [finishing, atEnd, fallAsleep]);
+  const sleep = useSleepTimer(handleSleepFire);
 
   // ---- Bedtime theme and fullscreen ---------------------------------------
   const bedtime = useTheme() === "bedtime";
@@ -812,6 +840,10 @@ function Player({
       const target = event.target as Element;
       if (target.closest("button, a, input, select, textarea, [role='status']")) return;
       if (timings && target.closest("[data-word]")) return;
+      if (isPage && narrating) {
+        setPeekBars((shown) => !shown);
+        return;
+      }
       turn(1);
       return;
     }
@@ -895,15 +927,39 @@ function Player({
     return () => window.clearTimeout(id);
   }, [showImage, imageRatio, shapeKey]);
   const shapeSettled = imageRatio !== null || !imageReady || shapeGaveUp === shapeKey;
-  const sideBySide = showImage && textLayout === "side" && imageRatio !== null && imageRatio <= SIDE_BY_SIDE_MAX_RATIO;
+  const sideBySide = showImage && textLayout !== "hidden" && imageRatio !== null && imageRatio <= SIDE_BY_SIDE_MAX_RATIO;
   const tallPicture = showImage && showText && imageRatio !== null && imageRatio < 0.95;
-  const text = current ? (inOriginal ? originalText : pageDisplayText(current, nikudOn)) : "";
-  const textLanguage = inOriginal && originalLanguage ? originalLanguage : bookLanguage(book);
-  const shownTitle = originalLanguage ? bookVersions(book).find((version) => version.language === originalLanguage)?.title : undefined;
-  const title = (showOriginal && (shownTitle || book.credits?.originalTitle)) || book.title;
   // The language button steps through the book's own language and every other one, in order.
   const languageCycle = [bookLanguage(book), ...otherLanguages];
   const shownLanguage = showOriginal && originalLanguage ? originalLanguage : bookLanguage(book);
+  // The text can be shown in another language than the one narrated (to learn a language by
+  // listening to it while reading in one's own). Missing or unavailable = follow the narration.
+  const chosenTextLanguage =
+    prefs.textLanguage && languageCycle.includes(prefs.textLanguage) ? prefs.textLanguage : shownLanguage;
+  const separateText = chosenTextLanguage !== shownLanguage;
+  const separateTextValue = current && separateText
+    ? chosenTextLanguage === bookLanguage(book)
+      ? pageDisplayText(current, nikudOn)
+      : otherLanguageText(book, current, chosenTextLanguage, nikudOn)
+    : "";
+  const separateTextShown = separateTextValue !== "";
+  const text = current
+    ? separateTextShown
+      ? separateTextValue
+      : inOriginal
+        ? originalText
+        : pageDisplayText(current, nikudOn)
+    : "";
+  const textLanguage: BookLanguage = separateTextShown
+    ? chosenTextLanguage
+    : inOriginal && originalLanguage
+      ? originalLanguage
+      : bookLanguage(book);
+  const titleLanguage = separateTextShown ? chosenTextLanguage : shownLanguage;
+  const titleVersion = bookVersions(book).find((version) => version.language === titleLanguage)?.title;
+  const title =
+    (titleLanguage !== bookLanguage(book) && (titleVersion || (titleLanguage === book.originalLanguage ? book.credits?.originalTitle : undefined))) ||
+    book.title;
   const otherLanguage = otherLanguages.length > 0 ? languageCycle[(languageCycle.indexOf(shownLanguage) + 1) % languageCycle.length] : null;
 
   // The play button and the voice picker; recording mode has its own panel instead.
@@ -943,7 +999,7 @@ function Player({
       window.history.back();
     }
   };
-  const exitControl = (size: "icon" | "lg"): ReactNode => {
+  const exitControl = (size: "icon" | "md" | "lg"): ReactNode => {
     const content =
       size === "icon" ? (
         <ArrowRight aria-hidden="true" className="ltr:-scale-x-100" />
@@ -1023,7 +1079,7 @@ function Player({
       ) : null}
 
       {/* Top bar */}
-      <header className="mystory-reader-header flex shrink-0 items-center gap-0.5 px-1 py-1.5 sm:gap-2 sm:px-4">
+      <header className={cn("mystory-reader-header flex shrink-0 items-center gap-0.5 px-1 py-1.5 sm:gap-2 sm:px-4", barsHidden && "hidden")}>
         {exitControl("icon")}
         {/* The full-page reader hides the site header, so its logo leads home from here. */}
         {isPage ? (
@@ -1171,10 +1227,12 @@ function Player({
             discussionQuestions={book.discussionQuestions}
             recommendations={recommendations}
             onReadAgain={readAgain}
-            exit={exitControl("lg")}
+            exit={exitControl("md")}
             creditsBook={book}
             mediaToken={shareToken}
             staffPanel={endScreenStaffPanel}
+            feedback={endScreenFeedback}
+            comments={endScreenComments}
           />
         ) : (
           <div
@@ -1268,8 +1326,8 @@ function Player({
                 <StoryText
                   text={text}
                   lang={textLanguage}
-                  activeWord={narration.activeWord}
-                  onWordTap={timings ? onWordTap : undefined}
+                  activeWord={separateTextShown ? -1 : narration.activeWord}
+                  onWordTap={timings && !separateTextShown ? onWordTap : undefined}
                 />
               </div>
             ) : null}
@@ -1328,6 +1386,7 @@ function Player({
           dir={readingDir}
           className={cn(
             "mystory-reader-controls z-10 flex shrink-0 flex-col items-center gap-1 px-2 pt-1 sm:px-6",
+            barsHidden && "hidden",
             !recordMode && "pb-[max(0.375rem,env(safe-area-inset-bottom))]",
           )}
         >
@@ -1486,13 +1545,14 @@ function Player({
         onClose={() => setSettingsOpen(false)}
         fontStep={fontStep}
         onFontStep={(step) => updatePrefs({ fontStep: clamp(step, 0, FONT_SIZES_REM.length - 1) })}
-        textLayout={textLayout}
-        onTextLayout={(value) => updatePrefs({ textLayout: value })}
-        liveImages={liveImages}
-        onLiveImages={(value) => updatePrefs({ liveImages: value })}
-        reducedMotion={reducedMotion}
+        showText={textLayout !== "hidden"}
+        onShowText={(value) => updatePrefs({ textLayout: value ? "side" : "hidden" })}
         nikudAvailable={nikudAvailable}
         sampleLanguage={textLanguage}
+        textLanguages={languageCycle}
+        textLanguage={chosenTextLanguage}
+        narratedLanguage={shownLanguage}
+        onTextLanguage={(value) => updatePrefs({ textLanguage: value === shownLanguage ? undefined : value })}
         nikud={nikudOn}
         onNikud={(value) => updatePrefs({ nikud: value })}
         hasAudio={hasAnyAudio}

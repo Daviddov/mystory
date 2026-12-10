@@ -3,16 +3,20 @@ import { notFound } from "next/navigation";
 import { z } from "zod";
 import { missingPublishCredits, publishBlockers } from "@/app/admin/_lib/service";
 import { ReaderPublishPanel } from "@/components/admin/ReaderPublishPanel";
-import { OfflineDownloadButton } from "@/components/pwa/OfflineDownloadButton";
 import { BookPlayer } from "@/components/reader";
+import { GuestLimit } from "@/components/reader/GuestLimit";
 import { loadBookForReader, loadServerProgress, recommendBooks } from "@/lib/reader/access";
 import { switchableLanguages, toPlayerBook } from "@/lib/reader/logic";
 import { recordingsForReader } from "@/lib/recordings/service";
 import { hasRole } from "@/lib/auth";
 import { getRepo } from "@/lib/repo";
 import { routes } from "@/lib/routes";
-import { BookLanguageSchema } from "@/lib/types";
-import { plainText } from "@/lib/seo";
+import { BookLanguageSchema, bookLanguage } from "@/lib/types";
+import { absoluteUrl, plainText } from "@/lib/seo";
+import { toCommentView } from "@/lib/comments";
+import { BookComments } from "@/components/personal/BookComments";
+import { StarRating } from "@/components/personal/StarRating";
+import { ShareButtons } from "@/components/ShareButtons";
 import { localizeTitle } from "@/lib/i18n/metadata";
 
 export const dynamic = "force-dynamic";
@@ -74,6 +78,15 @@ export async function generateMetadata({ params, searchParams }: ReadPageProps):
       title: `קוראים: ${plainText(book.title)}`,
       description: plainText(book.summary, 155) || undefined,
       alternates: { canonical: routes.book(book.slug) },
+      // The share image is the cover, drawn by ./opengraph-image.ts.
+      openGraph: {
+        title: plainText(book.title),
+        description: plainText(book.summary, 155) || undefined,
+        type: "book",
+        locale: "he_IL",
+        siteName: "הסיפור שלי",
+      },
+      twitter: { card: "summary_large_image", title: plainText(book.title) },
     },
     `Reading: ${plainText(book.title)}`,
   );
@@ -89,11 +102,16 @@ export default async function ReadPage({ params, searchParams }: ReadPageProps) 
   if (!result.ok) notFound();
   const { book, user, isOwnerOrStaff, viaToken } = result;
 
-  const [serverProgress, recommendations, recordings] = await Promise.all([
+  const repo = await getRepo();
+  const [serverProgress, recommendations, recordings, ratingSummary, myRating, comments] = await Promise.all([
     query.page === undefined ? loadServerProgress(user, book.id) : null,
     recommendBooks(book),
-    getRepo().then((repo) => recordingsForReader(repo, book.id, user)),
+    recordingsForReader(repo, book.id, user),
+    repo.getRatingSummary(book.id).catch(() => ({ average: 0, count: 0 })),
+    user ? repo.getRating(user.id, book.id).catch(() => null) : Promise.resolve(null),
+    repo.listComments(book.id).catch(() => []),
   ]);
+  const readPath = routes.read(book.slug);
 
   const exitHref =
     book.status === "published" ? routes.book(book.slug) : isOwnerOrStaff ? routes.studioBook(book.id) : routes.home();
@@ -113,7 +131,7 @@ export default async function ReadPage({ params, searchParams }: ReadPageProps) 
       />
     ) : undefined;
 
-  return (
+  const player = (
     <BookPlayer
       book={toPlayerBook(book)}
       initialPage={query.page === undefined ? undefined : query.page - 1}
@@ -123,7 +141,7 @@ export default async function ReadPage({ params, searchParams }: ReadPageProps) 
       syncProgress={user !== null}
       recordings={recordings}
       initialVoice={query.voice}
-      startLanguage={query.lang && switchableLanguages(book).includes(query.lang) ? query.lang : undefined}
+      startLanguage={query.lang && (query.lang === bookLanguage(book) || switchableLanguages(book).includes(query.lang)) ? query.lang : undefined}
       recorder={{
         signedIn: user !== null,
         loginHref: routes.login(routes.read(book.slug)),
@@ -133,16 +151,44 @@ export default async function ReadPage({ params, searchParams }: ReadPageProps) 
       syncUrl
       autoNarrate={query.listen === "1"}
       startScreen={query.start === "1" && query.page === undefined}
-      downloadControl={
-        <OfflineDownloadButton
-          bookId={book.id}
-          title={book.title}
-          token={viaToken ? query.token : undefined}
-          size="lg"
-        />
-      }
       countView={book.status === "published"}
       endScreenStaffPanel={publishPanel}
+      endScreenFeedback={
+        <>
+          <StarRating
+            bookId={book.id}
+            initialAverage={ratingSummary.average}
+            initialCount={ratingSummary.count}
+            initialMine={myRating?.stars ?? null}
+            signedIn={user !== null}
+            loginHref={routes.login(readPath)}
+            shareToken={viaToken ? query.token : undefined}
+          />
+          {book.status === "published" ? (
+            <ShareButtons url={absoluteUrl(routes.book(book.slug)) ?? routes.book(book.slug)} title={plainText(book.title)} />
+          ) : null}
+        </>
+      }
+      endScreenComments={
+        <BookComments
+          bookId={book.id}
+          initialComments={comments.map((comment) => toCommentView(comment, user))}
+          signedIn={user !== null}
+          loginHref={routes.login(readPath)}
+          shareToken={viaToken ? query.token : undefined}
+        />
+      }
     />
   );
+
+  // A visitor without an account may open a few published books; a share link
+  // (someone sent them this book) is never limited.
+  if (user === null && book.status === "published" && !viaToken) {
+    return (
+      <GuestLimit bookId={book.id} loginHref={routes.login(readPath)} backHref={routes.book(book.slug)}>
+        {player}
+      </GuestLimit>
+    );
+  }
+  return player;
 }

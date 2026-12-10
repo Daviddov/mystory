@@ -11,14 +11,14 @@ import { getMessages, taxonomyText } from "@/lib/i18n/messages";
 import { getLocale } from "@/lib/i18n/server";
 import { mediaUrl } from "@/lib/media/url";
 import { routes } from "@/lib/routes";
-import { pageMetadata, plainText } from "@/lib/seo";
+import { INDEXABLE_ROBOTS, pageMetadata, plainText } from "@/lib/seo";
 import { SLUG_PATTERN } from "@/lib/types";
 import { localizeTitle } from "@/lib/i18n/metadata";
 
 // Static and cached (ISR) for signed-out visitors; see src/lib/library-cache.ts.
 // Query strings and signed-in visitors go to the dynamic twin in src/app/live.
 export const dynamic = "force-static";
-export const revalidate = 600;
+export const revalidate = 86400; // once a day; edits made in the app revalidate at once (src/lib/library-cache.ts)
 
 /** Each collection is rendered on its first visit, then cached. */
 export function generateStaticParams(): { slug: string }[] {
@@ -54,7 +54,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     ...page,
     openGraph: { ...page.openGraph, images: cover ? [{ url: cover }] : undefined },
     // An empty collection is left out of the sitemap too: nothing to index until a book is added.
-    robots: books.length > 0 ? undefined : { index: false, follow: true },
+    robots: books.length > 0 ? INDEXABLE_ROBOTS : { index: false, follow: true },
   }, `${name}: a collection of children's stories`);
 }
 

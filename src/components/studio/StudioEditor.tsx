@@ -1347,9 +1347,10 @@ export function StudioEditor({ book, canPublish, costs }: StudioEditorProps) {
           <div inert={locked} className={cn(locked && "opacity-60")}>
             <LanguagesPanel
               bookId={bookId}
-              beforeSave={flush}
+              ensureSaved={flush}
               onServerBook={applyServerBook}
-              onNotice={(notice) => setNotice(notice)}
+              onNotice={(tone, text) => setNotice({ tone, text })}
+              onConfirm={setConfirm}
             />
           </div>
         ) : null}

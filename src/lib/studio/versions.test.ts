@@ -41,7 +41,7 @@ describe("language versions", () => {
     const book = await saveLanguageVersion(ctx, id, {
       language: "ar",
       title: "كتابي",
-      pages: [{ text: "  صفحة   واحدة \n\n", audio }, { text: "صفحة اثنتين" }],
+      pages: [{ text: "  صفحة   واحدة \n\n", audio }, { text: "صفحة اثنتين", audio: undefined }],
     });
     expect(book.translation).toMatchObject({ language: "ar", title: "كتابي" });
     expect(book.pages.map((p) => p.text)).toEqual(["עמוד אחד", "עמוד שניים"]);
@@ -50,8 +50,8 @@ describe("language versions", () => {
   });
 
   it("puts a second language in the extra slot and removes the first one without losing the second", async () => {
-    await saveLanguageVersion(ctx, id, { language: "ar", title: "كتابي", pages: [{ text: "أ" }, { text: "ب" }] });
-    const both = await saveLanguageVersion(ctx, id, { language: "en", title: "My book", pages: [{ text: "one" }, { text: "two" }] });
+    await saveLanguageVersion(ctx, id, { language: "ar", title: "كتابي", pages: [{ text: "أ", audio: undefined }, { text: "ب", audio: undefined }] });
+    const both = await saveLanguageVersion(ctx, id, { language: "en", title: "My book", pages: [{ text: "one", audio: undefined }, { text: "two", audio: undefined }] });
     expect(both.translation?.language).toBe("ar");
     expect(both.extraTranslations?.map((v) => v.language)).toEqual(["en"]);
 
@@ -64,18 +64,18 @@ describe("language versions", () => {
 
   it("drops a page's version when its text is emptied, and deletes the removed narration file", async () => {
     const audio = (await storeUpload(ctx, id, "audio", mp3())).path;
-    await saveLanguageVersion(ctx, id, { language: "ar", title: "كتابي", pages: [{ text: "أ", audio }, { text: "ب" }] });
-    const after = await saveLanguageVersion(ctx, id, { language: "ar", title: "كتابي", pages: [{ text: "" }, { text: "ب" }] });
+    await saveLanguageVersion(ctx, id, { language: "ar", title: "كتابي", pages: [{ text: "أ", audio }, { text: "ب", audio: undefined }] });
+    const after = await saveLanguageVersion(ctx, id, { language: "ar", title: "كتابي", pages: [{ text: "", audio: undefined }, { text: "ب", audio: undefined }] });
     expect(pageVersion(after, after.pages[0], "ar")).toBeUndefined();
     expect(await data.media.get(audio)).toBeNull();
   });
 
   it("refuses the book's own language, a wrong page count, empty text and another book's file", async () => {
-    await expect(saveLanguageVersion(ctx, id, { language: "he", title: "x", pages: [{ text: "a" }, { text: "b" }] })).rejects.toBeInstanceOf(StudioError);
-    await expect(saveLanguageVersion(ctx, id, { language: "ar", title: "x", pages: [{ text: "a" }] })).rejects.toBeInstanceOf(StudioError);
-    await expect(saveLanguageVersion(ctx, id, { language: "ar", title: "x", pages: [{ text: " " }, { text: "" }] })).rejects.toBeInstanceOf(StudioError);
+    await expect(saveLanguageVersion(ctx, id, { language: "he", title: "x", pages: [{ text: "a", audio: undefined }, { text: "b", audio: undefined }] })).rejects.toBeInstanceOf(StudioError);
+    await expect(saveLanguageVersion(ctx, id, { language: "ar", title: "x", pages: [{ text: "a", audio: undefined }] })).rejects.toBeInstanceOf(StudioError);
+    await expect(saveLanguageVersion(ctx, id, { language: "ar", title: "x", pages: [{ text: " ", audio: undefined }, { text: "", audio: undefined }] })).rejects.toBeInstanceOf(StudioError);
     await expect(
-      saveLanguageVersion(ctx, id, { language: "ar", title: "x", pages: [{ text: "a", audio: "books/other/rec-1.mp3" }, { text: "b" }] }),
+      saveLanguageVersion(ctx, id, { language: "ar", title: "x", pages: [{ text: "a", audio: "books/other/rec-1.mp3" }, { text: "b", audio: undefined }] }),
     ).rejects.toBeInstanceOf(StudioError);
     await expect(removeLanguageVersion(ctx, id, "en")).rejects.toBeInstanceOf(StudioError);
   });

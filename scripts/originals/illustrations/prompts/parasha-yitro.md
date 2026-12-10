@@ -67,7 +67,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 3
 
-> יתרו יצא לדרך, עם ציפורה הבת שלו ועם שני הנכדים. משה רץ לקראתם, השתחווה לסבא יתרו ונישק אותו. כמה שמחה!
+> יתרו יצא לדרך, עם ציפורה הבת שלו ועם שני הנכדים. משה רץ לקראתם, השתחווה לסבא יתרו ונישק אותו. כמה שמחה! משה סיפר לו כל מה שה' עשה לבני ישראל, ויתרו אמר: “ברוך ה'! עכשיו אני יודע שה' גדול מכולם.”
 
 ```text
 Illustration for page 3 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
@@ -121,7 +121,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 6
 
-> “בחר אנשים טובים וישרים, שיעזרו לך,” אמר יתרו. “את השאלות הקטנות הם יפתרו, ורק את השאלות הגדולות יביאו אליך.”
+> “בחר אנשים שיראים את ה', אוהבי אמת וישרים, שיעזרו לך,” אמר יתרו. “את השאלות הקטנות הם יפתרו, ורק את השאלות הגדולות יביאו אליך.”
 
 ```text
 Illustration for page 6 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
@@ -157,13 +157,13 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 8
 
-> סבא יתרו חיבק את משה וחזר לארצו. ובני ישראל המשיכו ללכת במדבר, עד שהגיעו להר אחד: הר סיני.
+> ועכשיו נספר על הדבר הגדול מכולם, שקרה ליד הר אחד במדבר: הר סיני.
 
 ```text
 Illustration for page 8 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
 Format: 4:3 landscape.
 
-Scene: Yitro hugs Moses goodbye at the edge of the camp, his camel loaded and waiting. Then far in the background the long line of Israelites walks onward through the desert toward a tall, majestic mountain, Mount Sinai, rising against a clear sky. Bittersweet, warm morning light, wide composition.
+Scene: The Israelite camp at the foot of Mount Sinai at dawn: rows of tents, and families stepping out to look up at the tall, majestic mountain rising against a clear sky, a sense that something great is about to happen. Every man and boy has his head covered. No farewell scene and no camel. Wide composition, warm morning light.
 
 Characters in this picture (keep exactly this look):
 - Yitro: grandfather about 75, tall and a little stooped, long silver beard, white turban, curious sparkling grey-brown eyes with smile wrinkles, tanned brown skin, long indigo-blue Midianite robe with a woven orange-and-white striped mantle, leans on a carved walking stick
@@ -200,7 +200,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 11
 
-> ובתוך השקט הגדול, כל העם שמע את עשרת הדיברות: “אנוכי ה' אלוהיך.” “זכור את יום השבת לקדשו.” “כבד את אביך ואת אמך.”
+> ובתוך השקט הגדול, כל העם שמע את עשרת הדיברות: “אנוכי ה' אלוקיך.” “זכור את יום השבת לקדשו.” “כבד את אביך ואת אמך.”
 
 ```text
 Illustration for page 11 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.

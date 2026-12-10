@@ -241,13 +241,13 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 13
 
-> גם לך קרה שמצאת משהו שאבד למישהו? להחזיר אבדה זה דבר צודק, גם למי שלא כל כך נחמד אלינו. ולפעמים, ככה בדיוק מתחילה חברות חדשה.
+> גם לך קרה שמצאת משהו שאבד למישהו? התורה מלמדת אותנו להחזיר אבדה, גם למי שלא כל כך נחמד אלינו. ולפעמים, ככה בדיוק מתחילה חברות חדשה.
 
 ```text
 Illustration for page 13 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, bright friendly palette, rounded friendly faces with expressive eyes, present-day Israel: apartments with balconies, kindergartens, moshav fields, Jerusalem stone, a warm Jewish family home (Shabbat candles, mezuzah, bookshelf with holy books). Calm, warm, safe mood.
 Format: 4:3 landscape.
 
-Scene: Gilad sits on a fence at sunset with his straw hat in his hands, smiling at the viewer, Balbul resting his head beside him and Shimon waving from his yard in the distance. Golden fields, long shadows, a few birds in the sky. Warm, inviting close-medium shot.
+Scene: Gilad sits on a fence at sunset wearing his straw hat, smiling at the viewer, Balbul resting his head beside him and Shimon waving from his yard in the distance. Golden fields, long shadows, a few birds in the sky. Warm, inviting close-medium shot.
 
 Characters in this picture (keep exactly this look):
 - Gilad: boy about 7, skinny and energetic, short brown hair, freckles, big hazel eyes, light olive skin, wide-brimmed yellow straw hat, green t-shirt, blue knee-length shorts, white tzitzit strings hanging at his sides, small blue knitted kippah under the hat, red sneakers

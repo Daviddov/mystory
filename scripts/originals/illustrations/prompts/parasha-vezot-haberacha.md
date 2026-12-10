@@ -70,7 +70,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 Illustration for page 3 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
 Format: 4:3 landscape.
 
-Scene: Three moments of blessing in a gentle triptych: Moshe blesses a strong man of Judah with a lion-colored cloak; a man of Zebulun with a small wooden model ship as distant sailboats glide on a blue sea; and a man of Asher beside olive trees heavy with fruit and a jar of shining oil. Each face lit with joy. Bright, varied colors.
+Scene: One single scene, no panels: old Moshe stands on a low rise and blesses the tribes gathered before him. In the front row stand three men, each with his sign: a strong man of Judah in a lion-colored cloak, a man of Zebulun holding a small wooden model ship (a blue sea with sailboats far behind), and a man of Asher holding a jar of shining olive oil beside an olive tree. Each face lit with joy. Bright, varied colors.
 
 Characters in this picture (keep exactly this look):
 - Moshe: Very old man of about 120, slender and slightly stooped, long flowing white beard and white hair, kind tired brown eyes, warm olive skin, simple light cream linen robe with a sand-colored sash, plain undyed head cloth, sandals, holds a tall plain wooden shepherd's staff. No glow or rays around his head.
@@ -160,7 +160,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 Illustration for page 9 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, bright friendly palette, rounded friendly faces with expressive eyes, present-day Israel: apartments with balconies, kindergartens, moshav fields, Jerusalem stone, a warm Jewish family home (Shabbat candles, mezuzah, bookshelf with holy books). Calm, warm, safe mood.
 Format: 4:3 landscape.
 
-Scene: A present-day synagogue of warm Jerusalem stone full of joy on Simchat Torah: men and boys in kippot dance in circles holding closed Torah scrolls in decorated velvet covers with silver crowns. Itai rides on Abba's shoulders waving his little flag, children toss candies, and women and girls clap and sing from the side. Bright festive lights, lively movement.
+Scene: A present-day synagogue of warm Jerusalem stone full of joy on Simchat Torah: men and boys in kippot dance in circles holding closed Torah scrolls in decorated velvet covers with silver crowns. Itai rides on Abba's shoulders waving his little flag, children toss candies, and, in a separate women's section behind a low wooden mechitza at the side, women with covered hair and girls clap and sing. No women among the dancing men. Bright festive lights, lively movement.
 
 Characters in this picture (keep exactly this look):
 - Itai: Present-day boy about 6, energetic, light olive skin, short curly dark-brown hair, big brown eyes, gap-toothed grin, white knitted kippah, white holiday shirt and navy trousers; signature item: a small blue-and-white paper holiday flag on a stick with no writing.
@@ -188,7 +188,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 11
 
-> ואז, מיד, גוללים את ספר התורה חזרה להתחלה. ״בראשית ברא אלוהים את השמים ואת הארץ.״ מתחילים הכול מחדש!
+> ואז, מיד, פותחים ספר תורה שני, ומתחילים מההתחלה: ״בראשית ברא אלוקים את השמים ואת הארץ.״ מתחילים הכול מחדש!
 
 ```text
 Illustration for page 11 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, bright friendly palette, rounded friendly faces with expressive eyes, present-day Israel: apartments with balconies, kindergartens, moshav fields, Jerusalem stone, a warm Jewish family home (Shabbat candles, mezuzah, bookshelf with holy books). Calm, warm, safe mood.

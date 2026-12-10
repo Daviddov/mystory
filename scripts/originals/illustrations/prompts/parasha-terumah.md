@@ -47,7 +47,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 2
 
-> יום אחד משה אמר לכל העם: “ה' רוצה שנבנה משכן, בית קטן ויפה באמצע המחנה. כל מי שהלב שלו רוצה, יביא מתנה.”
+> יום אחד משה אמר לכל העם: “ה' רוצה שנבנה לו משכן באמצע המחנה, כמו שאמר: ׳ועשו לי מקדש ושכנתי בתוכם׳. כל מי שהלב שלו רוצה, יביא מתנה.”
 
 ```text
 Illustration for page 2 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
@@ -207,7 +207,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 12
 
-> גם לך יש מה לתת: ציור, חיבוק, עזרה בעריכת השולחן, או חצי מהעוגייה. כל מתנה קטנה שבאה מהלב, עושה את העולם קצת יותר שלם.
+> גם לך יש מה לתת: ציור, חיבוק, עזרה בעריכת השולחן, או חצי מהעוגייה. כל מתנה קטנה שבאה מהלב, ה' אוהב אותה, והיא עושה את העולם קצת יותר שלם.
 
 ```text
 Illustration for page 12 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, bright friendly palette, rounded friendly faces with expressive eyes, present-day Israel: apartments with balconies, kindergartens, moshav fields, Jerusalem stone, a warm Jewish family home (Shabbat candles, mezuzah, bookshelf with holy books). Calm, warm, safe mood.

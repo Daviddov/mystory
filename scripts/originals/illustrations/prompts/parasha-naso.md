@@ -182,7 +182,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 10
 
-> ואז אהרן הכוהן ובניו מרימים ידיים ומברכים את כל העם: “יברכך ה' וישמרך. יאר ה' פניו אליך ויחנך. ישא ה' פניו אליך וישם לך שלום.”
+> וכבר ביום הראשון, אהרן הכוהן הרים ידיים, ובניו לידו, ובירך את כל העם: “יברכך ה' וישמרך. יאר ה' פניו אליך ויחנך. ישא ה' פניו אליך וישם לך שלום.”
 
 ```text
 Illustration for page 10 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.

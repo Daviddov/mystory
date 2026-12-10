@@ -118,7 +118,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 6
 
-> ביום שישי הם נוסעים לחווה. ״ולבהמה,״ מסביר אבא, ״צריכות להיות פרסות שסועות, כלומר רגל מחולקת לשניים, והיא צריכה להעלות גירה.״
+> ביום שלישי הם נוסעים לחווה. ״ולבהמה,״ מסביר אבא, ״צריכות להיות פרסות שסועות, כלומר רגל מחולקת לשניים, והיא צריכה להעלות גירה.״
 
 ```text
 Illustration for page 6 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, bright friendly palette, rounded friendly faces with expressive eyes, present-day Israel: apartments with balconies, kindergartens, moshav fields, Jerusalem stone, a warm Jewish family home (Shabbat candles, mezuzah, bookshelf with holy books). Calm, warm, safe mood.
@@ -221,7 +221,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 12
 
-> ״אבא,״ היא אומרת לפני השינה, ״התורה נתנה לנו סימנים, ואני יודעת לבדוק אותם!״ ואיזו חיה נבדוק אנחנו מחר?
+> ״אבא,״ היא אומרת לפני השינה, ״ה' נתן לנו בתורה סימנים, ואני יודעת לבדוק אותם!״ ואיזו חיה נבדוק אנחנו מחר?
 
 ```text
 Illustration for page 12 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, bright friendly palette, rounded friendly faces with expressive eyes, present-day Israel: apartments with balconies, kindergartens, moshav fields, Jerusalem stone, a warm Jewish family home (Shabbat candles, mezuzah, bookshelf with holy books). Calm, warm, safe mood.

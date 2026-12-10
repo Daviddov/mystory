@@ -53,7 +53,7 @@ async function main(): Promise<void> {
     slug: spec.slug,
     title: spec.title,
     summary: spec.summary,
-    author: "נכתב בעזרת בינה מלאכותית",
+    author: "דב בר",
     illustrator: "אויר בעזרת בינה מלאכותית",
     license: "לשימוש אישי",
     source: spec.source ?? "נכתב ואויר בעזרת בינה מלאכותית",

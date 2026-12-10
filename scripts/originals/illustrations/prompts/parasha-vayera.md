@@ -50,7 +50,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 2
 
-> אברהם ישב בפתח האוהל שלו. לאוהל היו פתחים לארבעה כיוונים, כדי שכל אורח, מכל צד, ימצא את הדלת.
+> שלושה ימים קודם לכן אברהם עשה ברית מילה, וכאב לו. ה' בא לבקר אותו, ואברהם ישב בפתח האוהל שלו. לאוהל היו פתחים לארבעה כיוונים, כדי שכל אורח, מכל צד, ימצא את הדלת.
 
 ```text
 Illustration for page 2 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
@@ -84,7 +84,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 4
 
-> ופתאום, רחוק רחוק, ראה שלושה אנשים הולכים בחום. אברהם קפץ ממקומו ורץ אליהם – ככה, בחום הגדול! ״בבקשה, בואו לנוח אצלי!״
+> ופתאום, רחוק רחוק, ראה שלושה אנשים הולכים בחום. אברהם ביקש מה' שיחכה לו רגע, קפץ ממקומו ורץ אליהם – ככה, בחום הגדול! ״בבקשה, בואו לנוח אצלי!״
 
 ```text
 Illustration for page 4 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
@@ -162,7 +162,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 Illustration for page 8 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
 Format: 4:3 landscape.
 
-Scene: One of the Three Guests speaks kindly to Abraham under the oak, one hand gently raised. In the foreground, just inside the doorway of Abraham's Tent, Sarah listens from behind the tent cloth, her eyes wide with surprise. Composition split between the guests outside and Sarah close in the foreground, late afternoon light.
+Scene: One of the Three Guests speaks kindly to Abraham under the oak, one hand gently raised. In the foreground, just inside the doorway of Abraham's Tent, Sarah listens from behind the tent cloth, her eyes wide with surprise. Composition split between the guests outside and Sarah close in the foreground, late afternoon light. Sarah is the same elderly woman (about 90) as in the rest of the book, wrinkled kind face, cream head-scarf covering all her hair.
 
 Characters in this picture (keep exactly this look):
 - Sarah: elderly gentle woman, about 70-looking, slim, olive skin, kind wrinkled face with smile lines, dark expressive eyes, long deep-blue wool dress, cream head-scarf covering all her hair, a thin silver bracelet on her right wrist
@@ -192,7 +192,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 10
 
-> ובאמת, אחרי שנה נולד לאברהם ולשרה תינוק קטן ומתוק. הם קראו לו יצחק, כי הוא הביא איתו המון צחוק.
+> ובאמת, אחרי שנה נולד לאברהם ולשרה תינוק קטן ומתוק. הם קראו לו יצחק, כי הוא הביא איתו המון צחוק. וכשהיה בן שמונה ימים, אברהם מל אותו, כמו שה' ציווה.
 
 ```text
 Illustration for page 10 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
@@ -217,7 +217,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 Illustration for page 11 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
 Format: 4:3 landscape.
 
-Scene: A happy celebration outside Abraham's Tent: Sarah lifts Baby Isaac up high, laughing, while neighbors in simple robes and head-scarves gather around clapping and smiling, children dancing, Abraham laughing among them. Platters of food on rugs. Wide shot, bright festive afternoon light, everyone laughing.
+Scene: A happy celebration outside Abraham's Tent: Sarah lifts Baby Isaac up high, laughing, while neighbors in simple robes and head-scarves gather around clapping and smiling, children dancing, Abraham laughing among them. Platters of food on rugs. Wide shot, bright festive afternoon light, everyone laughing. Every man and boy, including the running children, wears a head-cloth or cap.
 
 Characters in this picture (keep exactly this look):
 - Sarah: elderly gentle woman, about 70-looking, slim, olive skin, kind wrinkled face with smile lines, dark expressive eyes, long deep-blue wool dress, cream head-scarf covering all her hair, a thin silver bracelet on her right wrist

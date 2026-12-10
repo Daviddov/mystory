@@ -105,7 +105,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 6
 
-> והמים הגיעו לו עד הסנטר! הלב שלו דפק חזק, אבל הוא לא חזר אחורה.
+> והמים הגיעו לו עד הסנטר! הלב שלו דפק חזק, אבל הוא לא חזר אחורה. הוא התפלל: “הושיעני, ה'!”
 
 ```text
 Illustration for page 6 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
@@ -121,7 +121,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 7
 
-> משה הרים את המטה מעל הים, ורוח חזקה נשבה כל הלילה. והים... נבקע לשניים! חומה של מים מימין, וחומה של מים משמאל.
+> משה הרים את המטה מעל הים, וה' שלח רוח חזקה כל הלילה. והים... נבקע לשניים! חומה של מים מימין, וחומה של מים משמאל.
 
 ```text
 Illustration for page 7 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
@@ -182,7 +182,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 11
 
-> במדבר לא היה אוכל. אבל בכל בוקר ירד מהשמיים מן: פתיתים קטנים ולבנים, מתוקים כמו עוגיות בדבש.
+> במדבר לא היה אוכל. אבל בכל בוקר ה' הוריד מהשמיים מן: פתיתים קטנים ולבנים, מתוקים כמו עוגיות בדבש.
 
 ```text
 Illustration for page 11 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.

@@ -31,7 +31,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 1
 
-> בפינת האוהל של אהרן הכוהן נשען מקל עץ. מקל פשוט, חום, עם כמה סדקים קטנים. כל יום אהרן לוקח אותו ביד כשהוא הולך במחנה, והמקל שומע הכול: את הילדים צוחקים, את הכבשים פועות, ואת הרוח המדברית שורקת בין האוהלים.
+> בפינת האוהל של אהרן הכוהן נשען מקל עץ. מקל פשוט, חום, עם כמה סדקים קטנים. כל יום אהרן לוקח אותו ביד כשהוא הולך במחנה, והמקל שומע הכול: את הילדים צוחקים, את הכבשות פועות, ואת הרוח המדברית שורקת בין האוהלים.
 
 ```text
 Illustration for page 1 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
@@ -67,7 +67,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 3
 
-> המקל מרגיש שהיד של אהרן רועדת קצת. אהרן לא צועק בחזרה. משה שולח לקרוא לדתן ולאבירם, החברים של קורח, כדי לדבר איתם. “לא נבוא!” הם עונים. והכעס רק גדל, כמו מדורה שזורקים לתוכה עוד ועוד עצים.
+> המקל מרגיש שהיד של אהרן רועדת קצת. אהרן לא צועק בחזרה. משה שולח לקרוא לדתן ולאבירם, החברים של קורח, כדי לדבר איתם. “לא נעלה!” הם עונים. והכעס רק גדל, כמו מדורה שזורקים לתוכה עוד ועוד עצים.
 
 ```text
 Illustration for page 3 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
@@ -125,7 +125,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 Illustration for page 6 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
 Format: 4:3 landscape.
 
-Scene: Inside the dark Tent of Meeting, twelve plain staffs lie side by side on the floor before the golden Ark of the Covenant, which is covered and softly gleaming. Aaron's Staff lies among them, dry and ordinary. A thin ray of moonlight falls across them. Hushed, mysterious, low camera close to the floor.
+Scene: Inside the dark Tent of Meeting, exactly twelve plain staffs (count them: 12) lie side by side on the floor before the golden Ark of the Covenant, which is covered and softly gleaming. Aaron's Staff lies among them, dry and ordinary, with no letters or marks on any staff. A thin ray of moonlight falls across them. Hushed, mysterious, low camera close to the floor.
 
 Characters in this picture (keep exactly this look):
 - Aaron's Staff: A plain wooden walking staff about as tall as a man, warm brown almond wood, slightly crooked, with a few small cracks and a smooth worn grip at the top; gives a gentle sense of personality through its pose and the light on it, but has no face. Later it carries a few carved abstract marks (no readable letters).
@@ -187,7 +187,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 10
 
-> והמקל הפורח? ה' אומר למשה לשים אותו ליד ארון הברית, למזכרת. “כדי שכולם יזכרו,” אומר משה, “שלא צריך לריב על מי הכי חשוב.” והמקל, שהיה פעם סתם מקל, עומד שם גאה ושקט, מלא פרחים.
+> והמקל הפורח? ה' אומר למשה לשים אותו ליד ארון הברית, לאות. “כדי שכולם יזכרו,” אומר משה, “שה' בחר באהרן, ולא יתלוננו עוד.” והמקל, שהיה פעם סתם מקל, עומד שם גאה ושקט, מלא פרחים.
 
 ```text
 Illustration for page 10 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.

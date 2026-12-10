@@ -32,7 +32,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 1
 
-> טק־טק־טק. טק־טק. טק. בצלאל דפק את המסמר האחרון, והניח את הפטיש. “גמרנו,” לחש. “המשכן גמור!”
+> טק־טק־טק. טק־טק. טק. בצלאל הקיש בפטיש על טבעת הזהב האחרונה, והניח את הפטיש. “גמרנו,” לחש. “כל חלקי המשכן מוכנים!”
 
 ```text
 Illustration for page 1 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
@@ -116,7 +116,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 6
 
-> משה הסתכל סביב. ופתאום הרים את העיניים, והצביע למעלה: “הנה! הווים!” הווים הקטנים, שעל העמודים, שעליהם תולים את הווילונות. הם עשויים מהכסף הזה!
+> ה' האיר את עיניו של משה. הוא הרים את העיניים, והצביע למעלה: “הנה! הווים!” הווים הקטנים, שעל העמודים, שעליהם תולים את הווילונות. הם עשויים מהכסף הזה!
 
 ```text
 Illustration for page 6 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
@@ -191,7 +191,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 Illustration for page 10 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
 Format: 4:3 landscape.
 
-Scene: Moses sets up the Mishkan: standing the wooden boards one beside another on their silver bases, with helpers lifting huge colorful curtains over the top. All around, the whole people stand in a big circle holding their breath, children on fathers' shoulders. Early spring morning, wide panoramic shot.
+Scene: Moses alone sets up the Mishkan: he lifts a golden wooden board, and it rises upright by itself into its silver base beside the other boards, as if light as a feather. No other workers, no ladders. All around, the whole people stand in a big circle holding their breath, children on fathers' shoulders, every man and boy with his head covered. No emblems, figures or winged shapes on any curtain. Early spring morning, wide panoramic shot.
 
 Characters in this picture (keep exactly this look):
 - Moses: tall slender man about 80 but strong, long beard brown turning grey, kind deep-set brown eyes, olive skin, undyed cream wool robe with a brown striped mantle, brown head cloth, plain wooden shepherd's staff

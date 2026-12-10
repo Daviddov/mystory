@@ -12,7 +12,7 @@ Show each character full-body from the front and in three-quarter view, on a pla
 - Little Camel: the smallest, youngest camel of the caravan: light-tan fluffy fur, long curly eyelashes, big gentle sleepy eyes, a little blue tassel on its halter
 - Camels: nine tall grown camels of the caravan, sandy-brown fur, droopy tired eyelids, red-and-cream woven saddle blankets with bundles and bags tied on
 - Isaac: gentle young man, about 30-looking, tall and strong, olive skin, warm dark-brown eyes, short curly dark-brown hair, short neat dark beard, sage-green knee-length wool tunic with a brown leather belt, cream head-cloth, leather sandals
-- Laban: Rebecca's older brother, young man about 22-looking, olive skin, black hair and a thin black beard, sharp dark eyes, bright orange robe with a gold-colored sash
+- Laban: Rebecca's older brother, young man about 22-looking, olive skin, black hair and a thin black beard, sharp dark eyes, bright orange robe with a gold-colored sash, a rust-brown head-cloth covering his hair
 - Rebecca's Mother: woman about 45-looking, plump and warm, olive skin, brown eyes, long dark-green dress, brown head-scarf covering all her hair
 
 Rules: No text, letters, words or numbers anywhere in the picture (no signs, no writing on scrolls or tablets — show tablets with abstract marks only). Never depict God in any form: no face, hand, figure or silhouette in the sky. When the story needs God's presence, show only the effect (a soft warm light, a cloud, wind, the scene reacting). No Christian or other religious iconography: no halos, no crosses, no church buildings, no winged cherub-babies, no stained-glass look. Angels, when the story requires them, are tall gentle figures in plain white robes made of soft light, without wings and without halos. Head coverings are mandatory: every man and every boy ALWAYS has his head covered (a kippah, a tallit over the head, or in ancient settings the hood or corner of his robe or cloak drawn over his head, or a tied head-cloth); never a bare head, whatever the character description says about hair. Women and married women keep head coverings, tzitzit for men and boys where fitting in later periods, modest clothing for everyone. No violence, blood, weapons in use, injuries, dead bodies or frightening monsters. Hard moments are shown through feelings and aftermath (faces, hugs, an empty place, a gentle sky). Every character keeps the same face, age, hair, clothes and colors on every page, exactly as in the character list. One clear scene per picture, a main focus that a young child can read at a glance.
@@ -54,7 +54,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 2
 
-> ״הממממ,״ נאנחו הגמלים. הלשונות שלהם היו יבשות, כי הם הלכו במדבר הרבה הרבה ימים.
+> ״הממממ,״ נאנחו הגמלים. הלשונות שלהם היו יבשות. הדרך הייתה ארוכה מאוד, אבל ה' עשה נס, והם הגיעו בתוך יום אחד!
 
 ```text
 Illustration for page 2 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
@@ -211,7 +211,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 11
 
-> אליעזר נתן לרבקה צמידים ונזם מזהב, וסיפר למשפחה שלה הכול. ורבקה אמרה: ״אני רוצה ללכת.״
+> אליעזר נתן לרבקה צמידים ונזם מזהב. כששמע שהיא מהמשפחה של אברהם, השתחווה ואמר: ״ברוך ה', שהוביל אותי בדרך!״ הוא סיפר למשפחה שלה הכול, ורבקה אמרה: ״אני רוצה ללכת.״
 
 ```text
 Illustration for page 11 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
@@ -222,7 +222,7 @@ Scene: Inside a mud-brick house lit by oil lamps: Rebecca wears shining gold bra
 Characters in this picture (keep exactly this look):
 - Rebecca: kind energetic girl, about 14-looking, slim, olive skin, big warm brown eyes, one long dark braid down her back, rose-red long dress with a cream sash, light cream head-scarf, barefoot or simple sandals, carries a round terracotta water jug on her shoulder
 - Eliezer: Abraham's loyal servant, man about 60-looking, broad shoulders, olive skin, grey-and-black short beard, gentle thoughtful eyes, dusty sand-colored travel robe with a dark-blue sash, blue head-cloth, holds a wooden walking stick
-- Laban: Rebecca's older brother, young man about 22-looking, olive skin, black hair and a thin black beard, sharp dark eyes, bright orange robe with a gold-colored sash
+- Laban: Rebecca's older brother, young man about 22-looking, olive skin, black hair and a thin black beard, sharp dark eyes, bright orange robe with a gold-colored sash, a rust-brown head-cloth covering his hair
 - Rebecca's Mother: woman about 45-looking, plump and warm, olive skin, brown eyes, long dark-green dress, brown head-scarf covering all her hair
 
 Rules: No text, letters, words or numbers anywhere in the picture (no signs, no writing on scrolls or tablets — show tablets with abstract marks only). Never depict God in any form: no face, hand, figure or silhouette in the sky. When the story needs God's presence, show only the effect (a soft warm light, a cloud, wind, the scene reacting). No Christian or other religious iconography: no halos, no crosses, no church buildings, no winged cherub-babies, no stained-glass look. Angels, when the story requires them, are tall gentle figures in plain white robes made of soft light, without wings and without halos. Head coverings are mandatory: every man and every boy ALWAYS has his head covered (a kippah, a tallit over the head, or in ancient settings the hood or corner of his robe or cloak drawn over his head, or a tied head-cloth); never a bare head, whatever the character description says about hair. Women and married women keep head coverings, tzitzit for men and boys where fitting in later periods, modest clothing for everyone. No violence, blood, weapons in use, injuries, dead bodies or frightening monsters. Hard moments are shown through feelings and aftermath (faces, hugs, an empty place, a gentle sky). Every character keeps the same face, age, hair, clothes and colors on every page, exactly as in the character list. One clear scene per picture, a main focus that a young child can read at a glance.
@@ -230,13 +230,13 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 12
 
-> רבקה רכבה על גמל עד לארץ כנען. שם, בשדה, פגשה את יצחק. יצחק אהב אותה מאוד, ובאוהל שלהם שוב היה אור ושמחה.
+> רבקה רכבה על גמל עד לארץ כנען. שם, בשדה, עמד יצחק והתפלל תפילת מנחה. יצחק נשא את רבקה לאישה, והביא אותה אל האוהל של שרה אמו – ושוב דלק שם הנר, ושוב היה בו אור ושמחה. ויצחק אהב אותה מאוד.
 
 ```text
 Illustration for page 12 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
 Format: 4:3 landscape.
 
-Scene: Late afternoon in a field in Canaan: Rebecca, riding on a camel with Eliezer leading it, looks toward Isaac who walks across the field toward them with a happy, warm smile. A tent glows with lamplight in the background. Wide shot, golden-green field, soft sunset light, a joyful meeting.
+Scene: Late afternoon in a field in Canaan: Isaac stands in the middle of the field praying the afternoon prayer, eyes closed, hands gently folded, facing the sunset. In the middle distance Rebecca, riding on a camel with Eliezer leading it, looks toward him. A tent glows with lamplight in the background. One single continuous scene with no seams or strips from other pictures. Wide shot, golden-green field, soft sunset light, calm and joyful.
 
 Characters in this picture (keep exactly this look):
 - Rebecca: kind energetic girl, about 14-looking, slim, olive skin, big warm brown eyes, one long dark braid down her back, rose-red long dress with a cream sash, light cream head-scarf, barefoot or simple sandals, carries a round terracotta water jug on her shoulder

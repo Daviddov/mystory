@@ -36,7 +36,7 @@
   "origin": "manual",
   "viewCount": 1,
   "createdAt": "2026-09-09T07:00:00.000Z",
-  "updatedAt": "2026-11-11T18:58:57.018Z",
+  "updatedAt": "2026-11-26T16:28:50.008Z",
   "publishedAt": "2026-09-09T07:00:00.000Z",
   "language": "he",
   "pages": [
@@ -44,43 +44,57 @@
       "index": 0,
       "text": "הכוכב הקטן מפהק. הגיע הזמן לישון.",
       "textNikud": "הַכּוֹכָב הַקָּטָן מְפַהֵק. הִגִּיעַ הַזְּמַן לִישֹׁן.",
-      "image": "books/seed-star/page-01.svg"
+      "image": "books/seed-star/page-01.svg",
+      "audio": "books/seed-star/narration-01-4314da5551.mp3",
+      "audioSource": "recorded"
     },
     {
       "index": 1,
       "text": "לילה טוב, ענן רך.",
       "textNikud": "לַיְלָה טוֹב, עָנָן רַךְ.",
-      "image": "books/seed-star/page-02.svg"
+      "image": "books/seed-star/page-02.svg",
+      "audio": "books/seed-star/narration-02-f1ad530485.mp3",
+      "audioSource": "recorded"
     },
     {
       "index": 2,
       "text": "לילה טוב, ירח עגול.",
       "textNikud": "לַיְלָה טוֹב, יָרֵחַ עָגֹל.",
-      "image": "books/seed-star/page-03.svg"
+      "image": "books/seed-star/page-03.svg",
+      "audio": "books/seed-star/narration-03-c64bcf4c50.mp3",
+      "audioSource": "recorded"
     },
     {
       "index": 3,
       "text": "לילה טוב, ינשוף ער.",
       "textNikud": "לַיְלָה טוֹב, יַנְשׁוּף עֵר.",
-      "image": "books/seed-star/page-04.svg"
+      "image": "books/seed-star/page-04.svg",
+      "audio": "books/seed-star/narration-04-2375fd29b0.mp3",
+      "audioSource": "recorded"
     },
     {
       "index": 4,
       "text": "לילה טוב, ים שקט.",
       "textNikud": "לַיְלָה טוֹב, יָם שָׁקֵט.",
-      "image": "books/seed-star/page-05.svg"
+      "image": "books/seed-star/page-05.svg",
+      "audio": "books/seed-star/narration-05-61f94a2f50.mp3",
+      "audioSource": "recorded"
     },
     {
       "index": 5,
       "text": "לילה טוב, בית קטן עם חלון מואר.",
       "textNikud": "לַיְלָה טוֹב, בַּיִת קָטָן עִם חַלּוֹן מוּאָר.",
-      "image": "books/seed-star/page-06.svg"
+      "image": "books/seed-star/page-06.svg",
+      "audio": "books/seed-star/narration-06-4f5c0a1f69.mp3",
+      "audioSource": "recorded"
     },
     {
       "index": 6,
       "text": "הכוכב עוצם עיניים. ששש... לילה טוב.",
       "textNikud": "הַכּוֹכָב עוֹצֵם עֵינַיִם. שְׁשְׁשְׁ... לַיְלָה טוֹב.",
-      "image": "books/seed-star/page-07.svg"
+      "image": "books/seed-star/page-07.svg",
+      "audio": "books/seed-star/narration-07-8c4b8765a2.mp3",
+      "audioSource": "recorded"
     }
   ]
 }

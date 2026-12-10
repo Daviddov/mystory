@@ -103,7 +103,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 Illustration for page 5 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, bright friendly palette, rounded friendly faces with expressive eyes, present-day Israel: apartments with balconies, kindergartens, moshav fields, Jerusalem stone, a warm Jewish family home (Shabbat candles, mezuzah, bookshelf with holy books). Calm, warm, safe mood.
 Format: 4:3 landscape.
 
-Scene: A gentle three-part sequence flowing across one picture without borders: in the morning Yoav waters the pot with a small green watering can; at noon he slides the pot into a patch of sunlight; in the evening he sits beside it, talking to it lovingly. The sky changes from pink to bright blue to purple. Rhythmic, caring mood.
+Scene: One single morning scene (Yoav appears only once): Yoav kneels by the clay pot on the sunny windowsill and carefully waters it with a small green watering can. The soil in the pot is completely bare and brown, with no sprout at all. Soft pink morning light, caring, patient mood.
 
 Characters in this picture (keep exactly this look):
 - Yoav: Boy of about 5, small and round-cheeked, light olive skin, big shining brown eyes, short straight dark-brown hair with a cowlick, a small red knitted kippah with a clip. Wears a sky-blue sweatshirt with a little sun print, grey track pants and white sneakers; outside in the rain bright yellow rubber boots and a yellow raincoat. Signature item: the yellow rubber boots.
@@ -130,7 +130,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 7
 
-> ״ה' מבטיח,״ אומרת סבתא, ״שאם נלך בדרך הטובה, יבוא הגשם בזמן, העצים ייתנו פרי, ויהיה שלום בארץ.״
+> ״ה' מבטיח,״ אומרת סבתא, ״שאם נלמד תורה ונקיים את המצוות, יבוא הגשם בזמן, העצים ייתנו פרי, ויהיה שלום בארץ.״
 
 ```text
 Illustration for page 7 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, bright friendly palette, rounded friendly faces with expressive eyes, present-day Israel: apartments with balconies, kindergartens, moshav fields, Jerusalem stone, a warm Jewish family home (Shabbat candles, mezuzah, bookshelf with holy books). Calm, warm, safe mood.
@@ -147,7 +147,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 8
 
-> ״הדרך הטובה זה כמו שאני מטפל בזרע?״ שואל יואב. ״בדיוק,״ מחייכת סבתא. ״מעשה טוב קטן, כל יום, והוא מצמיח עוד ועוד טוב.״
+> ״ללמוד תורה ולעשות מצוות זה כמו לטפל בזרע?״ שואל יואב. ״בדיוק,״ מחייכת סבתא. ״קצת כל יום, והוא מצמיח עוד ועוד טוב.״
 
 ```text
 Illustration for page 8 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, bright friendly palette, rounded friendly faces with expressive eyes, present-day Israel: apartments with balconies, kindergartens, moshav fields, Jerusalem stone, a warm Jewish family home (Shabbat candles, mezuzah, bookshelf with holy books). Calm, warm, safe mood.
@@ -214,7 +214,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 12
 
-> גם מעשה טוב קטן הוא כמו זרע. משקים אותו כל יום, בסבלנות ובאהבה, ויום אחד, הוא יצמח ויגדל.
+> גם כל מצווה קטנה וכל מילה של תורה הן כמו זרע. משקים אותן כל יום, בסבלנות ובאהבה, וה' מצמיח מהן עוד ועוד טוב.
 
 ```text
 Illustration for page 12 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, bright friendly palette, rounded friendly faces with expressive eyes, present-day Israel: apartments with balconies, kindergartens, moshav fields, Jerusalem stone, a warm Jewish family home (Shabbat candles, mezuzah, bookshelf with holy books). Calm, warm, safe mood.

@@ -691,97 +691,6 @@
     "updatedAt": "2026-11-03T17:27:35.267Z"
   },
   {
-    "id": "707terpgk5n5",
-    "bookId": "letsread-84af2ae8-7434-4a09-a4d3-55ae33d2de6a",
-    "userId": "u_m3ipvar7h1mb",
-    "title": "ההקלטה שלי",
-    "status": "private",
-    "pages": [
-      {
-        "index": 0,
-        "audio": "books/letsread-84af2ae8-7434-4a09-a4d3-55ae33d2de6a/rec/707terpgk5n5/p1-r20uk055z437.webm"
-      },
-      {
-        "index": 1,
-        "audio": "books/letsread-84af2ae8-7434-4a09-a4d3-55ae33d2de6a/rec/707terpgk5n5/p2-u3f1z5kdhh22.webm"
-      },
-      {
-        "index": 2,
-        "audio": "books/letsread-84af2ae8-7434-4a09-a4d3-55ae33d2de6a/rec/707terpgk5n5/p3-y2bdhptjyl25.webm"
-      },
-      {
-        "index": 3,
-        "audio": "books/letsread-84af2ae8-7434-4a09-a4d3-55ae33d2de6a/rec/707terpgk5n5/p4-5s5e6smd5mpz.webm"
-      },
-      {
-        "index": 4,
-        "audio": "books/letsread-84af2ae8-7434-4a09-a4d3-55ae33d2de6a/rec/707terpgk5n5/p5-usxeh5pzs1h2.webm"
-      },
-      {
-        "index": 5,
-        "audio": "books/letsread-84af2ae8-7434-4a09-a4d3-55ae33d2de6a/rec/707terpgk5n5/p6-710t9k5szadh.webm"
-      },
-      {
-        "index": 6,
-        "audio": "books/letsread-84af2ae8-7434-4a09-a4d3-55ae33d2de6a/rec/707terpgk5n5/p7-54mzo1nr3gsk.webm"
-      },
-      {
-        "index": 7,
-        "audio": "books/letsread-84af2ae8-7434-4a09-a4d3-55ae33d2de6a/rec/707terpgk5n5/p8-rk4218k8ddh7.webm"
-      },
-      {
-        "index": 8,
-        "audio": "books/letsread-84af2ae8-7434-4a09-a4d3-55ae33d2de6a/rec/707terpgk5n5/p9-a5itwr0x0tlb.webm"
-      },
-      {
-        "index": 10,
-        "audio": "books/letsread-84af2ae8-7434-4a09-a4d3-55ae33d2de6a/rec/707terpgk5n5/p11-p0hvh1jf6aaa.webm"
-      },
-      {
-        "index": 11,
-        "audio": "books/letsread-84af2ae8-7434-4a09-a4d3-55ae33d2de6a/rec/707terpgk5n5/p12-m1hh2wyyw7yj.webm"
-      },
-      {
-        "index": 12,
-        "audio": "books/letsread-84af2ae8-7434-4a09-a4d3-55ae33d2de6a/rec/707terpgk5n5/p13-vbvvehgj08dm.webm"
-      },
-      {
-        "index": 13,
-        "audio": "books/letsread-84af2ae8-7434-4a09-a4d3-55ae33d2de6a/rec/707terpgk5n5/p14-v9eb3xs12mj5.webm"
-      },
-      {
-        "index": 14,
-        "audio": "books/letsread-84af2ae8-7434-4a09-a4d3-55ae33d2de6a/rec/707terpgk5n5/p15-bkni4oh6i8dg.webm"
-      },
-      {
-        "index": 15,
-        "audio": "books/letsread-84af2ae8-7434-4a09-a4d3-55ae33d2de6a/rec/707terpgk5n5/p16-vdzok95uttbz.webm"
-      },
-      {
-        "index": 16,
-        "audio": "books/letsread-84af2ae8-7434-4a09-a4d3-55ae33d2de6a/rec/707terpgk5n5/p17-jyuwi361sizo.webm"
-      },
-      {
-        "index": 17,
-        "audio": "books/letsread-84af2ae8-7434-4a09-a4d3-55ae33d2de6a/rec/707terpgk5n5/p18-l7w2ucxbcxdq.webm"
-      },
-      {
-        "index": 18,
-        "audio": "books/letsread-84af2ae8-7434-4a09-a4d3-55ae33d2de6a/rec/707terpgk5n5/p19-f7ze4ti4joq0.webm"
-      },
-      {
-        "index": 19,
-        "audio": "books/letsread-84af2ae8-7434-4a09-a4d3-55ae33d2de6a/rec/707terpgk5n5/p20-zbj75o7aj1u4.webm"
-      },
-      {
-        "index": 20,
-        "audio": "books/letsread-84af2ae8-7434-4a09-a4d3-55ae33d2de6a/rec/707terpgk5n5/p21-qfnymas683ts.webm"
-      }
-    ],
-    "createdAt": "2026-11-03T17:28:37.536Z",
-    "updatedAt": "2026-11-04T17:18:20.507Z"
-  },
-  {
     "id": "56wr8377tyc6",
     "bookId": "ai-hershele-hapanim-hamefuchamim",
     "userId": "u_m3ipvar7h1mb",
@@ -898,5 +807,379 @@
     ],
     "createdAt": "2026-11-03T17:35:46.954Z",
     "updatedAt": "2026-11-04T17:45:41.915Z"
+  },
+  {
+    "id": "und33wrjpvmg",
+    "bookId": "ai-mashal-ilan",
+    "userId": "u_m3ipvar7h1mb",
+    "title": "ההקלטה שלי",
+    "status": "private",
+    "pages": [
+      {
+        "index": 0,
+        "audio": "books/ai-mashal-ilan/rec/und33wrjpvmg/p1-b5wmvy8zf8mj.webm"
+      },
+      {
+        "index": 1,
+        "audio": "books/ai-mashal-ilan/rec/und33wrjpvmg/p2-ttctobc3vxhi.webm"
+      },
+      {
+        "index": 2,
+        "audio": "books/ai-mashal-ilan/rec/und33wrjpvmg/p3-0wvc4mdqwwi6.webm"
+      },
+      {
+        "index": 3,
+        "audio": "books/ai-mashal-ilan/rec/und33wrjpvmg/p4-9quuem63tgpi.webm"
+      },
+      {
+        "index": 4,
+        "audio": "books/ai-mashal-ilan/rec/und33wrjpvmg/p5-0nzoqh882ksf.webm"
+      },
+      {
+        "index": 5,
+        "audio": "books/ai-mashal-ilan/rec/und33wrjpvmg/p6-ylq5o1k4zkl9.webm"
+      },
+      {
+        "index": 6,
+        "audio": "books/ai-mashal-ilan/rec/und33wrjpvmg/p7-sg499xkd39ze.webm"
+      },
+      {
+        "index": 7,
+        "audio": "books/ai-mashal-ilan/rec/und33wrjpvmg/p8-n811ldnbx399.webm"
+      },
+      {
+        "index": 8,
+        "audio": "books/ai-mashal-ilan/rec/und33wrjpvmg/p9-o03lguquxt8w.webm"
+      },
+      {
+        "index": 9,
+        "audio": "books/ai-mashal-ilan/rec/und33wrjpvmg/p10-jcixl8qwq722.webm"
+      },
+      {
+        "index": 10,
+        "audio": "books/ai-mashal-ilan/rec/und33wrjpvmg/p11-3va92bp8ugyy.webm"
+      },
+      {
+        "index": 11,
+        "audio": "books/ai-mashal-ilan/rec/und33wrjpvmg/p12-meqxak2c7eu5.webm"
+      },
+      {
+        "index": 12,
+        "audio": "books/ai-mashal-ilan/rec/und33wrjpvmg/p13-i44hn12oc78o.webm"
+      }
+    ],
+    "createdAt": "2026-11-18T17:52:04.908Z",
+    "updatedAt": "2026-11-18T17:56:05.532Z"
+  },
+  {
+    "id": "zmhiigngpokn",
+    "bookId": "ai-chelm-red-string",
+    "userId": "u_m3ipvar7h1mb",
+    "title": "ההקלטה שלי",
+    "status": "private",
+    "pages": [
+      {
+        "index": 0,
+        "audio": "books/ai-chelm-red-string/rec/zmhiigngpokn/p1-yre4magg0nur.webm"
+      },
+      {
+        "index": 1,
+        "audio": "books/ai-chelm-red-string/rec/zmhiigngpokn/p2-rt355x9psexg.webm"
+      },
+      {
+        "index": 2,
+        "audio": "books/ai-chelm-red-string/rec/zmhiigngpokn/p3-1js7zn8xjkgq.webm"
+      },
+      {
+        "index": 3,
+        "audio": "books/ai-chelm-red-string/rec/zmhiigngpokn/p4-v8tovik89kxf.webm"
+      },
+      {
+        "index": 4,
+        "audio": "books/ai-chelm-red-string/rec/zmhiigngpokn/p5-tedfqzzxpqa1.webm"
+      },
+      {
+        "index": 5,
+        "audio": "books/ai-chelm-red-string/rec/zmhiigngpokn/p6-o3vwhb8kjsfj.webm"
+      },
+      {
+        "index": 6,
+        "audio": "books/ai-chelm-red-string/rec/zmhiigngpokn/p7-4fd4ta674e8n.webm"
+      },
+      {
+        "index": 7,
+        "audio": "books/ai-chelm-red-string/rec/zmhiigngpokn/p8-tbjpew6v94nq.webm"
+      },
+      {
+        "index": 8,
+        "audio": "books/ai-chelm-red-string/rec/zmhiigngpokn/p9-13m25pzsxxbu.webm"
+      },
+      {
+        "index": 9,
+        "audio": "books/ai-chelm-red-string/rec/zmhiigngpokn/p10-cf5qt6ict151.webm"
+      },
+      {
+        "index": 10,
+        "audio": "books/ai-chelm-red-string/rec/zmhiigngpokn/p11-vto8jswrlz4b.webm"
+      },
+      {
+        "index": 11,
+        "audio": "books/ai-chelm-red-string/rec/zmhiigngpokn/p12-060g20v6pfu6.webm"
+      },
+      {
+        "index": 12,
+        "audio": "books/ai-chelm-red-string/rec/zmhiigngpokn/p13-8zm7fnjmtuik.webm"
+      }
+    ],
+    "createdAt": "2026-11-18T17:57:15.647Z",
+    "updatedAt": "2026-11-18T18:01:31.105Z"
+  },
+  {
+    "id": "vacneluzim23",
+    "bookId": "ai-chelm-the-hole",
+    "userId": "u_m3ipvar7h1mb",
+    "title": "ההקלטה שלי",
+    "status": "private",
+    "pages": [
+      {
+        "index": 0,
+        "audio": "books/ai-chelm-the-hole/rec/vacneluzim23/p1-hb3jd3me4w2r.webm"
+      },
+      {
+        "index": 1,
+        "audio": "books/ai-chelm-the-hole/rec/vacneluzim23/p2-kiur8lwopqep.webm"
+      },
+      {
+        "index": 2,
+        "audio": "books/ai-chelm-the-hole/rec/vacneluzim23/p3-g0d0jzr8pstt.webm"
+      },
+      {
+        "index": 3,
+        "audio": "books/ai-chelm-the-hole/rec/vacneluzim23/p4-o9spob7udo8z.webm"
+      },
+      {
+        "index": 4,
+        "audio": "books/ai-chelm-the-hole/rec/vacneluzim23/p5-e7t8og4cbkto.webm"
+      },
+      {
+        "index": 5,
+        "audio": "books/ai-chelm-the-hole/rec/vacneluzim23/p6-yfmy2qdr0h01.webm"
+      },
+      {
+        "index": 6,
+        "audio": "books/ai-chelm-the-hole/rec/vacneluzim23/p7-17l4kkitqx6c.webm"
+      },
+      {
+        "index": 7,
+        "audio": "books/ai-chelm-the-hole/rec/vacneluzim23/p8-l4cywbib81g1.webm"
+      },
+      {
+        "index": 8,
+        "audio": "books/ai-chelm-the-hole/rec/vacneluzim23/p9-l8nwtko2j9um.webm"
+      },
+      {
+        "index": 9,
+        "audio": "books/ai-chelm-the-hole/rec/vacneluzim23/p10-oulucmuow026.webm"
+      },
+      {
+        "index": 10,
+        "audio": "books/ai-chelm-the-hole/rec/vacneluzim23/p11-ffa5z23s6d14.webm"
+      },
+      {
+        "index": 11,
+        "audio": "books/ai-chelm-the-hole/rec/vacneluzim23/p12-9o74anlgmh5x.webm"
+      }
+    ],
+    "createdAt": "2026-11-18T18:02:22.318Z",
+    "updatedAt": "2026-11-18T18:05:54.362Z"
+  },
+  {
+    "id": "itoq4r5eg6mj",
+    "bookId": "ai-mashal-hayareach",
+    "userId": "u_m3ipvar7h1mb",
+    "title": "ההקלטה שלי",
+    "status": "private",
+    "pages": [
+      {
+        "index": 0,
+        "audio": "books/ai-mashal-hayareach/rec/itoq4r5eg6mj/p1-ls1s0u833zhf.webm"
+      },
+      {
+        "index": 1,
+        "audio": "books/ai-mashal-hayareach/rec/itoq4r5eg6mj/p2-lgixjnnwar4s.webm"
+      },
+      {
+        "index": 2,
+        "audio": "books/ai-mashal-hayareach/rec/itoq4r5eg6mj/p3-zctsbibv2zjw.webm"
+      },
+      {
+        "index": 3,
+        "audio": "books/ai-mashal-hayareach/rec/itoq4r5eg6mj/p4-9ul58ausjppf.webm"
+      },
+      {
+        "index": 4,
+        "audio": "books/ai-mashal-hayareach/rec/itoq4r5eg6mj/p5-ml5smo92iq9h.webm"
+      },
+      {
+        "index": 5,
+        "audio": "books/ai-mashal-hayareach/rec/itoq4r5eg6mj/p6-u0twmbamkem6.webm"
+      },
+      {
+        "index": 6,
+        "audio": "books/ai-mashal-hayareach/rec/itoq4r5eg6mj/p7-n2grwxgw99w6.webm"
+      },
+      {
+        "index": 7,
+        "audio": "books/ai-mashal-hayareach/rec/itoq4r5eg6mj/p8-z1i3lfhakyjr.webm"
+      },
+      {
+        "index": 8,
+        "audio": "books/ai-mashal-hayareach/rec/itoq4r5eg6mj/p9-kzsiybp548f8.webm"
+      },
+      {
+        "index": 9,
+        "audio": "books/ai-mashal-hayareach/rec/itoq4r5eg6mj/p10-9lxaftj5p1xd.webm"
+      },
+      {
+        "index": 10,
+        "audio": "books/ai-mashal-hayareach/rec/itoq4r5eg6mj/p11-a0e0m43btbae.webm"
+      },
+      {
+        "index": 11,
+        "audio": "books/ai-mashal-hayareach/rec/itoq4r5eg6mj/p12-huh5os4nskvx.webm"
+      },
+      {
+        "index": 12,
+        "audio": "books/ai-mashal-hayareach/rec/itoq4r5eg6mj/p13-d4xz1j7ktnr5.webm"
+      }
+    ],
+    "createdAt": "2026-11-18T18:06:34.206Z",
+    "updatedAt": "2026-11-18T18:10:41.733Z"
+  },
+  {
+    "id": "zgoxhdqvustc",
+    "bookId": "ai-hy-08-haashir",
+    "userId": "u_m3ipvar7h1mb",
+    "title": "ההקלטה שלי",
+    "status": "private",
+    "pages": [
+      {
+        "index": 0,
+        "audio": "books/ai-hy-08-haashir/rec/zgoxhdqvustc/p1-xiau0q6hvhpz.webm"
+      },
+      {
+        "index": 1,
+        "audio": "books/ai-hy-08-haashir/rec/zgoxhdqvustc/p2-d8txd0qfh9dn.webm"
+      },
+      {
+        "index": 2,
+        "audio": "books/ai-hy-08-haashir/rec/zgoxhdqvustc/p3-gqbgfflgnoku.webm"
+      },
+      {
+        "index": 3,
+        "audio": "books/ai-hy-08-haashir/rec/zgoxhdqvustc/p4-wb150ieo5y6a.webm"
+      },
+      {
+        "index": 4,
+        "audio": "books/ai-hy-08-haashir/rec/zgoxhdqvustc/p5-zgtyi4eokxur.webm"
+      },
+      {
+        "index": 5,
+        "audio": "books/ai-hy-08-haashir/rec/zgoxhdqvustc/p6-kgvqsfdmk45v.webm"
+      },
+      {
+        "index": 6,
+        "audio": "books/ai-hy-08-haashir/rec/zgoxhdqvustc/p7-5irnvv4oxkhs.webm"
+      },
+      {
+        "index": 7,
+        "audio": "books/ai-hy-08-haashir/rec/zgoxhdqvustc/p8-efl431q4dzsc.webm"
+      },
+      {
+        "index": 8,
+        "audio": "books/ai-hy-08-haashir/rec/zgoxhdqvustc/p9-28o58zno55nx.webm"
+      },
+      {
+        "index": 9,
+        "audio": "books/ai-hy-08-haashir/rec/zgoxhdqvustc/p10-2q03dzu43p8s.webm"
+      },
+      {
+        "index": 10,
+        "audio": "books/ai-hy-08-haashir/rec/zgoxhdqvustc/p11-eub7roqrepww.webm"
+      },
+      {
+        "index": 11,
+        "audio": "books/ai-hy-08-haashir/rec/zgoxhdqvustc/p12-z04mgqg67npu.webm"
+      },
+      {
+        "index": 12,
+        "audio": "books/ai-hy-08-haashir/rec/zgoxhdqvustc/p13-9tjhutnzgfkp.webm"
+      }
+    ],
+    "createdAt": "2026-11-21T18:21:41.315Z",
+    "updatedAt": "2026-11-21T18:27:57.526Z"
+  },
+  {
+    "id": "n2zg2trar62y",
+    "bookId": "ai-hy-07-hagesher",
+    "userId": "u_m3ipvar7h1mb",
+    "title": "ההקלטה שלי",
+    "status": "private",
+    "pages": [
+      {
+        "index": 0,
+        "audio": "books/ai-hy-07-hagesher/rec/n2zg2trar62y/p1-4wq0nljkftvw.webm"
+      },
+      {
+        "index": 1,
+        "audio": "books/ai-hy-07-hagesher/rec/n2zg2trar62y/p2-hvmkuolkohv2.webm"
+      },
+      {
+        "index": 2,
+        "audio": "books/ai-hy-07-hagesher/rec/n2zg2trar62y/p3-60wvv4fq82x1.webm"
+      },
+      {
+        "index": 3,
+        "audio": "books/ai-hy-07-hagesher/rec/n2zg2trar62y/p4-c5jhz1oxf2sd.webm"
+      },
+      {
+        "index": 4,
+        "audio": "books/ai-hy-07-hagesher/rec/n2zg2trar62y/p5-xs3ujcn0leir.webm"
+      },
+      {
+        "index": 5,
+        "audio": "books/ai-hy-07-hagesher/rec/n2zg2trar62y/p6-nmqcov9f9zix.webm"
+      },
+      {
+        "index": 6,
+        "audio": "books/ai-hy-07-hagesher/rec/n2zg2trar62y/p7-11phobwj39a0.webm"
+      },
+      {
+        "index": 7,
+        "audio": "books/ai-hy-07-hagesher/rec/n2zg2trar62y/p8-slvghroqb8vh.webm"
+      },
+      {
+        "index": 8,
+        "audio": "books/ai-hy-07-hagesher/rec/n2zg2trar62y/p9-htwhd1qwrmhy.webm"
+      },
+      {
+        "index": 9,
+        "audio": "books/ai-hy-07-hagesher/rec/n2zg2trar62y/p10-c5i6pk4djp0v.webm"
+      },
+      {
+        "index": 10,
+        "audio": "books/ai-hy-07-hagesher/rec/n2zg2trar62y/p11-s9mlulae3tlu.webm"
+      },
+      {
+        "index": 11,
+        "audio": "books/ai-hy-07-hagesher/rec/n2zg2trar62y/p12-5dik0iidzkoh.webm"
+      },
+      {
+        "index": 12,
+        "audio": "books/ai-hy-07-hagesher/rec/n2zg2trar62y/p13-15sgpmtudgus.webm"
+      }
+    ],
+    "createdAt": "2026-11-21T18:37:37.707Z",
+    "updatedAt": "2026-11-21T18:43:41.268Z"
   }
 ]

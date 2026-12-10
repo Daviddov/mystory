@@ -97,7 +97,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 5
 
-> בבוקר פרעה קרא לכל החכמים של מצרים. ״מה פירוש החלום?״ שאל. החכמים גירדו בראש ומשכו בכתפיים. אף אחד לא ידע.
+> בבוקר פרעה קרא לכל החכמים של מצרים. ״מה פירוש החלום?״ שאל. החכמים אמרו פירושים שונים, אבל אף פירוש לא נכנס ללב של פרעה.
 
 ```text
 Illustration for page 5 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
@@ -233,7 +233,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 13
 
-> יוסף חשב קדימה, ודאג לכולם. גם אתם יכולים לחשוב קדימה: להכין את התיק בערב, לשמור ממתק למחר, או לשים בצד חתיכה לחבר.
+> יוסף ידע שהחוכמה שלו באה מה', ובזכותה חשב קדימה ודאג לכולם. גם אתם יכולים לחשוב קדימה: להכין את התיק בערב, לשמור ממתק למחר, או לשים בצד חתיכה לחבר.
 
 ```text
 Illustration for page 13 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.

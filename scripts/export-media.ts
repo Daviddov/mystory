@@ -20,6 +20,7 @@
  *       next books N days apart.
  *   npm run export:media -- <slug|id>... --compilation <folder> --title "<title>"
  *       One long video of the books in a row (a holiday or bedtime collection), with a chapter per book.
+ *   Music: the book's own soundtrack, else the shared track the reader plays for it; --music <file> picks another, --no-music none.
  *   npm run export:media -- --show-cover <bedtime|parasha> <slug|id>...
  *       Makes the 3000x3000 show cover from up to four book covers and uploads it.
  *
@@ -48,6 +49,7 @@ import {
   type PodcastShowId,
 } from "../src/lib/podcast";
 import { woffToSfnt } from "../src/lib/pdf/woff";
+import { sharedSoundtrackFor } from "../src/lib/reader/logic";
 import { LocalRepository } from "../src/lib/repo/local";
 import type { BookWithPages } from "../src/lib/types";
 import { buildCaptionCards, chapterTimestamp, type CaptionCard } from "../src/lib/video-captions";
@@ -62,7 +64,7 @@ function option(name: string): string | undefined {
   const i = argv.indexOf(name);
   return i >= 0 ? argv[i + 1] : undefined;
 }
-const VALUE_OPTIONS = ["--compilation", "--title", "--site", "--publish", "--at", "--every", "--show-cover", "--music-volume", "--out"];
+const VALUE_OPTIONS = ["--music", "--compilation", "--title", "--site", "--publish", "--at", "--every", "--show-cover", "--music-volume", "--out"];
 const refs = argv.filter((a, i) => !a.startsWith("--") && !VALUE_OPTIONS.includes(argv[i - 1] ?? ""));
 const showCover = option("--show-cover");
 const publishShow = option("--publish");
@@ -77,7 +79,19 @@ const want = {
 const PRODUCTION_SITE = "https://mystory-alpha.vercel.app";
 const localSite = /localhost|127\.0\.0\.1/.test(siteUrl()) ? PRODUCTION_SITE : siteUrl();
 const SITE = (option("--site") ?? localSite).replace(/\/+$/, "");
-const MUSIC_VOLUME = Number(option("--music-volume") ?? "0.12");
+/**
+ * Loudness. The narration is brought to -16 LUFS (YouTube and podcast level)
+ * on its own, and the music to a steady -20 LUFS and then down by
+ * MUSIC_VOLUME (0.18 = -15 dB, so about 19 dB under the voice). Mixing at fixed
+ * levels keeps the music equally soft in the pauses; normalizing the mix
+ * instead would lift the music whenever the narrator stops.
+ */
+const MUSIC_VOLUME = Number(option("--music-volume") ?? "0.18");
+const VOICE_LEVEL = "loudnorm=I=-16:TP=-2:LRA=11";
+const LIMITER = "alimiter=limit=0.89:level=disabled";
+function musicLevel(): string {
+  return `loudnorm=I=-20:TP=-2:LRA=5,volume=${MUSIC_VOLUME}`;
+}
 const OUT_ROOT = path.resolve(option("--out") ?? "exports");
 
 // ---------------------------------------------------------------------------
@@ -357,10 +371,10 @@ function finishVideo(segments: Segment[], soundtrack: string | undefined, work: 
   if (soundtrack) {
     args.push("-stream_loop", "-1", "-i", soundtrack);
     audioFilter =
-      `[1:a]aresample=48000,aformat=channel_layouts=stereo,volume=${MUSIC_VOLUME}[m];` +
-      `[0:a][m]amix=inputs=2:duration=first:normalize=0,afade=t=out:st=${fadeAt}:d=2.5,loudnorm=I=-16:TP=-1.5:LRA=11[a]`;
+      `[0:a]${VOICE_LEVEL}[v];[1:a]aresample=48000,aformat=channel_layouts=stereo,${musicLevel()}[m];` +
+      `[v][m]amix=inputs=2:duration=first:normalize=0,afade=t=out:st=${fadeAt}:d=2.5,${LIMITER}[a]`;
   } else {
-    audioFilter = `[0:a]afade=t=out:st=${fadeAt}:d=2.5,loudnorm=I=-16:TP=-1.5:LRA=11[a]`;
+    audioFilter = `[0:a]${VOICE_LEVEL},afade=t=out:st=${fadeAt}:d=2.5,${LIMITER}[a]`;
   }
   ffmpeg([...args, "-filter_complex", audioFilter, "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-movflags", "+faststart", out]);
 }
@@ -523,7 +537,7 @@ async function makeCompilation(books: BookWithPages[], name: string, title: stri
       return { file, seconds: duration(file) };
     });
     const out = path.join(work, `book-${i}.mp4`);
-    await makeVideo(book, audio, coverFile(book), bookWork, outDir, book.soundtrack ? mediaFile(book.soundtrack) : undefined, { out });
+    await makeVideo(book, audio, coverFile(book), bookWork, outDir, musicFor(book), { out });
     parts.push({ file: out, seconds: duration(out), chapter: plainTitle(book) });
   }
 
@@ -633,10 +647,11 @@ function makePodcast(book: BookWithPages, audio: PageAudio[], work: string, out:
   const fadeAt = Math.max(0, voiceSeconds - 3).toFixed(2);
   if (soundtrack) {
     args.push("-stream_loop", "-1", "-i", soundtrack);
-    parts.push(`[${audio.length + 1}:a]aresample=44100,aformat=channel_layouts=stereo,volume=${MUSIC_VOLUME}[m]`);
-    parts.push(`[voice][m]amix=inputs=2:duration=first:normalize=0,afade=t=out:st=${fadeAt}:d=3,loudnorm=I=-16:TP=-1.5:LRA=11[a]`);
+    parts.push(`[${audio.length + 1}:a]aresample=44100,aformat=channel_layouts=stereo,${musicLevel()}[m]`);
+    parts.push(`[voice]${VOICE_LEVEL}[v]`);
+    parts.push(`[v][m]amix=inputs=2:duration=first:normalize=0,afade=t=out:st=${fadeAt}:d=3,${LIMITER}[a]`);
   } else {
-    parts.push(`[voice]loudnorm=I=-16:TP=-1.5:LRA=11[a]`);
+    parts.push(`[voice]${VOICE_LEVEL},${LIMITER}[a]`);
   }
   ffmpeg([
     ...args,
@@ -721,6 +736,23 @@ async function loadBook(repo: LocalRepository, ref: string): Promise<BookWithPag
   return book;
 }
 
+/**
+ * Background music under the narration: --music <file> when given, else the
+ * book's own soundtrack, else the shared mood track the reader plays for it
+ * (sharedSoundtrackFor), so a video sounds like the book on the site.
+ * --no-music leaves it silent.
+ */
+function musicFor(book: BookWithPages): string | undefined {
+  if (flags.has("--no-music")) return undefined;
+  const chosen = option("--music");
+  if (chosen) {
+    const file = path.resolve(chosen);
+    if (!existsSync(file)) throw new Error(`--music: no file ${file}`);
+    return file;
+  }
+  return mediaFile(book.soundtrack || sharedSoundtrackFor(book));
+}
+
 function coverFile(book: BookWithPages): string {
   const cover = book.coverImage || book.pages.find((p) => p.image)?.image;
   if (!cover) throw new Error(`${book.slug}: no cover and no pictures`);
@@ -790,7 +822,8 @@ async function main(): Promise<void> {
       const file = mediaFile(p.audio!);
       return { file, seconds: duration(file) };
     });
-    const soundtrack = book.soundtrack ? mediaFile(book.soundtrack) : undefined;
+    const soundtrack = musicFor(book);
+    console.log(`  music: ${soundtrack ? path.relative(process.cwd(), soundtrack) : "none"}`);
     const cover = coverFile(book);
 
     let segments: Segment[] | null = null;

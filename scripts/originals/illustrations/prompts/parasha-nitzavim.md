@@ -86,7 +86,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 4
 
-> ״גם אני?״ לחש יונתן. ״גם אתה,״ אמר אבא. ״משה אמר שגם הטף, הילדים הקטנים, עומדים כאן. כולם, כולם. אף אחד לא נשאר בחוץ.״
+> ״גם אני?״ לחש יונתן. ״גם אתה,״ אמר אבא. ״משה אמר שגם הטף, הילדים הקטנים, עומדים כאן. כולנו נכנסים היום לברית עם ה': אנחנו מבטיחים לשמור את התורה, ונהיה העם של ה'. אף אחד לא נשאר בחוץ.״
 
 ```text
 Illustration for page 4 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
@@ -120,7 +120,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 6
 
-> ובדיוק אז משה אמר: ״לא בשמים היא. ולא מעבר לים היא. כי קרוב אליך הדבר מאד, בפיך ובלבבך.״
+> ובדיוק אז משה אמר: ״לא בשמים היא. ולא מעבר לים היא. כי קרוב אליך הדבר מאד, בפיך ובלבבך לעשותו.״
 
 ```text
 Illustration for page 6 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
@@ -209,13 +209,13 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 11
 
-> כל העם החזיק ידיים. יד ביד, יד ביד, שורה ארוכה ארוכה. ויונתן הקטן היה חלק ממנה. בלעדיו, השורה הייתה נקטעת.
+> כל העם עמד יחד, משפחה ליד משפחה, שורה ארוכה ארוכה. ויונתן הקטן היה חלק ממנה. בלעדיו, היה חסר מקום אחד.
 
 ```text
 Illustration for page 11 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
 Format: 4:3 landscape.
 
-Scene: A long, long line of people holding hands stretches across the plain and over the hills, hand in hand. Right in the middle, little Yonatan holds Abba's hand on one side and Naama's hand on the other, a crucial link in the line. Wide panoramic shot, golden light, joyful unity.
+Scene: The whole people stands together across the plain and over the hills, family beside family, in one long, long row: fathers with fathers, mothers with mothers, children close to their own parents. Nobody holds hands with anyone outside their own family. Right in the middle, little Yonatan stands proudly beside Abba, holding only Abba's hand, filling his own small place in the row. Wide panoramic shot, golden light, joyful unity.
 
 Characters in this picture (keep exactly this look):
 - Yonatan: Little boy about 4, small and round, light tan skin, soft curly black hair, big shining dark eyes, chubby cheeks, short-sleeved mustard-yellow linen tunic to the knees with a thin rope belt, small sandals; signature item: a tiny clay bead on a string around his neck.

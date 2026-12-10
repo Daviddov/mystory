@@ -86,7 +86,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 4
 
-> ״סבתא, אפשר לקחת ביצה אחת? רק להראות לאמא?״ סבתא התיישבה לידו. ״בתורה יש מצווה מיוחדת על קן כזה. היא מבקשת שנרחם על אמא ציפור, ולא נפגע בה.״
+> ״סבתא, אפשר לקחת ביצה אחת? רק להראות לאמא?״ סבתא התיישבה לידו. ״בתורה יש מצווה מיוחדת על קן כזה: מי שצריך את הביצים, קודם שולח את אמא ציפור, ורק אחר כך לוקח. כך ציווה ה'. אבל אנחנו לא צריכים ביצים, אז נשאיר את כל הקן בשקט.״
 
 ```text
 Illustration for page 4 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, bright friendly palette, rounded friendly faces with expressive eyes, present-day Israel: apartments with balconies, kindergartens, moshav fields, Jerusalem stone, a warm Jewish family home (Shabbat candles, mezuzah, bookshelf with holy books). Calm, warm, safe mood.

@@ -42,7 +42,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 Illustration for page 1 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
 Format: 4:3 landscape.
 
-Scene: Hot midday at Abraham's Tent: Abraham, who was sitting in the doorway, has jumped up and runs across the sand toward the Three Guests standing a little way off, one hand waving in welcome, his face full of joy. Heat shimmers over the desert. Wide shot from the side, bright white sunlight, the big oak casting a dark shade.
+Scene: Hot midday at Abraham's Tent: Abraham, who was sitting in the doorway, has jumped up and runs across the sand toward the Three Guests standing a little way off, one hand waving in welcome, his face full of joy. Heat shimmers over the desert. Wide shot from the side, bright white sunlight, the big oak casting a dark shade. Exactly THREE guests, no more.
 
 Characters in this picture (keep exactly this look):
 - Abraham: elderly kind man, about 75-looking, tall lean build, olive skin, warm brown eyes, long white beard, cream linen robe under a terracotta-and-brown striped wool mantle, white head-cloth tied with a brown cord, leather sandals, carries a tall wooden shepherd's staff

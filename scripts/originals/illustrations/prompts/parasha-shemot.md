@@ -50,7 +50,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 2
 
-> פרעה, מלך מצרים, פחד מבני ישראל ועשה להם חיים קשים. אמא של מרים רצתה לשמור על התינוק החדש שלה, אז היא החביאה אותו בבית.
+> פרעה, מלך מצרים, פחד מבני ישראל ועשה להם חיים קשים. הוא ציווה לקחת מבני ישראל את כל התינוקות הבנים. אז אמא של מרים החביאה את התינוק החדש שלה בבית.
 
 ```text
 Illustration for page 2 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
@@ -73,7 +73,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 Illustration for page 3 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
 Format: 4:3 landscape.
 
-Scene: Inside the small mud-brick house in lamplight. The baby, now a bit bigger, cries with his mouth wide open and little fists up. Mother leans over him, finger to her lips, shushing gently, looking worried. Miriam sits on the floor nearby covering her ears halfway with a sympathetic grimace. Warm oil-lamp glow, simple clay pots on a shelf. Close, cozy framing.
+Scene: Inside the small mud-brick house in lamplight. The baby, now a bit bigger, cries with his mouth wide open and little fists up. Mother leans over him, finger to her lips, shushing gently, looking worried. Miriam sits on the floor nearby covering her ears halfway with a sympathetic grimace. Warm oil-lamp glow, simple clay pots on a shelf. Close, cozy framing. Miriam looks exactly as in the character list: long black braid and red head scarf, simple undyed linen dress (no Egyptian bob or headband).
 
 Characters in this picture (keep exactly this look):
 - Mother: Miriam's mother Yocheved, woman about 35, slim, warm brown eyes, light-brown skin, dark hair fully covered by a long sand-colored head cloth, faded blue long linen dress with a brown woven sash, bare feet
@@ -120,7 +120,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 6
 
-> ומרים? מרים לא זזה. היא עמדה קצת רחוק, מאחורי הקנים, ושמרה. “אני נשארת כאן,” לחשה, “עד שאדע מה יקרה לאחי הקטן.”
+> ומרים? מרים לא זזה. היא עמדה קצת רחוק, מאחורי הקנים, ושמרה. “ה' הבטיח לי שאחי הקטן יציל את עם ישראל,” לחשה. “אני נשארת כאן, עד שאדע מה יקרה לו.”
 
 ```text
 Illustration for page 6 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
@@ -160,7 +160,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 Illustration for page 8 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
 Format: 4:3 landscape.
 
-Scene: Close scene at the water's edge: Pharaoh's daughter kneels and opens the lid of the reed basket the maid holds. Inside the baby cries in his cream blanket. Her face melts into tenderness, a hand on her heart. The maid looks on surprised. Soft sparkling reflections from the river, warm intimate framing.
+Scene: Close scene at the water's edge: Pharaoh's daughter, in her long white dress, kneels and opens the lid of the reed basket the maid holds. Inside the baby cries in his cream blanket. Her face melts into tenderness, a hand on her heart. The maid looks on surprised. Only the princess and her maid are here: no Pharaoh and no man in this scene. Soft sparkling reflections from the river, warm intimate framing, clean picture edges with no smudges.
 
 Characters in this picture (keep exactly this look):
 - Pharaoh's daughter: Egyptian princess about 20, tall and graceful, kind face, warm bronze skin, straight black hair cut at the shoulders under a thin gold band, kohl-lined gentle eyes, long modest white linen dress with long sleeves, wide turquoise-and-gold beaded collar, gold sandals
@@ -196,7 +196,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 Illustration for page 10 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
 Format: 4:3 landscape.
 
-Scene: Miriam stands before Pharaoh's daughter on the riverbank, small and polite, one hand raised as she offers help. Pharaoh's daughter, cradling the baby, looks down at her with a kind, amused smile and nods. The maid stands behind. Two-shot showing the height difference, palms and reeds framing the scene.
+Scene: Miriam, in her red head scarf, stands before Pharaoh's daughter on the riverbank, small and polite, one hand raised as she offers help. Pharaoh's daughter, in her long white linen dress and turquoise-and-gold collar, cradles the baby and looks down at her with a kind smile and nods. The maid stands behind. Mother is NOT in this scene. Two-shot showing the height difference, palms and reeds framing the scene.
 
 Characters in this picture (keep exactly this look):
 - Miriam: girl about 9, thin, long black braid, big dark eyes, light-brown skin, simple undyed linen dress, red head scarf, barefoot
@@ -262,7 +262,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 14
 
-> גם לך יש מישהו קטן לשמור עליו? אח קטן, אחות, חבר מהגן, או אפילו בובה? מי ששומר על מי שקטן ממנו, הוא אמיץ, ממש כמו מרים.
+> גם לך יש מישהו קטן לשמור עליו? אח קטן, אחות, חבר מהגן, או אפילו בובה? מי ששומר על מי שקטן ממנו, הוא אמיץ, ממש כמו מרים. וה' שומר על כולנו.
 
 ```text
 Illustration for page 14 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.

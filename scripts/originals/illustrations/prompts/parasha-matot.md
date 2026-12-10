@@ -135,7 +135,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 7
 
-> משה מקשיב, והפעם הוא מחייך קצת. “טוב,” הוא אומר, “אבל שימו לב לסדר: קודם ערים לילדים, ורק אחר כך גדרות לצאן. הילדים חשובים יותר מהכבשים.” ועוד הוא אומר: “מה שיצא מהפה שלכם, תעשו.”
+> משה מקשיב, והפעם הוא מחייך קצת. “טוב,” הוא אומר, “אבל שימו לב לסדר: קודם ערים לילדים, ורק אחר כך גדרות לצאן. הילדים חשובים יותר מהכבשים.” ועוד הוא אומר: “מה שיצא מהפה שלכם, תעשו. וזכרו: אתם מבטיחים לא רק לאחים, אלא גם לפני ה'.”
 
 ```text
 Illustration for page 7 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
@@ -169,7 +169,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 9
 
-> והם קיימו. הם עברו את הירדן עם כל העם, ועזרו, ועבדו, שנים ארוכות. ראובן כבר גדל והיה לאיש, ופתית כבר כבשה גדולה עם טלאים משלה. רק כשכל השבטים התיישבו, יהושע בירך אותם ואמר: “קיימתם את ההבטחה. לכו הביתה לשלום.”
+> והם קיימו. הם עברו את הירדן עם כל העם, ועזרו, ועבדו, שנים ארוכות. ראובן כבר גדל והיה לאיש, ופתית כבר כבשה גדולה עם טלאים משלה. רק כשכל השבטים התיישבו, יהושע בירך אותם ואמר: “שמרתם את מה שה' ציווה. לכו הביתה לשלום.”
 
 ```text
 Illustration for page 9 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.

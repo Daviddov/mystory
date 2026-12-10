@@ -47,7 +47,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 2
 
-> יום אחד הביאו לאהרן בגדים חדשים. מעיל כחול ארוך, כתונת לבנה, ומצנפת על הראש. אהרן הסתובב מול כולם, והבגדים זהרו.
+> ה' ציווה את משה לעשות לאהרן בגדי קודש, לכבוד ולתפארת. מעיל כחול ארוך, כתונת לבנה, ומצנפת על הראש. אהרן הסתובב מול כולם, והבגדים זהרו.
 
 ```text
 Illustration for page 2 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
@@ -113,7 +113,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 6
 
-> והחושן ישב בדיוק על הלב של אהרן. כך, בכל פעם שהוא נכנס למשכן, הוא נשא את כל עם ישראל על הלב.
+> והחושן ישב בדיוק על הלב של אהרן. כך, בכל פעם שנכנס למשכן, נשא אהרן את שמות כל בני ישראל על ליבו, כדי שה' יזכור את כולם תמיד.
 
 ```text
 Illustration for page 6 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
@@ -145,7 +145,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 8
 
-> ובשולי המעיל הכחול היו תלויים פעמוני זהב קטנים, ורימונים צבעוניים ביניהם. דינג, דינג, דינג! כשאהרן הלך, כולם שמעו שהוא בא.
+> ובשולי המעיל הכחול היו תלויים פעמוני זהב קטנים, ורימונים צבעוניים ביניהם. וכשאהרן נכנס אל הקודש, לפני ה', הפעמונים צלצלו: דינג, דינג, דינג!
 
 ```text
 Illustration for page 8 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
@@ -178,13 +178,13 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 10
 
-> הילדים במחנה אהבו להסתכל על האור הקטן מרחוק. “אהרן כבר הדליק,” אמרו זה לזה, ונרדמו בשקט.
+> הילדים במחנה ידעו: בתוך המשכן, האור של המנורה דולק כל הלילה. “אהרן כבר הדליק,” אמרו זה לזה, ונרדמו בשקט.
 
 ```text
 Illustration for page 10 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
 Format: 4:3 landscape.
 
-Scene: Night in the camp: Uri and other children lie on mats at the openings of their tents under a starry sky, chins on their hands, looking toward the Mishkan where a small warm light glows. Uri whispers to a friend, eyes getting sleepy. Deep blue night, warm small light in the distance, peaceful wide shot.
+Scene: Night in the camp: Uri and other children lie on mats at the openings of their tents under a starry sky, chins on their hands, every boy wearing a kippah. In the distance the Mishkan stands closed and dark, wrapped in its plain dark goat-hair and leather coverings; no light shines out of it (the Menorah burns hidden inside). Uri whispers to a friend, eyes getting sleepy, the children smiling because they know the light is burning inside. Deep blue night, peaceful wide shot.
 
 Characters in this picture (keep exactly this look):
 - Uri: boy about 6, small and curious, short black curls, big dark eyes, light-brown skin, knee-length undyed linen tunic with a green belt, sandals
@@ -194,7 +194,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 11
 
-> גם את ואתה, וכל ילד וילדה, אבנים יקרות. לכל אחד צבע משלו, אור משלו. ובלי אף אחד מכם, העולם לא שלם.
+> גם את ואתה, וכל ילד וילדה, אבנים יקרות. לכל אחד צבע משלו, אור משלו. וה' זוכר כל אחד ואחת מכם, בדיוק כמו את האבנים שעל ליבו של אהרן.
 
 ```text
 Illustration for page 11 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.

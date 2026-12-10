@@ -73,7 +73,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 3
 
-> ערב אחד אבא נכנס הביתה ואמר: “משה אמר שזה קורה. מחר בבוקר יוצאים!” נועה קפצה: “יוצאים? לאן?” “לחופשי,” חייך אבא.
+> ערב אחד אבא נכנס הביתה ואמר: “ה' אמר למשה שהוא יוציא אותנו ממצרים. מחר בבוקר יוצאים!” נועה קפצה: “יוצאים? לאן?” “לחופשי,” חייך אבא.
 
 ```text
 Illustration for page 3 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
@@ -112,7 +112,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 5
 
-> בערב כל המשפחה ישבה לאכול יחד. זו הייתה ארוחה מוזרה מאוד: כולם עם נעליים ברגליים, עם חגורה במותניים ועם מקל ביד! “ככה אוכלים כשמוכנים לצאת לדרך,” לחש אבא.
+> בערב אבא מרח מהדם של השה על המשקוף של הדלת, כמו שה' ציווה, כדי שה' יפסח על הבית שלנו. ואז כל המשפחה ישבה לאכול: כולם עם נעליים ברגליים, עם חגורה במותניים ועם מקל ביד! “ככה אוכלים כשמוכנים לצאת לדרך,” לחש אבא.
 
 ```text
 Illustration for page 5 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
@@ -131,7 +131,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 6
 
-> על השולחן היה בשר צלוי על האש, עלים מרים, ומצות: עוגות דקות ושטוחות שנשברות ברעש. קְרַאק!
+> על השולחן היה בשר השה, צלוי על האש, עלים מרים, ומצות: עוגות דקות ושטוחות שנשברות ברעש. קְרַאק!
 
 ```text
 Illustration for page 6 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
@@ -206,7 +206,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 Illustration for page 10 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
 Format: 4:3 landscape.
 
-Scene: A huge joyful crowd streams out of the mud-brick houses onto the road: grandparents, parents, children, babies in arms, sheep, goats and cows, bundles on shoulders. In the middle, Noa walks holding Father's hand and her doll, Mother with the dough bowl and Grandma beside them. Wide panoramic shot, golden morning, dust glowing.
+Scene: A huge joyful crowd streams out of the mud-brick houses onto the road: grandparents, parents, children, babies in arms, sheep, goats and cows, bundles on shoulders. In the middle, Noa walks holding Father's hand and her doll, Mother with the dough bowl and Grandma beside them. Wide panoramic shot, golden morning, dust glowing. One single scene filling the whole picture: no panels, no seams, no second picture at the edge.
 
 Characters in this picture (keep exactly this look):
 - Noa: girl about 6, small and round-faced, curly dark-brown hair tied with a yellow ribbon, big brown eyes, light-brown skin, long-sleeved long green linen dress, brown leather sandals
@@ -226,7 +226,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 Illustration for page 11 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
 Format: 4:3 landscape.
 
-Scene: Resting by the roadside in the desert. Mother bakes flat matzot on a hot stone over a small fire. Noa bites a corner of a matzah with a crunch, eyes squeezed in delight. Grandma sits beside her on a bundle, wagging a finger gently as she explains. Afternoon light, sandy hills, a goat nibbling nearby.
+Scene: Resting by the roadside in the desert. Mother bakes flat matzot on a hot stone over a small fire. Noa bites a corner of a matzah with a crunch, eyes squeezed in delight. Grandma sits beside her on a bundle, wagging a finger gently as she explains. Afternoon light, sandy hills, a goat nibbling nearby. One single scene filling the whole picture: no panels, no seams, no second picture at the edge.
 
 Characters in this picture (keep exactly this look):
 - Mother: Noa's mother, woman about 30, slim, gentle smile, light-brown skin, hair covered by a long terracotta head cloth, long sand-colored linen dress with a striped sash
@@ -244,7 +244,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 Illustration for page 12 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
 Format: 4:3 landscape.
 
-Scene: Noa stands on a small rise at the edge of the road, hugging her rag doll. She looks back over her shoulder at the little mud-brick house far behind, then forward toward a long road winding into the open desert under a wide bright sky. Back view, three-quarter, wind in her hair. Peaceful, hopeful mood.
+Scene: Noa stands on a small rise at the edge of the road, hugging her rag doll. She looks back over her shoulder at the little mud-brick house far behind, then forward toward a long road winding into the open desert under a wide bright sky. Back view, three-quarter, wind in her hair. Peaceful, hopeful mood. One single scene filling the whole picture: no panels, no seams, no second picture at the edge.
 
 Characters in this picture (keep exactly this look):
 - Noa: girl about 6, small and round-faced, curly dark-brown hair tied with a yellow ribbon, big brown eyes, light-brown skin, long-sleeved long green linen dress, brown leather sandals
@@ -255,7 +255,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 13
 
-> גם אנחנו, בכל שנה בפסח, אוכלים מצה ונזכרים בלילה ההוא. ובליל הסדר, כששוברים את המצה, קְרַאק, אפשר להיזכר בנועה, ולהגיד תודה על כך שאנחנו חופשיים, ביחד.
+> גם אנחנו, בכל שנה בפסח, אוכלים מצה ונזכרים בלילה ההוא. ובליל הסדר, כששוברים את המצה, קְרַאק, אפשר להיזכר בנועה, ולהגיד תודה לה', שהוציא אותנו ממצרים לחופשי.
 
 ```text
 Illustration for page 13 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, bright friendly palette, rounded friendly faces with expressive eyes, present-day Israel: apartments with balconies, kindergartens, moshav fields, Jerusalem stone, a warm Jewish family home (Shabbat candles, mezuzah, bookshelf with holy books). Calm, warm, safe mood.

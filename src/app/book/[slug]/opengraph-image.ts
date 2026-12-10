@@ -4,7 +4,10 @@ import { getRepo } from "@/lib/repo";
 import { SLUG_PATTERN } from "@/lib/types";
 
 // The book's share card is drawn from its cover; it changes when the cover does.
-export const dynamic = "force-dynamic";
+// Cached: drawing the PNG is expensive and every share on a chat app or social
+// network fetches it. An edit of the book calls revalidateLibrary(), which
+// marks this stale at once (src/lib/library-cache.ts).
+export const revalidate = 86400;
 export const alt = "כריכת הספר";
 export const size = OG_SIZE;
 export const contentType = "image/png";

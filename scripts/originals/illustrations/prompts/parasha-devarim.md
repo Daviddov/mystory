@@ -139,7 +139,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 7
 
-> ״ולפעמים,״ אמר משה בשקט, ״היה לנו קשה. היינו עייפים, ופחדנו, ורבנו קצת. גם זה חלק מהסיפור.״
+> ״ולפעמים,״ אמר משה בשקט, ״היה לנו קשה. היינו עייפים ופחדנו, ולפעמים לא סמכנו על ה'. אבל ה' נשא אותנו, כמו שאבא נושא את הבן שלו.״
 
 ```text
 Illustration for page 7 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
@@ -193,7 +193,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 10
 
-> ״למה לזכור?״ שאלה הילדה הקטנה. ״כי מי שזוכר מאיפה הוא בא,״ אמר משה, ״יודע גם להגיד תודה.״
+> ״למה לזכור?״ שאלה הילדה הקטנה. ״כי מי שזוכר מאיפה הוא בא,״ אמר משה, ״יודע גם להגיד תודה לה'.״
 
 ```text
 Illustration for page 10 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.

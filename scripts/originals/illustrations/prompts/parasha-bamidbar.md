@@ -109,7 +109,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 6
 
-> “למה כל אחד במקום אחר?” שואל יואב. “כי ככה לכל אחד יש מקום משלו,” אומרת שירה. “אף אחד לא נדחף, ואף אחד לא הולך לאיבוד.”
+> “למה כל אחד במקום אחר?” שואל יואב. “כי ככה ה' אמר למשה,” אומרת שירה. “לכל שבט מקום משלו, וכולם מסביב למשכן, כי ה' באמצע.”
 
 ```text
 Illustration for page 6 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
@@ -126,7 +126,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 7
 
-> בבוקר, הענן עולה מעל המשכן. הגיע הזמן ללכת! שבט יהודה הולך ראשון. שירה מרימה את הדגל גבוה־גבוה.
+> בבוקר, ה' מרים את הענן מעל המשכן. הגיע הזמן ללכת! שבט יהודה הולך ראשון. שירה מרימה את הדגל גבוה־גבוה.
 
 ```text
 Illustration for page 7 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.

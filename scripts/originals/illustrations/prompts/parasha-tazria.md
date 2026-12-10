@@ -179,7 +179,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 9
 
-> ביום השמיני כל המשפחה מתאספת. סבא וסבתא, הדודים, השכנים. יש עוגות, יש שירים, ויש ברית, כמו שכתוב בתורה.
+> ביום השמיני כל המשפחה מתאספת. סבא וסבתא, הדודים, השכנים. יש עוגות, יש שירים, ויש ברית מילה, כמו שה' ציווה בתורה: ״וביום השמיני ימול״. זאת הברית של אברהם אבינו.
 
 ```text
 Illustration for page 9 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, bright friendly palette, rounded friendly faces with expressive eyes, present-day Israel: apartments with balconies, kindergartens, moshav fields, Jerusalem stone, a warm Jewish family home (Shabbat candles, mezuzah, bookshelf with holy books). Calm, warm, safe mood.
@@ -234,7 +234,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 12
 
-> כשתינוק נולד, הלב של כל המשפחה גדל. וגם אצלך יש מקום בלב, תמיד, לכל מי שאוהבים.
+> כשתינוק נולד, אומרים תודה לה', והלב של כל המשפחה גדל. וגם אצלך יש מקום בלב, תמיד, לכל מי שאוהבים.
 
 ```text
 Illustration for page 12 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, bright friendly palette, rounded friendly faces with expressive eyes, present-day Israel: apartments with balconies, kindergartens, moshav fields, Jerusalem stone, a warm Jewish family home (Shabbat candles, mezuzah, bookshelf with holy books). Calm, warm, safe mood.

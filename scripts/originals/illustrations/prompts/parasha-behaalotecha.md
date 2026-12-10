@@ -169,7 +169,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 9
 
-> “ועכשיו תחשבו,” אומר אהרן, “מי מביא לנו אוכל כל בוקר? ומי מאיר לנו את הדרך בלילה?” “ה'!” עונים הילדים. “תודה, ה'!”
+> “ועכשיו תחשבו,” אומר אהרן, “מי מביא לנו אוכל כל בוקר? ומי מאיר לנו את הדרך בלילה?” “ה'!” עונים הילדים. “תודה, ה'!” “ה' שומע כשמתלוננים, ושומע גם כשאומרים תודה,” מחייך אהרן. “בואו נבחר בתודה.”
 
 ```text
 Illustration for page 9 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
@@ -187,13 +187,13 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 10
 
-> בערב אהרן מדליק שוב את המנורה. הילדים עומדים מרחוק ומסתכלים. האור חם, הבטן מלאה, וגם הלב.
+> בערב אהרן מדליק שוב את המנורה. הילדים רואים מרחוק את האור שיוצא מהמשכן. האור חם, הבטן מלאה, וגם הלב.
 
 ```text
 Illustration for page 10 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
 Format: 4:3 landscape.
 
-Scene: Evening: the children stand quietly at a respectful distance outside the Mishkan courtyard, seen from behind, the Little Girl holding the Boy's hand. Through the open entrance Aaron lights the golden menorah and its warm light spills out across the sand toward them. Deep blue dusk, first stars, peaceful and full.
+Scene: Evening: the children stand quietly far away outside the Mishkan courtyard fence, seen from behind, the Little Girl holding the Boy's hand. The courtyard curtains and the tent of the Mishkan are closed; no person and no menorah is visible inside. Only a warm golden glow rises from inside the Mishkan and spills over the curtains into the dusk. Deep blue dusk, first stars, peaceful and full.
 
 Characters in this picture (keep exactly this look):
 - Little Girl: Girl about 5, small and round-cheeked, warm olive skin, two short black braids tied with red cords, big dark eyes, ankle-length rose-pink wool dress with a cream sash, barefoot.

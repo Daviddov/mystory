@@ -20,7 +20,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 Cover illustration of a children's picture book (no title or text). Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
 Format: 4:3 landscape.
 
-Scene: Caleb and Joshua walk down a green hillside of the Land of Israel, carrying between them on a wooden pole an enormous cluster of purple grapes almost as big as a child. Caleb grins proudly; Joshua smiles. Pomegranates and figs peek out of Caleb's bundle. Behind them, rolling green hills, wildflowers and a sparkling stream under a bright blue sky. Joyful, sunny, medium-wide shot.
+Scene: On a green hillside of the Land of Israel, a group of spies carry an enormous cluster of purple grapes hanging from two wooden poles on their shoulders. In the foreground Caleb and Joshua walk beside them empty-handed, Caleb grinning and pointing at the land, Joshua smiling. Behind them, rolling green hills, wildflowers and a sparkling stream under a bright blue sky. Joyful, sunny, medium-wide shot.
 
 Characters in this picture (keep exactly this look):
 - Caleb: Caleb, man about 40, strong and broad-shouldered, sun-tanned olive skin, short reddish-brown beard and curly hair, bright determined hazel eyes, knee-length rust-orange tunic with a brown leather belt, brown traveling cloak, sandals; carries a woven brown backpack (bundle tied with rope) and a walking stick.
@@ -66,13 +66,13 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 3
 
-> ליד נחל אחד הם מוצאים אשכול ענבים. ענק! כל כך גדול, שצריך שני אנשים כדי לסחוב אותו על מוט. הם קוטפים גם רימונים ותאנים.
+> ליד נחל אחד המרגלים מוצאים אשכול ענבים. ענק! כל כך גדול, שצריך כמה אנשים כדי לסחוב אותו על מוטות. אחרים לוקחים רימון ותאנה. כלב ויהושע לא לוקחים כלום.
 
 ```text
 Illustration for page 3 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
 Format: 4:3 landscape.
 
-Scene: Beside a stream in a valley of vineyards, Caleb and Joshua lift a gigantic cluster of purple grapes tied to a wooden pole across both their shoulders, straining and laughing. Baskets on the ground hold red pomegranates and green figs. Dappled sunlight through the vines, medium shot, comic sense of the grapes' huge size.
+Scene: Beside a stream in a valley of vineyards, a group of other spies (not Caleb, not Joshua) carry a gigantic cluster of purple grapes hanging from two long wooden poles resting on their shoulders, straining and laughing. One more spy holds a single red pomegranate and another a single green fig. Caleb and Joshua walk beside them empty-handed, looking at the land with wonder. Dappled sunlight through the vines, medium shot, comic sense of the grapes' huge size.
 
 Characters in this picture (keep exactly this look):
 - Caleb: Caleb, man about 40, strong and broad-shouldered, sun-tanned olive skin, short reddish-brown beard and curly hair, bright determined hazel eyes, knee-length rust-orange tunic with a brown leather belt, brown traveling cloak, sandals; carries a woven brown backpack (bundle tied with rope) and a walking stick.
@@ -100,7 +100,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 5
 
-> כלב הולך לבד לחברון, למקום של אברהם, יצחק ויעקב. שם הוא מתפלל בשקט: “ה', תן לי אומץ.”
+> כלב הולך לבד לחברון, למקום של אברהם, יצחק ויעקב. שם הוא מתפלל בשקט: “ה', עזור לי שלא אלך אחרי העצה של המרגלים האחרים.”
 
 ```text
 Illustration for page 5 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
@@ -180,7 +180,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 10
 
-> אבל העם עדיין מפחד. עוד לא הגיע הזמן. בני ישראל צריכים לחכות במדבר, לגדול ולהתחזק.
+> אבל העם לא האמין שה' יעזור. אז ה' אמר: “ארבעים שנה תהיו במדבר, ורק הילדים שלכם, יחד עם כלב ויהושע, ייכנסו לארץ הטובה.”
 
 ```text
 Illustration for page 10 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
@@ -209,7 +209,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 12
 
-> גם לכם קורים דברים חדשים: גן חדש, חבר חדש, מאכל שעוד לא טעמתם. אפשר לראות רק את החומות הגבוהות, ואפשר לראות גם את הענבים המתוקים. ואפשר לומר, כמו כלב: נוכל לה!
+> גם לכם קורים דברים חדשים: גן חדש, חבר חדש, מאכל שעוד לא טעמתם. אפשר לראות רק את החומות הגבוהות, ואפשר לראות גם את הענבים המתוקים. ואפשר לומר, כמו כלב ויהושע: ה' איתנו, נוכל לה!
 
 ```text
 Illustration for page 12 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.

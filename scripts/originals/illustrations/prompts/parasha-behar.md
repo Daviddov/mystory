@@ -57,7 +57,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 Illustration for page 2 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
 Format: 4:3 landscape.
 
-Scene: A sequence across the hilltop field showing hard work through the seasons: the farmer ploughing with an ox, scattering seeds from a bag, and tall yellow wheat waving in the summer sun, flowing from left to right across the picture without borders. Warm busy rhythm, golden and brown palette.
+Scene: One single moment, one scene (the farmer appears only once): on the hilltop field in summer, tall yellow wheat waves in the sun while the farmer, head covered with a cloth, walks along the edge with a sickle over his shoulder, wiping his brow after a long year of work. A faint ploughed strip and a seed bag rest at the field's edge. Warm golden and brown palette, no borders, no repeated figures.
 
 Characters in this picture (keep exactly this look):
 - The Field: The narrator: a gently rounded field on top of a small hill in the Land of Israel, bordered by a low dry-stone wall and one old olive tree at its corner. Its soil is warm reddish-brown. Personified only very subtly: the curves of the furrows and the hill's soft outline suggest a peaceful, content, sleepy expression, never a cartoon face, eyes or mouth.
@@ -120,7 +120,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 6
 
-> שבת? בשבילי? אף אחד לא חורש אותי, ואף אחד לא זורע. אני מותח את הרגביים, ומפהק פיהוק ארוך של אדמה.
+> שבת? בשבילי? אף אחד לא חורש אותי, ואף אחד לא זורע. אני מותח את הרגבים שלי, ומפהק פיהוק ארוך של אדמה.
 
 ```text
 Illustration for page 6 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
@@ -220,7 +220,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 12
 
-> בשנה הבאה אקום רענן וחזק, ואתן שוב חיטה טובה. כי גם שדה, וגם ילדה, וגם ילד, צריכים לפעמים לנוח, כדי לצמוח מחדש.
+> בשנה הבאה אקום רענן, ואתן שוב חיטה טובה. וגם השנה לא חסר לאף אחד לחם, כי ה' שלח ברכה גדולה בשנה השישית. כי הארץ שייכת לה', ובשנה השביעית היא שובתת, שבת לה'.
 
 ```text
 Illustration for page 12 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.

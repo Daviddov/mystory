@@ -133,7 +133,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 7
 
-> ואז הגיעו לארץ כנען. היו בה גבעות ירוקות ועצי זית. ה' אמר: ״את הארץ הזאת אתן לך ולילדים שלך.״
+> ואז הגיעו לארץ כנען. היו בה גבעות ירוקות ועצי זית. ה' אמר: ״את הארץ הזאת אתן לך ולילדים שלך.״ ואברם בנה שם מזבח, והודה לה'.
 
 ```text
 Illustration for page 7 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
@@ -217,7 +217,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 12
 
-> גם לכם יש לפעמים דברים חדשים – גן חדש, חבר חדש או מקום חדש. בהתחלה זה קצת מפחיד. אבל כמו אברם ושרי, אפשר לקחת יד, לנשום עמוק, ולצאת לדרך.
+> גם לכם יש לפעמים דברים חדשים – גן חדש, חבר חדש או מקום חדש. בהתחלה זה קצת מפחיד. אבל כמו אברם ושרי, אפשר לזכור שה' איתנו, לקחת יד, ולצאת לדרך.
 
 ```text
 Illustration for page 12 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.

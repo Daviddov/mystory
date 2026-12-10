@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-11-12T21:52:41.457Z",
+ "syncedAt": "2026-11-30T18:44:53.776Z",
  "books": {
   "ai-aba-ani-reeva": {
    "local": "68ed137a26cd09a4112a4989a14f43eaba8f55d2",
@@ -10,20 +10,20 @@
    "remote": "e308d5d64a7b1d5c0315221de0be7fafaadc8fca"
   },
   "parasha-vayera-sodom": {
-   "local": "47d0c71311f1fdb72a9863861d4949a41eedb65e",
-   "remote": "47d0c71311f1fdb72a9863861d4949a41eedb65e"
+   "local": "ccf44a53fb179a132a6f25aecaca53763ad49e6a",
+   "remote": "ccf44a53fb179a132a6f25aecaca53763ad49e6a"
   },
   "parasha-vayera-akedah": {
-   "local": "7ac8260d385a8da10355a488858676cc8b07c3f9",
-   "remote": "7ac8260d385a8da10355a488858676cc8b07c3f9"
+   "local": "2d725e4e0648897f7e20909cca60e78175d86c96",
+   "remote": "2d725e4e0648897f7e20909cca60e78175d86c96"
   },
   "parasha-lech-lecha": {
-   "local": "55c2e955e45e302f33937aec8411008ede4548c0",
-   "remote": "55c2e955e45e302f33937aec8411008ede4548c0"
+   "local": "a627634224ea95936590727a98c5ff3418ec0abf",
+   "remote": "a627634224ea95936590727a98c5ff3418ec0abf"
   },
   "parasha-vaera": {
-   "local": "0f76b539965c3139d9079637d32f009b3124dbe8",
-   "remote": "0f76b539965c3139d9079637d32f009b3124dbe8"
+   "local": "e3ea66823dbc7efac5e4e7e6ecdc102ec2aaf6b7",
+   "remote": "e3ea66823dbc7efac5e4e7e6ecdc102ec2aaf6b7"
   },
   "chazal-hillel-one-foot": {
    "local": "8ef792a418fde443cb30283c20414d2da7c88102",
@@ -34,12 +34,12 @@
    "remote": "6ce0381cc426d81bdf7073eb6c51308c0e2cf606"
   },
   "parasha-vayigash": {
-   "local": "f44845bc7f319318ed88f66830ffc7429c5646ce",
-   "remote": "f44845bc7f319318ed88f66830ffc7429c5646ce"
+   "local": "79a9637998d842e5b6fd22676152b78c8bec3a58",
+   "remote": "79a9637998d842e5b6fd22676152b78c8bec3a58"
   },
   "asp-0001": {
-   "local": "cec002b640ad6e832d1b04753550616f44833014",
-   "remote": "cec002b640ad6e832d1b04753550616f44833014"
+   "local": "56a6a61a946b12bc631495a4f7d652146581f466",
+   "remote": "56a6a61a946b12bc631495a4f7d652146581f466"
   },
   "asp-0011": {
    "local": "98014ba06105d7ffe6d60dc3a144c86b7eaf2dd9",
@@ -60,6 +60,10 @@
   "asp-0056": {
    "local": "dc0a28026411569a39c47f091f6c2e0125903309",
    "remote": "dc0a28026411569a39c47f091f6c2e0125903309"
+  },
+  "asp-0058": {
+   "local": "c639782ebec71c5697bc9200baf52609cdd1c1f3",
+   "remote": "c639782ebec71c5697bc9200baf52609cdd1c1f3"
   },
   "asp-0099": {
    "local": "ac1f02d9e2213fe028bcbbd4bb65064cb41437aa",
@@ -82,12 +86,12 @@
    "remote": "ebd4b0d536fa19b5eaed9dda2473b5cb03aff4b5"
   },
   "asp-0143": {
-   "local": "e5fa01b695e4fb35bcc0c05555d0e66a243113c0",
-   "remote": "e5fa01b695e4fb35bcc0c05555d0e66a243113c0"
+   "local": "790e0af5a66c602a654e91c5a630c91ff8b99d4b",
+   "remote": "790e0af5a66c602a654e91c5a630c91ff8b99d4b"
   },
   "asp-0149": {
-   "local": "8705c0e726ecb6dc85cf615ac7ad1a421d4ddb6b",
-   "remote": "8705c0e726ecb6dc85cf615ac7ad1a421d4ddb6b"
+   "local": "176e876aca0cbcc27907e23ee98bd97fe9f42a48",
+   "remote": "176e876aca0cbcc27907e23ee98bd97fe9f42a48"
   },
   "asp-0155": {
    "local": "309bdb3d859ccc1fb62dfce1ac6093b50e4b6d0f",
@@ -154,44 +158,56 @@
    "remote": "f41089fa553a854812b39d80009abd4999044ebd"
   },
   "parasha-emor": {
-   "local": "7be927694615987c8a4efbbf3a26a4d482acff2f",
-   "remote": "7be927694615987c8a4efbbf3a26a4d482acff2f"
+   "local": "48e907fcbc227ba01157ea7d7f274e28e730a25b",
+   "remote": "48e907fcbc227ba01157ea7d7f274e28e730a25b"
   },
   "parasha-bereshit": {
-   "local": "fc3bed03d54f76e1ed9e76c6bb4872b4134b6bd8",
-   "remote": "fc3bed03d54f76e1ed9e76c6bb4872b4134b6bd8"
+   "local": "f172ad9b235d6fe73b59da99c5a2e32a2dd3be92",
+   "remote": "f172ad9b235d6fe73b59da99c5a2e32a2dd3be92"
   },
   "parasha-reeh": {
-   "local": "50238259a9151ad34504a7798333f28f8a480dc3",
-   "remote": "50238259a9151ad34504a7798333f28f8a480dc3"
+   "local": "a4d955af6aad43c0983ae3ce48eaaa303f4d0a95",
+   "remote": "a4d955af6aad43c0983ae3ce48eaaa303f4d0a95"
   },
   "parasha-tzav": {
-   "local": "1fb93eca33865386eae93b90d27395ea257c33ef",
-   "remote": "1fb93eca33865386eae93b90d27395ea257c33ef"
+   "local": "b5dd9f4f5a51705dfe6c1a450d866130bea9b464",
+   "remote": "b5dd9f4f5a51705dfe6c1a450d866130bea9b464"
+  },
+  "ai-bashlulit-yesh-rechov": {
+   "local": "c0be174386d7b6c2de4f85e75958dddeb26987d7",
+   "remote": "c0be174386d7b6c2de4f85e75958dddeb26987d7"
   },
   "ai-berel-habeigel": {
    "local": "2670efc8bfd000fff6bfea8065a99a443b877b6a",
    "remote": "2670efc8bfd000fff6bfea8065a99a443b877b6a"
+  },
+  "bk_l3wtrh489rp3": {
+   "local": "11a40f93fca31151ebf7868e0b0cc22596d9bf8d",
+   "remote": "bda8f90101c3f59333dfa87c7c3742c59f9bdc8e"
   },
   "chazal-beruriah-and-the-neighbors": {
    "local": "7855960a273be93b89ac2316a54f9591dd6523ad",
    "remote": "7855960a273be93b89ac2316a54f9591dd6523ad"
   },
   "parasha-pekudei": {
-   "local": "336356a7f786ed3f5413019b52c9ab372ba432df",
-   "remote": "336356a7f786ed3f5413019b52c9ab372ba432df"
+   "local": "4a475feeb19b755cef41ac9f4a98885852fbfb02",
+   "remote": "4a475feeb19b755cef41ac9f4a98885852fbfb02"
   },
   "parasha-terumah": {
-   "local": "ae14fc0c9e7414e0c6180beb2229768d09cb440a",
-   "remote": "ae14fc0c9e7414e0c6180beb2229768d09cb440a"
+   "local": "a5bd4664c06ae775e0312a4ca2b4c500068c083f",
+   "remote": "a5bd4664c06ae775e0312a4ca2b4c500068c083f"
   },
   "parasha-ki-tavo-curses": {
-   "local": "4803efae6eaf8f9a684a890d3c024ae204c4d4ad",
-   "remote": "4803efae6eaf8f9a684a890d3c024ae204c4d4ad"
+   "local": "eeebbf4384a7e993ecbe06399cb45069e132c487",
+   "remote": "eeebbf4384a7e993ecbe06399cb45069e132c487"
   },
   "ai-chelm-cold-fence": {
    "local": "fee9631cd3b9af5c00105732be53ae9dc0627531",
    "remote": "fee9631cd3b9af5c00105732be53ae9dc0627531"
+  },
+  "ai-chelm-long-beams": {
+   "local": "45d412625531c67ed88ec6466799b1e80e3f9845",
+   "remote": "45d412625531c67ed88ec6466799b1e80e3f9845"
   },
   "ai-chelm-half-beam": {
    "local": "331210b70ac550bafce35a8835f9f25835dff95b",
@@ -209,6 +225,10 @@
    "local": "29c191fe107d28852a5bf1554b4b035226783c61",
    "remote": "29c191fe107d28852a5bf1554b4b035226783c61"
   },
+  "ai-chelm-butter-ovens": {
+   "local": "70be874cca9cf905d5c940cf91e57e09526509bf",
+   "remote": "70be874cca9cf905d5c940cf91e57e09526509bf"
+  },
   "ai-chelm-square": {
    "local": "0c3086a8ef2d4d597e823a9cfc4961ae28bbb7da",
    "remote": "0c3086a8ef2d4d597e823a9cfc4961ae28bbb7da"
@@ -221,41 +241,69 @@
    "local": "57886cae58c6973c40e16f2a9d3ad7430993c9f3",
    "remote": "57886cae58c6973c40e16f2a9d3ad7430993c9f3"
   },
+  "ai-chelm-the-hole": {
+   "local": "fc35447e0532a967e7b7e9a4fbe559f615b02deb",
+   "remote": "fc35447e0532a967e7b7e9a4fbe559f615b02deb"
+  },
+  "ai-chelm-hachala": {
+   "local": "ff786e6a443f015c6f58ad48b8b1d0972d2b7aec",
+   "remote": "ff786e6a443f015c6f58ad48b8b1d0972d2b7aec"
+  },
+  "ai-chelm-wedding-canopy": {
+   "local": "67324a923854e0e5c09ad87a4282df3b4cd3bf1f",
+   "remote": "67324a923854e0e5c09ad87a4282df3b4cd3bf1f"
+  },
+  "ai-chelm-hadag": {
+   "local": "965ecd7cbd7d45ff6f2807350c9cd385bc8ac174",
+   "remote": "965ecd7cbd7d45ff6f2807350c9cd385bc8ac174"
+  },
   "ai-chelm-charity-box": {
    "local": "7e2ede0669a566461c0852d2dcfc0b1fb98921cf",
    "remote": "7e2ede0669a566461c0852d2dcfc0b1fb98921cf"
   },
+  "ai-chelm-butter-bread": {
+   "local": "9944c13a60c758ddf7ec76e3590562f3de03f3cd",
+   "remote": "9944c13a60c758ddf7ec76e3590562f3de03f3cd"
+  },
   "ai-chelm-hazricha": {
    "local": "2750ca7c8df8ffaaafcdcb75268fa93a7b594682",
    "remote": "2750ca7c8df8ffaaafcdcb75268fa93a7b594682"
+  },
+  "ai-chelm-hatrisim": {
+   "local": "f2ec39a7926149828733a163a506abfed170def7",
+   "remote": "f2ec39a7926149828733a163a506abfed170def7"
   },
   "ai-chelm-yareach-bechavit": {
    "local": "726e743a0eab657c2422fdfc8e6e4e8ab12cb254",
    "remote": "726e743a0eab657c2422fdfc8e6e4e8ab12cb254"
   },
   "parasha-pinchas": {
-   "local": "32235c27c4c82761cb1fba76bae85d9a4afb8d5c",
-   "remote": "32235c27c4c82761cb1fba76bae85d9a4afb8d5c"
+   "local": "9c76e1e375d223b93529c8efd4256f97751bb73c",
+   "remote": "9c76e1e375d223b93529c8efd4256f97751bb73c"
   },
   "parasha-vayakhel": {
-   "local": "1c07abca7b7bb3f52da8628585ab1f24584c2a19",
-   "remote": "1c07abca7b7bb3f52da8628585ab1f24584c2a19"
+   "local": "135115a22f1ddc2ff7703bcd0652f62a2560daeb",
+   "remote": "135115a22f1ddc2ff7703bcd0652f62a2560daeb"
   },
   "chazal-honi-carob-tree": {
    "local": "dee2bb36d79e197d08cf4b4fa234382bad987d79",
    "remote": "dee2bb36d79e197d08cf4b4fa234382bad987d79"
   },
   "parasha-vayelech": {
-   "local": "a96a1fdc92ec1ed67d270389a19641c24af7d629",
-   "remote": "a96a1fdc92ec1ed67d270389a19641c24af7d629"
+   "local": "f179ef9e41174a6eec0ab74cc8769bd3d0a6e740",
+   "remote": "f179ef9e41174a6eec0ab74cc8769bd3d0a6e740"
+  },
+  "ai-dudu-dai-kvar": {
+   "local": "23bf36f74b86e771db65d91cb5a72fea0afb2dd6",
+   "remote": "23bf36f74b86e771db65d91cb5a72fea0afb2dd6"
   },
   "chazal-dama-ben-netina": {
    "local": "3095ce16b91d51632b6529ff15791c0d7f6dd206",
    "remote": "3095ce16b91d51632b6529ff15791c0d7f6dd206"
   },
   "ai-dubi-dov-mitatzben": {
-   "local": "d8c7abfbd43f328be6133e732366c5312ddb733c",
-   "remote": "d8c7abfbd43f328be6133e732366c5312ddb733c"
+   "local": "5a6287b781fb7d5afa1362dd94ba01b66c1670cb",
+   "remote": "5a6287b781fb7d5afa1362dd94ba01b66c1670cb"
   },
   "ai-dubi-dov-vehaugiyot": {
    "local": "fef9ab4fd5cec3b47c1554ec0b04fd663b9354b0",
@@ -276,6 +324,10 @@
   "gdl-13857": {
    "local": "08d8acd0820733ca85b5a09263dc46363f858e70",
    "remote": "08d8acd0820733ca85b5a09263dc46363f858e70"
+  },
+  "gdl-13934": {
+   "local": "4555f709bef72ade563db42023aef44d06ada1fe",
+   "remote": "4555f709bef72ade563db42023aef44d06ada1fe"
   },
   "gdl-159": {
    "local": "9ea4e8eee2727107b192dc5853782009dbd5bf4b",
@@ -326,20 +378,20 @@
    "remote": "3413431a3cc24e30231a7039cdfe5824d1a1d4d5"
   },
   "parasha-mishpatim": {
-   "local": "ba0821456f2c0c956fde60710a7efb183a8d8e83",
-   "remote": "ba0821456f2c0c956fde60710a7efb183a8d8e83"
+   "local": "2e240954cd49e3f4de5dfed318c78a6c1a8c34ee",
+   "remote": "2e240954cd49e3f4de5dfed318c78a6c1a8c34ee"
   },
   "parasha-nitzavim": {
-   "local": "fb6eee540fc18ace40564064beb3e44e3d69810f",
-   "remote": "fb6eee540fc18ace40564064beb3e44e3d69810f"
+   "local": "268101fd2b9aff25536f1aa1ec6b138ca32a953c",
+   "remote": "268101fd2b9aff25536f1aa1ec6b138ca32a953c"
   },
   "chazal-nachum-gam-zu": {
    "local": "ec43db3b8ccba37910d00bc7b260e5319703cfb9",
    "remote": "ec43db3b8ccba37910d00bc7b260e5319703cfb9"
   },
   "seed-map": {
-   "local": "d4c00a0f85cdc65b53e9d25568348f6ceb8f77f0",
-   "remote": "d4c00a0f85cdc65b53e9d25568348f6ceb8f77f0"
+   "local": "2b3bd320bc4ed8cd6b1fd07df756237d5929437c",
+   "remote": "2b3bd320bc4ed8cd6b1fd07df756237d5929437c"
   },
   "bk_60gmjag6lnzl": {
    "local": "4a03a48d0f2ae029e5b84691b9390d29c2be3661",
@@ -374,52 +426,56 @@
    "remote": "0d283bbdadd3702d31cbd36ff4a40e80c7053831"
   },
   "ai-hatinok-hakatan-balagan": {
-   "local": "4dc282b72cd506ea0c89409c1766f7dba1c8cb6e",
-   "remote": "4dc282b72cd506ea0c89409c1766f7dba1c8cb6e"
+   "local": "a3957fe10e710893f431682f185c8020d82f5744",
+   "remote": "a3957fe10e710893f431682f185c8020d82f5744"
   },
   "ai-hatul-shel-chalonot": {
    "local": "b49d7337fe4a41d72a9cef90df5d44e72938af4a",
    "remote": "b49d7337fe4a41d72a9cef90df5d44e72938af4a"
   },
   "parasha-balak": {
-   "local": "8affd2bab1c2b04e34ae072dbe64a74d7e60e9a8",
-   "remote": "8affd2bab1c2b04e34ae072dbe64a74d7e60e9a8"
+   "local": "30ef52a5adf015e5c8ad9be1ea905b369ada6432",
+   "remote": "30ef52a5adf015e5c8ad9be1ea905b369ada6432"
   },
   "parasha-vayera": {
-   "local": "3f594685605b169cbb67329fd12fbf9fd99f4d7a",
-   "remote": "3f594685605b169cbb67329fd12fbf9fd99f4d7a"
+   "local": "cc0144a9faad10b1ba1755864fcd459f595a3e89",
+   "remote": "cc0144a9faad10b1ba1755864fcd459f595a3e89"
   },
   "chazal-truthful-king-katzia": {
    "local": "5b37cf8bc6b3a6abedbd22bd1ec0bf798d5aab31",
    "remote": "5b37cf8bc6b3a6abedbd22bd1ec0bf798d5aab31"
   },
   "parasha-chukat": {
-   "local": "bdc58065280639e8f72155c1c7ae43240feab23c",
-   "remote": "bdc58065280639e8f72155c1c7ae43240feab23c"
+   "local": "8a936a57824d8d64874965696e0f162303749765",
+   "remote": "8a936a57824d8d64874965696e0f162303749765"
   },
   "parasha-acharei-mot": {
-   "local": "95096a90241b7a8f602f73201adc8cc628cc2da0",
-   "remote": "95096a90241b7a8f602f73201adc8cc628cc2da0"
+   "local": "c5822787381a3a0d90bcfd32e2bbd8cd303fadc4",
+   "remote": "c5822787381a3a0d90bcfd32e2bbd8cd303fadc4"
   },
   "parasha-vayechi": {
-   "local": "c366ea220093437d0e8a75f420ef0fd0c467616a",
-   "remote": "c366ea220093437d0e8a75f420ef0fd0c467616a"
+   "local": "0a6cc81eb760e18977079bcdabe55f10009153ae",
+   "remote": "0a6cc81eb760e18977079bcdabe55f10009153ae"
   },
   "parasha-bamidbar": {
-   "local": "6c987327269a37c2282dec21f6e2f1ed14c7fd1c",
-   "remote": "6c987327269a37c2282dec21f6e2f1ed14c7fd1c"
+   "local": "3c0b929d9c613341427086018c2829991a438f0f",
+   "remote": "3c0b929d9c613341427086018c2829991a438f0f"
   },
   "chazal-joshua-and-the-clever-child": {
    "local": "6794b17001c9a931eb9d38cdd201bc3b52e6cd14",
    "remote": "6794b17001c9a931eb9d38cdd201bc3b52e6cd14"
   },
   "ai-hershele-afar-eretz-yisrael-banaalayim": {
-   "local": "28738fb65c92606b0258daa93e37361697897048",
-   "remote": "28738fb65c92606b0258daa93e37361697897048"
+   "local": "8e0a6ed62be8813dc50eb6915f21b45e456ed1f3",
+   "remote": "8e0a6ed62be8813dc50eb6915f21b45e456ed1f3"
   },
   "ai-hershele-rabi-leyom-echad": {
    "local": "a65facbab9b9123d2b58b33f86c0fbff6b3cc77d",
    "remote": "a65facbab9b9123d2b58b33f86c0fbff6b3cc77d"
+  },
+  "ai-hershele-vehameil-sheaf": {
+   "local": "32e118b8e71f1b9cf04130276faec4415a03a9c8",
+   "remote": "32e118b8e71f1b9cf04130276faec4415a03a9c8"
   },
   "ai-hershele-vehapanim-haavudot": {
    "local": "9551558fb12dc0ea6ddde3cbd6566ee9c5d89943",
@@ -434,20 +490,20 @@
    "remote": "7f155855643d919037afe8c3942258f563bba241"
   },
   "parasha-haazinu": {
-   "local": "3bf2e312d489dede8d022ff036d297dff8a0d885",
-   "remote": "3bf2e312d489dede8d022ff036d297dff8a0d885"
+   "local": "0979eb84b9f753d4fc19ea2c78df2976f7681492",
+   "remote": "0979eb84b9f753d4fc19ea2c78df2976f7681492"
   },
   "parasha-matot": {
-   "local": "9d170fcab82b17c763805c0ebf8a69c54d34afe7",
-   "remote": "9d170fcab82b17c763805c0ebf8a69c54d34afe7"
+   "local": "2dd89703eb857d623b7343e46b8d98fbe6fb6fb8",
+   "remote": "2dd89703eb857d623b7343e46b8d98fbe6fb6fb8"
   },
   "parasha-shoftim": {
-   "local": "c84ca38a562add6762fd0aa9fa27cf22086da27c",
-   "remote": "c84ca38a562add6762fd0aa9fa27cf22086da27c"
+   "local": "3115726cf688fb69ac9268ba7ed927c4883e76c0",
+   "remote": "3115726cf688fb69ac9268ba7ed927c4883e76c0"
   },
   "parasha-ki-tetze": {
-   "local": "e404d3d0aaea870fe2908838eba4f934a818af7f",
-   "remote": "e404d3d0aaea870fe2908838eba4f934a818af7f"
+   "local": "7e7071cd570d07c89bafacb3a7c155a0761744ce",
+   "remote": "7e7071cd570d07c89bafacb3a7c155a0761744ce"
   },
   "chazal-akiva-all-for-good": {
    "local": "2e54f3d83ddf971beba593a2599d06183246a479",
@@ -458,56 +514,60 @@
    "remote": "eb39bf032dc5d2c84c66e34caf3eed877b9a059f"
   },
   "parasha-ki-tisa": {
-   "local": "791219d8c70a2dd12b4ca6822a89f59502c746f7",
-   "remote": "791219d8c70a2dd12b4ca6822a89f59502c746f7"
+   "local": "59b3f19d7307b6e8822e876402716c9275750060",
+   "remote": "59b3f19d7307b6e8822e876402716c9275750060"
   },
   "parasha-korach": {
-   "local": "40e1376b8af0e00030724a11da5d019e17629d9f",
-   "remote": "40e1376b8af0e00030724a11da5d019e17629d9f"
+   "local": "3f70b24750d6e6e503ff5fca1dae3e3a1a9d9292",
+   "remote": "3f70b24750d6e6e503ff5fca1dae3e3a1a9d9292"
   },
   "bk_8g1ureznd3m6": {
-   "local": "1915c7f7401315850aed13ffb16a579d5edb7ca0",
-   "remote": "1915c7f7401315850aed13ffb16a579d5edb7ca0"
+   "local": "b469ce15d58fab18f0abac70d3d59bbb7d7574a9",
+   "remote": "b469ce15d58fab18f0abac70d3d59bbb7d7574a9"
   },
   "parasha-masei": {
-   "local": "74bded38f501520e445e98a40958a958a9f59cb3",
-   "remote": "74bded38f501520e445e98a40958a958a9f59cb3"
+   "local": "8f211338647ac5752040f95026e6b2aee080e799",
+   "remote": "8f211338647ac5752040f95026e6b2aee080e799"
   },
   "chazal-shimon-ben-shetach-pearl": {
    "local": "83d998b3664e83ebc5b20e5a0051742e0148875b",
    "remote": "83d998b3664e83ebc5b20e5a0051742e0148875b"
   },
   "parasha-naso": {
-   "local": "bd40b162ce1dc39d27424ed2d87ed49a86c9188b",
-   "remote": "bd40b162ce1dc39d27424ed2d87ed49a86c9188b"
+   "local": "3478781ded8dcfaa19377d2dc00966d69f5aaee8",
+   "remote": "3478781ded8dcfaa19377d2dc00966d69f5aaee8"
   },
   "chazal-chanina-vinegar-candles": {
    "local": "f6697280138fd5cc5d66e53953e154ac4b742855",
    "remote": "f6697280138fd5cc5d66e53953e154ac4b742855"
   },
   "parasha-kedoshim": {
-   "local": "68750200973a69e85fb0228d593363a8a1e2293c",
-   "remote": "68750200973a69e85fb0228d593363a8a1e2293c"
+   "local": "7b1909e930cf7898625f40796d072fd7b5561ee2",
+   "remote": "7b1909e930cf7898625f40796d072fd7b5561ee2"
   },
   "parasha-behar": {
-   "local": "d6af0c07cd48f20bdbd0b4ba14cc8c551f13c399",
-   "remote": "d6af0c07cd48f20bdbd0b4ba14cc8c551f13c399"
+   "local": "5d8f206819052f3021d9882942f02dd971982596",
+   "remote": "5d8f206819052f3021d9882942f02dd971982596"
   },
   "parasha-eikev": {
-   "local": "cd3656cf823996b52a9eea49590446fa8667910d",
-   "remote": "cd3656cf823996b52a9eea49590446fa8667910d"
+   "local": "d8b05052bcbd588d9155587c6d43da2f8950ceca",
+   "remote": "d8b05052bcbd588d9155587c6d43da2f8950ceca"
   },
   "parasha-ki-tavo": {
-   "local": "cda8b5285da0f6ae7f0220a8a26458f56964ed4a",
-   "remote": "cda8b5285da0f6ae7f0220a8a26458f56964ed4a"
+   "local": "dd9cf96db2bf14089272eebda951a1f8e377d30f",
+   "remote": "dd9cf96db2bf14089272eebda951a1f8e377d30f"
   },
   "parasha-vezot-haberacha": {
-   "local": "431f45618c6ff1983dc9d7a29be71c4f55e06b7a",
-   "remote": "431f45618c6ff1983dc9d7a29be71c4f55e06b7a"
+   "local": "804f2cbb8a19d4f15af6c8e3920838e9d0c304ea",
+   "remote": "804f2cbb8a19d4f15af6c8e3920838e9d0c304ea"
   },
   "bk_ogxt95xa5sz5": {
    "local": "2d02011d6e2f7fd958b038d0fe75b08c3b1fba94",
    "remote": "2d02011d6e2f7fd958b038d0fe75b08c3b1fba94"
+  },
+  "bookdash-hugs-in-the-city": {
+   "local": "381a19dfe8a3bfeff3df72f163b734e274e7ca3c",
+   "remote": "381a19dfe8a3bfeff3df72f163b734e274e7ca3c"
   },
   "chazal-rabbi-tarfon-and-his-mother": {
    "local": "6fa2bb2888fb2f863dfc85e3e77e2fd6ad5a0dde",
@@ -516,6 +576,10 @@
   "chazal-old-man-planting-figs": {
    "local": "9054a748c492f5d3bc2c395f87e837d775a0ac9e",
    "remote": "9054a748c492f5d3bc2c395f87e837d775a0ac9e"
+  },
+  "bookdash-is-there-anyone-like-me": {
+   "local": "de022bdf3aacd2d1ef156afad146a86e3398ef96",
+   "remote": "de022bdf3aacd2d1ef156afad146a86e3398ef96"
   },
   "ai-hamster-plutzi": {
    "local": "4052150aaa4ce562ac6dfe064ea4a53ab7cd6b10",
@@ -526,140 +590,116 @@
    "remote": "e65dc7b08deacd6e3c07731a16f43c49614d0128"
   },
   "parasha-shelach": {
-   "local": "5f172d137c7ae322dc747624e7fe7bbd63b3544d",
-   "remote": "5f172d137c7ae322dc747624e7fe7bbd63b3544d"
+   "local": "16b5f4558c29358950dd576ad5dd8e702529ac92",
+   "remote": "16b5f4558c29358950dd576ad5dd8e702529ac92"
+  },
+  "ai-nachum-lama-ze-tov": {
+   "local": "a51c7492a4f81a0caaf37dd1484f9b07a948df84",
+   "remote": "a51c7492a4f81a0caaf37dd1484f9b07a948df84"
   },
   "letsread-074e8cd0-a9d7-449b-81a9-0bddb7242dff": {
-   "local": "3df7c71fbf92c0bb92433b1a00537690353a8b5a",
-   "remote": "3df7c71fbf92c0bb92433b1a00537690353a8b5a"
+   "local": "b2942571a6d821b88c47b5dac3fd6babcc670644",
+   "remote": "b2942571a6d821b88c47b5dac3fd6babcc670644"
   },
   "letsread-8f4428e0-09a8-4718-80a9-f67d13a34b19": {
-   "local": "599032a733aec47f98b3f8f6f996d042255df9df",
-   "remote": "599032a733aec47f98b3f8f6f996d042255df9df"
+   "local": "4f33e2de5aee2dd9c7449e9755ad5b5948b50cc1",
+   "remote": "4f33e2de5aee2dd9c7449e9755ad5b5948b50cc1"
   },
   "letsread-423e53c1-d628-4f34-b15e-d43911eacbd9": {
-   "local": "109edcadf87aa0a3abbf6a65493b7665c77bde22",
-   "remote": "109edcadf87aa0a3abbf6a65493b7665c77bde22"
-  },
-  "letsread-5c8e0d67-a418-4f91-ae45-c47ef18667a8": {
-   "local": "3588f499bcce0e370009ac06c3689d7a2641d16e",
-   "remote": "3588f499bcce0e370009ac06c3689d7a2641d16e"
+   "local": "d052253804c4fd45dc44a4590906caf5700d56e8",
+   "remote": "d052253804c4fd45dc44a4590906caf5700d56e8"
   },
   "letsread-4e6a8d74-53f0-46f7-9162-4e44ec20fe7c": {
-   "local": "ea0b486fd4422e42851139d805209e58635dc986",
-   "remote": "ea0b486fd4422e42851139d805209e58635dc986"
+   "local": "bcdd03f141c5e3411acf35436954ffd9b26fc4ac",
+   "remote": "bcdd03f141c5e3411acf35436954ffd9b26fc4ac"
   },
   "letsread-bb4dd88d-233e-4f6b-8f9f-7b85cd0dacb1": {
    "local": "07dd90503bb2fa05b6ce24d39d6b771f77d016c0",
    "remote": "07dd90503bb2fa05b6ce24d39d6b771f77d016c0"
   },
-  "letsread-891e78b5-e9e1-4c54-8776-76d9783a4922": {
-   "local": "6ad00c9ae4944d7e74f43e64776b11b860ceab8c",
-   "remote": "6ad00c9ae4944d7e74f43e64776b11b860ceab8c"
-  },
   "letsread-fb8beeab-f1e4-4ff1-861e-4699f1ec3785": {
    "local": "d37fcc79fac8fb11ad7f478e5cbbb0b9182aae7f",
    "remote": "d37fcc79fac8fb11ad7f478e5cbbb0b9182aae7f"
   },
-  "letsread-9656e991-681e-4896-8321-9a99a338601d": {
-   "local": "aecc03b901c4c5e0175aeb4c008f91d8a976081b",
-   "remote": "aecc03b901c4c5e0175aeb4c008f91d8a976081b"
-  },
   "letsread-b14e6674-3bfb-4096-981c-94d2d0a5dd71": {
-   "local": "64b43bd22605249468ad2771867c5300ac993e47",
-   "remote": "64b43bd22605249468ad2771867c5300ac993e47"
-  },
-  "letsread-49d7f294-f5b7-413c-b056-09b3007b8149": {
-   "local": "4b74a18599f663477132870762052ccbe1118afc",
-   "remote": "4b74a18599f663477132870762052ccbe1118afc"
-  },
-  "letsread-42e06811-c843-4b39-b743-3978aade24f8": {
-   "local": "b0e584e4fdfbc549869bc683a80ccbc454ab0bf3",
-   "remote": "b0e584e4fdfbc549869bc683a80ccbc454ab0bf3"
+   "local": "9dfdc11de32c3dd32ee526d742f6ebbff8a283cf",
+   "remote": "9dfdc11de32c3dd32ee526d742f6ebbff8a283cf"
   },
   "letsread-8ea24f89-25b2-4093-bfa6-5590f26f67a8": {
    "local": "f8d1d4ef442dc60b834c7210e58d5d11db5852df",
    "remote": "f8d1d4ef442dc60b834c7210e58d5d11db5852df"
   },
   "letsread-d4ff5216-c992-4e8f-97d2-dd2c6cbb382c": {
-   "local": "12603374978cc12989701a6025d58468f2543b4a",
-   "remote": "12603374978cc12989701a6025d58468f2543b4a"
+   "local": "edc8b7261faea6cfcacde96b5a2f6ef510ddce20",
+   "remote": "edc8b7261faea6cfcacde96b5a2f6ef510ddce20"
   },
   "letsread-29b227e2-4b81-4f78-941f-e1bb216a6a40": {
-   "local": "45a796cd71fe8fdd2dad8d071b3ed4f86660124c",
-   "remote": "45a796cd71fe8fdd2dad8d071b3ed4f86660124c"
+   "local": "b0f73628393321172b740cf21fa9e17e309e437e",
+   "remote": "b0f73628393321172b740cf21fa9e17e309e437e"
   },
   "letsread-89ebcf14-a7e8-4687-828c-e867b9af874f": {
-   "local": "65a6097591d088a5fb0a1c8019161317c7a6944f",
-   "remote": "65a6097591d088a5fb0a1c8019161317c7a6944f"
-  },
-  "letsread-2f85e622-53c5-46dc-973d-9f1ad4d773e5": {
-   "local": "de84f2eb6ef2654fc5fca6ec4d542ba3084b81f4",
-   "remote": "de84f2eb6ef2654fc5fca6ec4d542ba3084b81f4"
+   "local": "541f186f7d207b03cc75faa34f9a9bc7a61d497f",
+   "remote": "541f186f7d207b03cc75faa34f9a9bc7a61d497f"
   },
   "letsread-8954d48c-d93a-44b8-9115-ee30a13be489": {
-   "local": "9cc048f4967055506faa6363db7b3070464eea43",
-   "remote": "9cc048f4967055506faa6363db7b3070464eea43"
+   "local": "bc59db41499be2f95eca5a008b3fc7c3a9491f83",
+   "remote": "bc59db41499be2f95eca5a008b3fc7c3a9491f83"
   },
   "letsread-75bb4ec9-a9c4-4b19-a11c-c7f8271984f5": {
-   "local": "3ed6105444204f9b32dc9167ea0101bc676462fa",
-   "remote": "3ed6105444204f9b32dc9167ea0101bc676462fa"
+   "local": "b9df8bfcd0d140616a5c79f47547661e0ff57a54",
+   "remote": "b9df8bfcd0d140616a5c79f47547661e0ff57a54"
   },
   "letsread-cdfe2d1e-d832-43ef-a1cc-ad6473574d95": {
-   "local": "3cbd5a7aca065082c6cd770c19d341dd8d79b252",
-   "remote": "3cbd5a7aca065082c6cd770c19d341dd8d79b252"
+   "local": "da28eec6c53316b306963b8c93c920915d9a6432",
+   "remote": "da28eec6c53316b306963b8c93c920915d9a6432"
   },
   "letsread-92486b98-77f5-4a39-9e94-80c9022d4164": {
-   "local": "ccfcc77c9055e1e035b58f455af1f0f6c7b03841",
-   "remote": "ccfcc77c9055e1e035b58f455af1f0f6c7b03841"
+   "local": "b5ecafc2fbe7fbb896e81be19e4ffcdf1f778592",
+   "remote": "b5ecafc2fbe7fbb896e81be19e4ffcdf1f778592"
   },
   "letsread-760381a9-9811-4d14-935a-16d76f79de68": {
-   "local": "9413dda295e66e85ad53fe0a7e366e7aeab1cab5",
-   "remote": "9413dda295e66e85ad53fe0a7e366e7aeab1cab5"
+   "local": "f9064d75ca400521cab57114a646f3931714a86c",
+   "remote": "f9064d75ca400521cab57114a646f3931714a86c"
   },
-  "letsread-e8561392-df96-4660-af46-b72f1aecb20e": {
-   "local": "2141a749836fcfa859997c5e4d7a4d949422255e",
-   "remote": "2141a749836fcfa859997c5e4d7a4d949422255e"
+  "letsread-57ecbe82-b59e-40bd-94cd-7791cc468b14": {
+   "local": "2b2b6b20773824ec862e52dc1573291499c39695",
+   "remote": "2b2b6b20773824ec862e52dc1573291499c39695"
   },
   "letsread-7f43c1bd-3412-438e-97f4-cd71cf22cb1b": {
-   "local": "e6b864b1b89c12b05fb0f65de40d6debaf853f57",
-   "remote": "e6b864b1b89c12b05fb0f65de40d6debaf853f57"
-  },
-  "letsread-c2fde92a-2bee-4a66-84c9-c6a34ff9b816": {
-   "local": "482f54a1f6e7d9a30fa87d70b03d045d8ad8522c",
-   "remote": "482f54a1f6e7d9a30fa87d70b03d045d8ad8522c"
+   "local": "9edd9f3213f4ee78da50629d576eed0fb8a33ff1",
+   "remote": "9edd9f3213f4ee78da50629d576eed0fb8a33ff1"
   },
   "letsread-742426bb-9fbc-46fb-b9e2-4ff812665858": {
-   "local": "3bd6be95a009067ce5339dda6acdcdc8cc57b6f5",
-   "remote": "3bd6be95a009067ce5339dda6acdcdc8cc57b6f5"
+   "local": "fb3bb0718d59be9286d8144c28d981a400ff055c",
+   "remote": "fb3bb0718d59be9286d8144c28d981a400ff055c"
   },
   "letsread-3905834a-62db-442a-9a3e-40e7023f2dbc": {
-   "local": "1837bfdca46a778ca286bc6b4049e9ffd560f9dd",
-   "remote": "1837bfdca46a778ca286bc6b4049e9ffd560f9dd"
+   "local": "fde36397180eec43712451d44d678938f622a04b",
+   "remote": "fde36397180eec43712451d44d678938f622a04b"
   },
   "letsread-1cfb9350-48f6-4879-99ba-aee679cfe5f8": {
    "local": "07dd806f61b640dac231f383843b6aed1cf2cb59",
    "remote": "07dd806f61b640dac231f383843b6aed1cf2cb59"
   },
   "letsread-a1a826f7-1ef4-4e93-94f0-c6aba724539c": {
-   "local": "922d993ff770d36d270e8a306ade5a5961e1c569",
-   "remote": "922d993ff770d36d270e8a306ade5a5961e1c569"
+   "local": "81f44a4a880562ee3b8ea6b6cfd462122e8fea1e",
+   "remote": "81f44a4a880562ee3b8ea6b6cfd462122e8fea1e"
   },
   "letsread-704042d7-66d9-4243-857e-92a12add4096": {
-   "local": "47bca2935e9d08e6afcd5db953888363fb74a9ec",
-   "remote": "47bca2935e9d08e6afcd5db953888363fb74a9ec"
+   "local": "ce7fe1553e7272b0ee9b5299bacbb5c3d56f03a4",
+   "remote": "ce7fe1553e7272b0ee9b5299bacbb5c3d56f03a4"
   },
   "letsread-e35de0e2-ed33-4c07-ab2d-c998cbf844d3": {
-   "local": "2a07f680e24a609ec5c9ca1e386b6026a85d94e1",
-   "remote": "2a07f680e24a609ec5c9ca1e386b6026a85d94e1"
+   "local": "3eefd713fbc12e855b339469acecc759239177c2",
+   "remote": "3eefd713fbc12e855b339469acecc759239177c2"
   },
   "letsread-844afc3f-ff99-49f5-8933-f59a6c26e3ea": {
    "local": "31b8b4ac0da82fe7b83178c75aa2e6ba18de70f5",
    "remote": "31b8b4ac0da82fe7b83178c75aa2e6ba18de70f5"
   },
   "letsread-d37a309c-f84f-410f-908c-759c3454c9f3": {
-   "local": "34ecc4ca303acc24fb0a8840c68b8458e40627df",
-   "remote": "34ecc4ca303acc24fb0a8840c68b8458e40627df"
+   "local": "47f449928bdbd87a46e6f2d122392d51e9e8f35c",
+   "remote": "47f449928bdbd87a46e6f2d122392d51e9e8f35c"
   },
   "letsread-1e810723-2379-4615-8b43-b11a1aeb1d0a": {
    "local": "da8fa5ccebf4cd7d52f8176c9a279134f6496124",
@@ -670,12 +710,8 @@
    "remote": "92d567fa0773f3e913c75cc9b6ce2a75edb91bba"
   },
   "letsread-674e742b-7ca8-4e1b-9b81-9542f47dcda0": {
-   "local": "c8e79ebd56c183dc2059d6a8dd2b4fe60ccad528",
-   "remote": "c8e79ebd56c183dc2059d6a8dd2b4fe60ccad528"
-  },
-  "letsread-e35ecf11-7fb6-4353-805f-8dd9c9afcc5b": {
-   "local": "4a8706def124001f7050fb1ddf200c2bbf48bdc5",
-   "remote": "4a8706def124001f7050fb1ddf200c2bbf48bdc5"
+   "local": "b131c3f9ac28f35ce6edb55509a69911e15cb5ec",
+   "remote": "b131c3f9ac28f35ce6edb55509a69911e15cb5ec"
   },
   "letsread-52e5c95e-d5e8-4da2-bb02-2601ba0de132": {
    "local": "a2de763f57d86f9814f55145da6aa44addc74ee6",
@@ -689,25 +725,85 @@
    "local": "cf1bde3dec6c219f546b8ca28f7ab7be0dbf199a",
    "remote": "cf1bde3dec6c219f546b8ca28f7ab7be0dbf199a"
   },
-  "letsread-a20ccabf-f6d0-4e7f-bbfb-0d441c9b5996": {
-   "local": "90980e37c101348a354cc8eb4293c73f22f31a5c",
-   "remote": "90980e37c101348a354cc8eb4293c73f22f31a5c"
-  },
   "letsread-97f895ce-73a1-477c-9998-cec1af923503": {
    "local": "421517199ad6c462745c6f8dc25b2121bd95b3cf",
    "remote": "421517199ad6c462745c6f8dc25b2121bd95b3cf"
   },
   "seed-star": {
-   "local": "5b88c5af420fbad13b7fcb135f8475027062242f",
-   "remote": "5b88c5af420fbad13b7fcb135f8475027062242f"
+   "local": "1b6ffd0fd926ec357a23eb835f790d7dbf906e35",
+   "remote": "1b6ffd0fd926ec357a23eb835f790d7dbf906e35"
   },
   "chazal-elazar-and-the-craftsman": {
    "local": "b277ecfa937e44e79cab96350627571c2f75abb7",
    "remote": "b277ecfa937e44e79cab96350627571c2f75abb7"
   },
   "ai-lula-hashualah": {
-   "local": "791a398505b79aa8051a05f942e893a3dadee933",
-   "remote": "791a398505b79aa8051a05f942e893a3dadee933"
+   "local": "6c396a6986b6365f5e4791d073130a50532953c6",
+   "remote": "6c396a6986b6365f5e4791d073130a50532953c6"
+  },
+  "ai-hy-05-yaar": {
+   "local": "9009ad496885d3076c32e205fc804460fe353648",
+   "remote": "9009ad496885d3076c32e205fc804460fe353648"
+  },
+  "ai-hy-04-melafefon": {
+   "local": "a1cc88bf2dbc69b1ecdc0c25e00f75d6ad27e45b",
+   "remote": "a1cc88bf2dbc69b1ecdc0c25e00f75d6ad27e45b"
+  },
+  "ai-hy-12-parpar": {
+   "local": "826efbfdf2b51338596cc3f51a4fe180feee1b8a",
+   "remote": "826efbfdf2b51338596cc3f51a4fe180feee1b8a"
+  },
+  "ai-hy-06-habayit": {
+   "local": "8a9e50013f98f76a21e5843fb188da6856eef342",
+   "remote": "8a9e50013f98f76a21e5843fb188da6856eef342"
+  },
+  "ai-hy-02-hadoeg": {
+   "local": "bc091dba1e9fc76b0b35c8f5d714099abc8bc11c",
+   "remote": "bc091dba1e9fc76b0b35c8f5d714099abc8bc11c"
+  },
+  "ai-hy-07-hagesher": {
+   "local": "eba8bd3576a38d0b31748af0182e9c391771af13",
+   "remote": "eba8bd3576a38d0b31748af0182e9c391771af13"
+  },
+  "ai-hy-08-haashir": {
+   "local": "e8b171f4ef1bedea13060ace03741e80c6ed6f05",
+   "remote": "e8b171f4ef1bedea13060ace03741e80c6ed6f05"
+  },
+  "ai-hy-22-hakapit": {
+   "local": "5cb661ab9651c204fc372f7dbf44a27c731290c2",
+   "remote": "5cb661ab9651c204fc372f7dbf44a27c731290c2"
+  },
+  "ai-hy-01-marak": {
+   "local": "4373ba9f74ed17d92e15fa2dc7fec3b930c81c12",
+   "remote": "4373ba9f74ed17d92e15fa2dc7fec3b930c81c12"
+  },
+  "ai-hy-15-hamila": {
+   "local": "0c10e820c0518accddb0fa3f9574b6d074d7aef8",
+   "remote": "0c10e820c0518accddb0fa3f9574b6d074d7aef8"
+  },
+  "ai-hy-13-haohel": {
+   "local": "4183f8fde5b84d42b931e44909c727ad3be522ef",
+   "remote": "4183f8fde5b84d42b931e44909c727ad3be522ef"
+  },
+  "ai-hy-10-hatzintzenet": {
+   "local": "48beefcd2200d5eb057e042c0e7bf41e8df32022",
+   "remote": "48beefcd2200d5eb057e042c0e7bf41e8df32022"
+  },
+  "ai-hy-03-zvuv": {
+   "local": "c7aa37df6a0f431c9c2ecfd82b92ff33503b9f90",
+   "remote": "c7aa37df6a0f431c9c2ecfd82b92ff33503b9f90"
+  },
+  "ai-hy-11-madchom": {
+   "local": "14b16f0146de0243fcd59e6a455812b7f501a6ee",
+   "remote": "14b16f0146de0243fcd59e6a455812b7f501a6ee"
+  },
+  "ai-hy-16-hasalim": {
+   "local": "8be5b8f9dc4a9b9865e20af5f2f40a8b11c81888",
+   "remote": "8be5b8f9dc4a9b9865e20af5f2f40a8b11c81888"
+  },
+  "ai-hy-21-hazchuchit": {
+   "local": "b2adb9773e90748435dbba8b7bfd228c8d3c0921",
+   "remote": "b2adb9773e90748435dbba8b7bfd228c8d3c0921"
   },
   "holidays-asara-betevet": {
    "local": "413be898c25c86b665a7763cd28ab6836786ec1e",
@@ -718,12 +814,12 @@
    "remote": "0d739889f53617c1f2f281de168248b39cace922"
   },
   "ai-mika-bom-bom": {
-   "local": "55d1006d2322c86bacc65916710b7cd66139a65c",
-   "remote": "55d1006d2322c86bacc65916710b7cd66139a65c"
+   "local": "7c1b0608103780acff3852633057eb392e259151",
+   "remote": "7c1b0608103780acff3852633057eb392e259151"
   },
   "ai-mika-shokolad": {
-   "local": "19bf0e5d66aa102de4b241fe27266c0c4ba5ff97",
-   "remote": "19bf0e5d66aa102de4b241fe27266c0c4ba5ff97"
+   "local": "9543758ab87f0cc3099390f238d3318343546a17",
+   "remote": "9543758ab87f0cc3099390f238d3318343546a17"
   },
   "ai-mila-veod-mila": {
    "local": "12d0f62e59df7c7fc2b3e144f5bfd5940172620c",
@@ -734,24 +830,24 @@
    "remote": "1fb994164e8344123b7cb7e993af7e743ebbabc1"
   },
   "parasha-shemot": {
-   "local": "6fc014b297ed0f52dd08cf03965dbd485feb3322",
-   "remote": "6fc014b297ed0f52dd08cf03965dbd485feb3322"
+   "local": "1f2a3f248b18df4757f9168fe796d1ac1df49672",
+   "remote": "1f2a3f248b18df4757f9168fe796d1ac1df49672"
   },
   "parasha-devarim": {
-   "local": "059f7dd09c02ef3340fcad64aab46947dd786653",
-   "remote": "059f7dd09c02ef3340fcad64aab46947dd786653"
+   "local": "7ab5b61348b706e3290884d2f701d85d4460226a",
+   "remote": "7ab5b61348b706e3290884d2f701d85d4460226a"
   },
   "chazal-hillel-patience": {
    "local": "4c1516ae2384dffa98464985993dbad5123e1b0f",
    "remote": "4c1516ae2384dffa98464985993dbad5123e1b0f"
   },
   "parasha-noach": {
-   "local": "c1851527d79de0e516677439e817b82a0af97bc3",
-   "remote": "c1851527d79de0e516677439e817b82a0af97bc3"
+   "local": "b7ce2861f93316d36b0a388d2c775c6d15064a38",
+   "remote": "b7ce2861f93316d36b0a388d2c775c6d15064a38"
   },
   "parasha-beshalach": {
-   "local": "cab0f29b8cfde6717a988ab0a894c710b58c0490",
-   "remote": "cab0f29b8cfde6717a988ab0a894c710b58c0490"
+   "local": "f635c14914e45e7e006222098302a3932f7c5ee3",
+   "remote": "f635c14914e45e7e006222098302a3932f7c5ee3"
   },
   "ai-neevadti-bayaar": {
    "local": "1e5186001c7e989f07345d75a7de9b2ca520dedf",
@@ -761,25 +857,29 @@
    "local": "fe262c848136450a2b85ff782e903b97b6efe09a",
    "remote": "fe262c848136450a2b85ff782e903b97b6efe09a"
   },
+  "ai-hy-09-hasaara": {
+   "local": "6e7dd51b2e766cc839e87ce97421c199f2eede3f",
+   "remote": "6e7dd51b2e766cc839e87ce97421c199f2eede3f"
+  },
   "ai-noa-vehayom-shehithapech": {
-   "local": "9f1254801e14ab4cf4b88b5cae6e73778d1687c3",
-   "remote": "9f1254801e14ab4cf4b88b5cae6e73778d1687c3"
+   "local": "f5804e7392b92aac3845a43240eafa9b9b2f56a5",
+   "remote": "f5804e7392b92aac3845a43240eafa9b9b2f56a5"
   },
   "ai-mashal-noach-vehaof": {
    "local": "4a29287d186be79ba36f7d893add7d9752d5d1fc",
    "remote": "4a29287d186be79ba36f7d893add7d9752d5d1fc"
   },
   "ai-nofiki-kofiki": {
-   "local": "57384e8e53ca0bc38f2ff09d8445d2efecce4429",
-   "remote": "57384e8e53ca0bc38f2ff09d8445d2efecce4429"
+   "local": "1ba0e1cd22cc0bd92c0c9ac26f4c139c6d320048",
+   "remote": "1ba0e1cd22cc0bd92c0c9ac26f4c139c6d320048"
   },
   "parasha-bo": {
-   "local": "01d769872a4db9714a6aa17772de51c479eac440",
-   "remote": "01d769872a4db9714a6aa17772de51c479eac440"
+   "local": "3a7bf7f189a4276a18c5e5c786e5e170e101fd68",
+   "remote": "3a7bf7f189a4276a18c5e5c786e5e170e101fd68"
   },
   "parasha-metzora": {
-   "local": "c243e242d8667df33c243011506cfd6435cca095",
-   "remote": "c243e242d8667df33c243011506cfd6435cca095"
+   "local": "d90ebf3643e54471f428ef07ccea0b23d41428a8",
+   "remote": "d90ebf3643e54471f428ef07ccea0b23d41428a8"
   },
   "ai-od-sipur-echad": {
    "local": "c70c9ac72731501d5ae88afdb244a359bfabd25b",
@@ -794,8 +894,8 @@
    "remote": "acd7fcdc7c764eb13fb3a225e2372be4dd44036e"
   },
   "parasha-chayei-sarah": {
-   "local": "ce687f0979e054e4603800e9a1a7bc5340bd88ce",
-   "remote": "ce687f0979e054e4603800e9a1a7bc5340bd88ce"
+   "local": "39e6deba7f74154098c1410df33a932290d553b8",
+   "remote": "39e6deba7f74154098c1410df33a932290d553b8"
   },
   "chazal-rabbi-and-the-calf": {
    "local": "e95c45719a74e125441453f81d765ef356db55b1",
@@ -810,12 +910,12 @@
    "remote": "5a5a472cefaf1207c6f24d4d7acef65fbb11ee86"
   },
   "parasha-yitro": {
-   "local": "442cbb787d725a91abe744662efabc14bd717df4",
-   "remote": "442cbb787d725a91abe744662efabc14bd717df4"
+   "local": "8b62996db5c5a7383b1086fbb9858d40e37fde96",
+   "remote": "8b62996db5c5a7383b1086fbb9858d40e37fde96"
   },
   "parasha-behaalotecha": {
-   "local": "02d08b8e4df482e95d1e720ac76ac76e79d72e9c",
-   "remote": "02d08b8e4df482e95d1e720ac76ac76e79d72e9c"
+   "local": "fe52cbfaa4e1c29439d45c9be429147b172093bf",
+   "remote": "fe52cbfaa4e1c29439d45c9be429147b172093bf"
   },
   "chazal-honi-seventy-years": {
    "local": "9fb84992b7025298ced48f18762ecc8e53da98a1",
@@ -830,24 +930,32 @@
    "remote": "3fc871d76d5a5e75daa7723aca2c7a7e74148256"
   },
   "parasha-vaetchanan": {
-   "local": "c2919b835e8b801707dce0084c6904a77a783036",
-   "remote": "c2919b835e8b801707dce0084c6904a77a783036"
+   "local": "7f09a79a8ef4bb167a0e94b84761d9692b97efc9",
+   "remote": "7f09a79a8ef4bb167a0e94b84761d9692b97efc9"
+  },
+  "bookdash-shongololos-shoes": {
+   "local": "3cb1f70015cc952d7381b613e2068eda6adf6dc6",
+   "remote": "3cb1f70015cc952d7381b613e2068eda6adf6dc6"
   },
   "bk_n2bj7mmf0ezf": {
    "local": "f74aafb18ff842686ed4b95e2458c41f8756a895",
    "remote": "f74aafb18ff842686ed4b95e2458c41f8756a895"
   },
   "parasha-vayikra": {
-   "local": "12d76ce8c4dd45af2845d266106e6e23a26a61b9",
-   "remote": "12d76ce8c4dd45af2845d266106e6e23a26a61b9"
+   "local": "ebc1fbcfc6540c9afddbe7bcf55a368be72b0fa1",
+   "remote": "ebc1fbcfc6540c9afddbe7bcf55a368be72b0fa1"
   },
   "parasha-tetzaveh": {
-   "local": "cc55050fea8d2a1b023cd542c21a86f10c2a7390",
-   "remote": "cc55050fea8d2a1b023cd542c21a86f10c2a7390"
+   "local": "85efecb9508ecfcd19091d10034f8fe6b92e2baf",
+   "remote": "85efecb9508ecfcd19091d10034f8fe6b92e2baf"
   },
   "bookdash-springloaded": {
    "local": "89ce259efd9d57a140177668dfcc1f508307854e",
    "remote": "89ce259efd9d57a140177668dfcc1f508307854e"
+  },
+  "storyweaver-101537": {
+   "local": "9581c118f0757adf931dda75cf87200757311587",
+   "remote": "1218aead8d434549e112028fe07417654af63dad"
   },
   "storyweaver-102262": {
    "local": "cf283d783769a39d910548298e2c90113c074964",
@@ -856,6 +964,18 @@
   "storyweaver-104166": {
    "local": "2e38dd9ff61d1283fd9d4e545fec0577e033923b",
    "remote": "2e38dd9ff61d1283fd9d4e545fec0577e033923b"
+  },
+  "storyweaver-104167": {
+   "local": "1455023a55579f65ab030ca8a433e600e9ce88e6",
+   "remote": "a72e98113e0c92e22f0bc83b564b06d929dfe97e"
+  },
+  "storyweaver-10485": {
+   "local": "31466d7e8b60708bc68b7bf6252b0c48f5c40be2",
+   "remote": "31466d7e8b60708bc68b7bf6252b0c48f5c40be2"
+  },
+  "storyweaver-112937": {
+   "local": "f56634f2aa937a49085ac2701f65bd46b5fc91f2",
+   "remote": "f56634f2aa937a49085ac2701f65bd46b5fc91f2"
   },
   "storyweaver-14406": {
    "local": "60a448275b23c07d710649f89fad097e5ddaffae",
@@ -869,21 +989,49 @@
    "local": "4d173dafb785e060df9316ea35d6301a73e2683a",
    "remote": "4d173dafb785e060df9316ea35d6301a73e2683a"
   },
+  "storyweaver-225157": {
+   "local": "aebad18cb62e5a0f3ea6edcd9a790a2dce49cf28",
+   "remote": "aebad18cb62e5a0f3ea6edcd9a790a2dce49cf28"
+  },
+  "storyweaver-225439": {
+   "local": "d64a06fca55424101bd13f7ad5c2e6759637ab26",
+   "remote": "d64a06fca55424101bd13f7ad5c2e6759637ab26"
+  },
+  "storyweaver-225968": {
+   "local": "0e4a204bc6d3a2ca2f23b2ba6060c27fc4d7054a",
+   "remote": "0e4a204bc6d3a2ca2f23b2ba6060c27fc4d7054a"
+  },
+  "storyweaver-226594": {
+   "local": "26fe0c7ddcec7751f04d1da04e551a91947ffc67",
+   "remote": "26fe0c7ddcec7751f04d1da04e551a91947ffc67"
+  },
+  "storyweaver-226954": {
+   "local": "4d6dbccee372b44fd6d4130303ee301763e5d9a1",
+   "remote": "4d6dbccee372b44fd6d4130303ee301763e5d9a1"
+  },
+  "storyweaver-227017": {
+   "local": "3dc33f74f1f12fc78ddce35cd16eb17bf07b2e59",
+   "remote": "3dc33f74f1f12fc78ddce35cd16eb17bf07b2e59"
+  },
+  "storyweaver-227397": {
+   "local": "8db67d6a8a47a24198b1b1f5166de0ae598ae128",
+   "remote": "8db67d6a8a47a24198b1b1f5166de0ae598ae128"
+  },
+  "storyweaver-227768": {
+   "local": "820e2729d8fe091fbe7df2cadd8fdae18cf4cee1",
+   "remote": "820e2729d8fe091fbe7df2cadd8fdae18cf4cee1"
+  },
   "storyweaver-245752": {
    "local": "2f4a6ed8091d92e97ba575bf316e042001be454e",
    "remote": "2f4a6ed8091d92e97ba575bf316e042001be454e"
   },
   "storyweaver-247998": {
-   "local": "8ae629d177f73efb3621f4e5c9f5e0da05ee4497",
-   "remote": "8ae629d177f73efb3621f4e5c9f5e0da05ee4497"
+   "local": "dade2233ea61b88a614419081e61788cb726e48d",
+   "remote": "dade2233ea61b88a614419081e61788cb726e48d"
   },
   "storyweaver-248117": {
    "local": "087e8402db5f03ea3ff78e22c53c98f82a2c963d",
    "remote": "087e8402db5f03ea3ff78e22c53c98f82a2c963d"
-  },
-  "storyweaver-267318": {
-   "local": "6420638aab3953a14453a8e8c0582d174a36a6a2",
-   "remote": "6420638aab3953a14453a8e8c0582d174a36a6a2"
   },
   "storyweaver-28121": {
    "local": "552dc6c450b3f4445f42447083ccbe6faf67d72f",
@@ -894,8 +1042,8 @@
    "remote": "e46af54576b04a476b742ed4f0145e2012b5ae94"
   },
   "storyweaver-43043": {
-   "local": "e6692343ba99575432972ee9aa99f05d5b2d0ba0",
-   "remote": "e6692343ba99575432972ee9aa99f05d5b2d0ba0"
+   "local": "1378ba0593e7029472367d4f2a32579817dd5715",
+   "remote": "1378ba0593e7029472367d4f2a32579817dd5715"
   },
   "storyweaver-60809": {
    "local": "4b0ba1a618e6432cfc7edd7c386aabb2dec52f74",
@@ -914,8 +1062,8 @@
    "remote": "5c99fdc8886ad20120f81c09bb9622a3d63bf4b1"
   },
   "storyweaver-8835": {
-   "local": "977e3382c7281a32db6310c99a3c3b50a88426d7",
-   "remote": "977e3382c7281a32db6310c99a3c3b50a88426d7"
+   "local": "5e6531e71d71f477fb697e90daeba6591d5f9a44",
+   "remote": "5e6531e71d71f477fb697e90daeba6591d5f9a44"
   },
   "seed-boots": {
    "local": "a7d5e67fd63a67203713d4c01405aa2c696a91ef",
@@ -929,12 +1077,8 @@
    "local": "e3b7bc4898917b431f8293efae167eaa5d31e774",
    "remote": "e3b7bc4898917b431f8293efae167eaa5d31e774"
   },
-  "seed-robot": {
-   "local": "3dd757d0fba8af07888634cd30bec6047cbdefe6",
-   "remote": "3dd757d0fba8af07888634cd30bec6047cbdefe6"
-  },
   "seed-snail": {
-   "local": "fc2b2603e1470c30aa8c114b54615093dad9a211",
+   "local": "c2ef7c0e98b729af528966d1eed60e247a701062",
    "remote": "c2ef7c0e98b729af528966d1eed60e247a701062"
   },
   "bookdash-there-must-be-a-rainbow": {
@@ -946,8 +1090,8 @@
    "remote": "d3684cb6c786551e9b7a3ea6620b4be99786131f"
   },
   "parasha-shemini": {
-   "local": "ac5b5e493d5c4a30a45e29b4940bee60cb2815f4",
-   "remote": "ac5b5e493d5c4a30a45e29b4940bee60cb2815f4"
+   "local": "813928643a26056aef001ba80e4f268d835181b3",
+   "remote": "813928643a26056aef001ba80e4f268d835181b3"
   },
   "bookdash-tortoise-finds-his-home": {
    "local": "0ad2f40c9959eb33bc9e1602260f408184ba18a7",
@@ -962,8 +1106,8 @@
    "remote": "f535a8e3d8cad32bfec0dbd3eef22ba819ce1747"
   },
   "parasha-tazria": {
-   "local": "362ef2350db83217d01453d3dab43ebde1716291",
-   "remote": "362ef2350db83217d01453d3dab43ebde1716291"
+   "local": "2b7b96bf333319733fe62719d71200d1750aac01",
+   "remote": "2b7b96bf333319733fe62719d71200d1750aac01"
   },
   "bookdash-walking-together": {
    "local": "db69ec1567fa767893c6034512c7e8998321f16a",
@@ -974,7 +1118,7 @@
    "remote": "f7f86ab35d3166cba8e135159a15886e423b1868"
   },
   "seed-garden": {
-   "local": "dcdf455fd7ce3195af0ee207bb4ac528fe019060",
+   "local": "090784f309e253f89e8023f0857a05e05536a54b",
    "remote": "090784f309e253f89e8023f0857a05e05536a54b"
   },
   "bookdash-whose-button-is-this": {
@@ -982,50 +1126,58 @@
    "remote": "68f899f45c5f184bdf2789a582b137c75b967280"
   },
   "parasha-toldot": {
-   "local": "9d6477ae06288527ae097bb08fb1a99f47025b73",
-   "remote": "9d6477ae06288527ae097bb08fb1a99f47025b73"
+   "local": "eb18af12ab9e660911bb1d33f2a6c8374b71ba82",
+   "remote": "eb18af12ab9e660911bb1d33f2a6c8374b71ba82"
   },
   "parasha-vayishlach": {
-   "local": "bb26c54e4fb16bc05d091132747c990a93391f6b",
-   "remote": "bb26c54e4fb16bc05d091132747c990a93391f6b"
+   "local": "99741e0b2b0709dbd03c68cc12e613dab443dc6b",
+   "remote": "99741e0b2b0709dbd03c68cc12e613dab443dc6b"
   },
   "parasha-vayetze": {
-   "local": "d580073ff97947df3d6cf5a538aa4ba142096e98",
-   "remote": "d580073ff97947df3d6cf5a538aa4ba142096e98"
+   "local": "2805f42498405dbc2db82d0662887da3030ff30f",
+   "remote": "2805f42498405dbc2db82d0662887da3030ff30f"
+  },
+  "ai-yehuda-vehapatish": {
+   "local": "b029fdc6e8c378559ef408403a1f51fb6c3bf7c0",
+   "remote": "b029fdc6e8c378559ef408403a1f51fb6c3bf7c0"
   },
   "ai-yosef-mokir-shabbat": {
    "local": "a0ea9416bebe5a4806f44350767700723e71ca9b",
    "remote": "a0ea9416bebe5a4806f44350767700723e71ca9b"
   },
   "parasha-bechukotai": {
-   "local": "5705fc7c6c0bf1bc222ea3df035e32ed9fa61a75",
-   "remote": "5705fc7c6c0bf1bc222ea3df035e32ed9fa61a75"
+   "local": "1793c1a78a20d72dae124c3857c4607937ae556f",
+   "remote": "1793c1a78a20d72dae124c3857c4607937ae556f"
   },
   "parasha-miketz": {
-   "local": "a31e2be2bacef33b190af69ca0bbe310b9c89f2a",
-   "remote": "a31e2be2bacef33b190af69ca0bbe310b9c89f2a"
+   "local": "e7188f2f8b512d5ac9284eefeb7b10f416ef7d46",
+   "remote": "e7188f2f8b512d5ac9284eefeb7b10f416ef7d46"
   },
   "parasha-vayeshev": {
-   "local": "4e04aa7a115b571d28c90b71fc03b0012abf249e",
-   "remote": "4e04aa7a115b571d28c90b71fc03b0012abf249e"
+   "local": "ef43048d2e4f606d51b5e3cb8fe22c880fcce649",
+   "remote": "ef43048d2e4f606d51b5e3cb8fe22c880fcce649"
   }
  },
  "collections": {
   "seed-col-bedtime": {
-   "local": "0fe9a9e558bfc05f9546cb0339ff6f647303ee37",
-   "remote": "0fe9a9e558bfc05f9546cb0339ff6f647303ee37"
+   "local": "a7e3e06882a87bcc974da29a8055e4351c1e0dc6",
+   "remote": "a7e3e06882a87bcc974da29a8055e4351c1e0dc6"
   },
   "seed-col-winter": {
    "local": "e7afbde4fc45a10bb461d16df81de395c163dcaa",
    "remote": "e7afbde4fc45a10bb461d16df81de395c163dcaa"
   },
   "col-chelm": {
-   "local": "3fd2f068197208ed983bacd7aae34ce33c7728c4",
-   "remote": "3fd2f068197208ed983bacd7aae34ce33c7728c4"
+   "local": "cf3a06f9ec185531f84b0c54245bdf3b4eadf9eb",
+   "remote": "cf3a06f9ec185531f84b0c54245bdf3b4eadf9eb"
   },
   "col-hershele": {
-   "local": "9032510fbb2893df314c6d0d44287344454b86e0",
-   "remote": "9032510fbb2893df314c6d0d44287344454b86e0"
+   "local": "354329a927be5c9d891311853954568a2c1bad58",
+   "remote": "354329a927be5c9d891311853954568a2c1bad58"
+  },
+  "col-makhluf-nissim": {
+   "local": "d72e15962da4b5417071cbabf6c3fee635935665",
+   "remote": "d72e15962da4b5417071cbabf6c3fee635935665"
   },
   "col-baal-shem-tov": {
    "local": "96d1c9c252c39457a48dc83c8c864f94f0f0d855",
@@ -1044,68 +1196,80 @@
    "remote": "8a957b9be57832cb224c1f0496b96b3201c33804"
   },
   "col-shabbat": {
-   "local": "b0214c9859a36c176aa74a67017370b7dfce58b8",
-   "remote": "b0214c9859a36c176aa74a67017370b7dfce58b8"
+   "local": "95c7055a4434370ff558a3346b06fb5b601a8bc5",
+   "remote": "95c7055a4434370ff558a3346b06fb5b601a8bc5"
   },
   "col-rhyming-stories": {
    "local": "dbc268d50312eabd2fccefc15c48182f883328b2",
    "remote": "dbc268d50312eabd2fccefc15c48182f883328b2"
   },
   "col-animal-stories": {
-   "local": "17410bf2d1696549d2b36fa501be76634fd9ef83",
-   "remote": "17410bf2d1696549d2b36fa501be76634fd9ef83"
+   "local": "8f91eee4ceafe7f0d78bf406c438850925610559",
+   "remote": "8f91eee4ceafe7f0d78bf406c438850925610559"
   },
   "col-journey-to-africa": {
-   "local": "723f92439b59685589e70634ea6051d8c4f0ac62",
-   "remote": "723f92439b59685589e70634ea6051d8c4f0ac62"
+   "local": "c7e2e5f1c51a0b676a7861f61224821aef9f74f1",
+   "remote": "c7e2e5f1c51a0b676a7861f61224821aef9f74f1"
   },
   "col-school-and-kindergarten": {
-   "local": "615e080f61bde8a789aa82515fa15545a373866f",
-   "remote": "615e080f61bde8a789aa82515fa15545a373866f"
+   "local": "7288057d847c1b2be62eabf3303d4b1b159f7f09",
+   "remote": "7288057d847c1b2be62eabf3303d4b1b159f7f09"
   },
   "col-family-time": {
-   "local": "3b0eed1d5b611decb458efa837cfe38822834a34",
-   "remote": "3b0eed1d5b611decb458efa837cfe38822834a34"
+   "local": "df58b28dbb7b84727e79ba76eb9a125df777b1de",
+   "remote": "df58b28dbb7b84727e79ba76eb9a125df777b1de"
   },
   "col-grandparents": {
-   "local": "8e7e84dcf66fb47569e6952fa2a0ef8dec6b642a",
-   "remote": "8e7e84dcf66fb47569e6952fa2a0ef8dec6b642a"
+   "local": "49e80d566ffa9f4e9e6cb6abaeda990b1c5bb7c2",
+   "remote": "49e80d566ffa9f4e9e6cb6abaeda990b1c5bb7c2"
   },
   "col-tasty-food": {
-   "local": "724ecbac3c411fac35576c3d45b71faf8db34ebf",
-   "remote": "724ecbac3c411fac35576c3d45b71faf8db34ebf"
+   "local": "74e6a7d3f4e58de3306560a26aa666a8018a2175",
+   "remote": "74e6a7d3f4e58de3306560a26aa666a8018a2175"
   },
   "col-funny-stories": {
-   "local": "61d6ac1405c1bafa3677618759319bf4ad2f7243",
-   "remote": "61d6ac1405c1bafa3677618759319bf4ad2f7243"
+   "local": "2eaab9a705c04a4093bea61b28cfb768e58b3eb4",
+   "remote": "2eaab9a705c04a4093bea61b28cfb768e58b3eb4"
   },
   "col-garden-and-plants": {
-   "local": "3dc0eefa7d85aaca5ece3d9a21e49b68c77ec1dd",
-   "remote": "3dc0eefa7d85aaca5ece3d9a21e49b68c77ec1dd"
+   "local": "c408724302bd3c3c42b7a14b33323fc9975da944",
+   "remote": "c408724302bd3c3c42b7a14b33323fc9975da944"
   },
   "col-learning-and-discovering": {
    "local": "66bad800891f89d96f3dbbf1173c9a6dbaf4d1ef",
    "remote": "66bad800891f89d96f3dbbf1173c9a6dbaf4d1ef"
   },
   "col-friends-together": {
-   "local": "c094b61ad21c2df316d7b304058735f961648ae8",
-   "remote": "c094b61ad21c2df316d7b304058735f961648ae8"
+   "local": "e848356af3785f21074707b9e1da66afa01f9ae7",
+   "remote": "e848356af3785f21074707b9e1da66afa01f9ae7"
   },
   "col-brave-and-feelings": {
-   "local": "322459a142467c646ccb36dc4e0b6cbbc94cc723",
-   "remote": "322459a142467c646ccb36dc4e0b6cbbc94cc723"
+   "local": "880913ccd71ea6338350625c50fb0d29449cc822",
+   "remote": "880913ccd71ea6338350625c50fb0d29449cc822"
   },
   "col-imagination-and-adventure": {
    "local": "a41cd327c5cde61ca434b0fd7f476d4fb076d140",
    "remote": "a41cd327c5cde61ca434b0fd7f476d4fb076d140"
   },
   "col-animal-fables": {
-   "local": "9533565912b95a5ceece87cf6dbd47337e77268f",
-   "remote": "9533565912b95a5ceece87cf6dbd47337e77268f"
+   "local": "e3a2f76aa2ae7dd952a56b02a79be68dfa90d1f1",
+   "remote": "e3a2f76aa2ae7dd952a56b02a79be68dfa90d1f1"
+  },
+  "col-parashat-hashavua": {
+   "local": "90acc5a62743779a9785d17ee754fb45622307e9",
+   "remote": "90acc5a62743779a9785d17ee754fb45622307e9"
+  },
+  "col-rainbow-and-colors": {
+   "local": "08dffbdc46469c1804149e7d3addd52527223709",
+   "remote": "08dffbdc46469c1804149e7d3addd52527223709"
+  },
+  "col-cats-and-dogs": {
+   "local": "d78036cd13dd860764a44cc690c145e8554b271a",
+   "remote": "d78036cd13dd860764a44cc690c145e8554b271a"
   }
  },
  "bookOfTheWeek": {
-  "local": "dd29ecf524b030a65261e3059c48ab9e1ecb2585",
-  "remote": "7f970737838c3f85c607560c0f8629fdc78f2063"
+  "local": "008e679b214be29b1fa8838c96d1f8640075fc56",
+  "remote": "008e679b214be29b1fa8838c96d1f8640075fc56"
  }
 }

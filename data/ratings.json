@@ -1,0 +1,30 @@
+[
+  {
+    "userId": "u_m3ipvar7h1mb",
+    "bookId": "parasha-reeh",
+    "stars": 5,
+    "createdAt": "2026-11-18T18:42:01.590Z",
+    "updatedAt": "2026-11-18T18:42:01.590Z"
+  },
+  {
+    "userId": "u_m3ipvar7h1mb",
+    "bookId": "parasha-tzav",
+    "stars": 5,
+    "createdAt": "2026-11-18T18:47:44.727Z",
+    "updatedAt": "2026-11-18T18:47:44.727Z"
+  },
+  {
+    "userId": "u_m3ipvar7h1mb",
+    "bookId": "ai-hy-11-madchom",
+    "stars": 5,
+    "createdAt": "2026-11-22T18:41:32.685Z",
+    "updatedAt": "2026-11-22T18:41:32.685Z"
+  },
+  {
+    "userId": "u_m3ipvar7h1mb",
+    "bookId": "letsread-074e8cd0-a9d7-449b-81a9-0bddb7242dff",
+    "stars": 5,
+    "createdAt": "2026-11-23T17:48:55.365Z",
+    "updatedAt": "2026-11-23T17:48:55.365Z"
+  }
+]

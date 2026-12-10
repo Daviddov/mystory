@@ -52,7 +52,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 2
 
-> “שישה ימים עובדים,” אמר משה, “וביום השביעי, שבת. יום מנוחה. ועכשיו, מי שהלב שלו רוצה, יבוא לעזור לבנות את המשכן.”
+> “שישה ימים עובדים,” אמר משה, “וביום השביעי, שבת קודש לה'. יום מנוחה. ועכשיו, מי שהלב שלו רוצה, יבוא לעזור לבנות את המשכן.”
 
 ```text
 Illustration for page 2 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
@@ -226,7 +226,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 Illustration for page 12 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, bright friendly palette, rounded friendly faces with expressive eyes, present-day Israel: apartments with balconies, kindergartens, moshav fields, Jerusalem stone, a warm Jewish family home (Shabbat candles, mezuzah, bookshelf with holy books). Calm, warm, safe mood.
 Format: 4:3 landscape.
 
-Scene: Present-day Israel: a group of children sit around a table, each knitting or braiding a colorful yarn strand, then joining them into one big bright woven blanket, laughing together. Through the window, Shabbat candles wait on a table at sunset. Warm, joyful wide shot.
+Scene: Present-day Israel, a sunny weekday afternoon: a group of children sit around a table, each braiding a colorful yarn strand, joining them into one big bright woven blanket, laughing together. Every boy wears a kippah. No candles anywhere in the picture. Warm, joyful wide shot.
 
 Rules: No text, letters, words or numbers anywhere in the picture (no signs, no writing on scrolls or tablets — show tablets with abstract marks only). Never depict God in any form: no face, hand, figure or silhouette in the sky. When the story needs God's presence, show only the effect (a soft warm light, a cloud, wind, the scene reacting). No Christian or other religious iconography: no halos, no crosses, no church buildings, no winged cherub-babies, no stained-glass look. Angels, when the story requires them, are tall gentle figures in plain white robes made of soft light, without wings and without halos. Head coverings are mandatory: every man and every boy ALWAYS has his head covered (a kippah, a tallit over the head, or in ancient settings the hood or corner of his robe or cloak drawn over his head, or a tied head-cloth); never a bare head, whatever the character description says about hair. Women and married women keep head coverings, tzitzit for men and boys where fitting in later periods, modest clothing for everyone. No violence, blood, weapons in use, injuries, dead bodies or frightening monsters. Hard moments are shown through feelings and aftermath (faces, hugs, an empty place, a gentle sky). Every character keeps the same face, age, hair, clothes and colors on every page, exactly as in the character list. One clear scene per picture, a main focus that a young child can read at a glance.
 ```

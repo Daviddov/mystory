@@ -52,7 +52,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 2
 
-> המורה צחקה. ״לא בדיוק. זה אומר שיש לפנינו דרכים. דרך אחת מביאה ברכה, טוב ושמחה, ודרך אחרת לא. והדבר המיוחד הוא שאנחנו בוחרים. אף אחד לא בוחר במקומנו, אפילו לא המורה.״ עידו עצם עיניים ודמיין צומת עם שני שלטים: שלט ירוק ושלט אפור. ״אני אבחר תמיד בירוק,״ חשב. ״זה קל.״
+> המורה צחקה. ״לא בדיוק. משה אומר שה' שם לפנינו שתי דרכים. כשאנחנו הולכים בדרך של ה' ושומעים למצוות שלו, באה ברכה, טוב ושמחה. והדבר המיוחד הוא שאנחנו בוחרים. אף אחד לא בוחר במקומנו, אפילו לא המורה.״ עידו עצם עיניים ודמיין צומת עם שני שלטים: שלט ירוק ושלט אפור. ״אני אבחר תמיד בירוק,״ חשב. ״זה קל.״
 
 ```text
 Illustration for page 2 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, bright friendly palette, rounded friendly faces with expressive eyes, present-day Israel: apartments with balconies, kindergartens, moshav fields, Jerusalem stone, a warm Jewish family home (Shabbat candles, mezuzah, bookshelf with holy books). Calm, warm, safe mood.
@@ -213,7 +213,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 Illustration for page 11 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, bright friendly palette, rounded friendly faces with expressive eyes, present-day Israel: apartments with balconies, kindergartens, moshav fields, Jerusalem stone, a warm Jewish family home (Shabbat candles, mezuzah, bookshelf with holy books). Calm, warm, safe mood.
 Format: 4:3 landscape.
 
-Scene: Ido lies snug under his blanket, eyes open and wondering, looking toward the window. In a soft dream above him, many tiny crossroads with little blank green signposts are hidden around a schoolyard, a classroom and a street, like a gentle treasure map. Deep blue night, golden lamp glow, quiet and hopeful.
+Scene: Ido lies snug under his blanket, his whole head and face fully inside the frame on the left side, his small dark-green knitted kippah clearly visible on his head, eyes open and wondering, looking toward the window. In a soft dream above him, many tiny crossroads with little blank green signposts are hidden around a schoolyard, a classroom and a street, like a gentle treasure map. Deep blue night, golden lamp glow, quiet and hopeful.
 
 Characters in this picture (keep exactly this look):
 - Ido: Boy about 7, slim, light olive skin, straight dark-brown hair with a cowlick, thoughtful brown eyes, small dark-green knitted kippah, green T-shirt, grey shorts, sneakers with long white laces; signature item: a red lunch box.

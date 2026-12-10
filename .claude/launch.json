@@ -33,6 +33,18 @@
         "3011"
       ],
       "port": 3011
+    },
+    {
+      "name": "portfolio",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "4321",
+        "--directory",
+        "C:/Users/Admin/Documents/projects/portfolio"
+      ],
+      "port": 4321
     }
   ]
 }

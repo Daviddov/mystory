@@ -101,7 +101,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 5
 
-> ״ככה כתוב בתורה,״ מוסיף אבא. ״ויש שם עוד משפט אחד, גדול וחשוב: ואהבת לרעך כמוך.״
+> ״ככה ה' ציווה בתורה,״ מוסיף אבא. ״ויש שם עוד משפט אחד, גדול וחשוב: ואהבת לרעך כמוך, אני ה'.״
 
 ```text
 Illustration for page 5 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, bright friendly palette, rounded friendly faces with expressive eyes, present-day Israel: apartments with balconies, kindergartens, moshav fields, Jerusalem stone, a warm Jewish family home (Shabbat candles, mezuzah, bookshelf with holy books). Calm, warm, safe mood.
@@ -221,7 +221,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 12
 
-> גם לך יש פינות קטנות להשאיר: מקום ליד, חצי מהממתק, חיוך למי שעצוב. ככה אוהבים את החבר, כמו את עצמנו.
+> גם לך יש פינות קטנות להשאיר: מקום ליד, חצי מהממתק, חיוך למי שעצוב. ככה עושים מה שה' ביקש: אוהבים את החבר, כמו את עצמנו.
 
 ```text
 Illustration for page 12 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, bright friendly palette, rounded friendly faces with expressive eyes, present-day Israel: apartments with balconies, kindergartens, moshav fields, Jerusalem stone, a warm Jewish family home (Shabbat candles, mezuzah, bookshelf with holy books). Calm, warm, safe mood.

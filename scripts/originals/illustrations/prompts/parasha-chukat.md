@@ -130,7 +130,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 7
 
-> משה ואהרן הולכים לאוהל מועד ופונים אל ה'. ה' אומר להם לאסוף את כל העם מול סלע גדול. משה מרים את המטה ומכה בסלע, ומתוך הסלע פורצים מים! הרבה מים, מספיק לכולם, ואפילו לכבשים ולגמלים.
+> משה ואהרן הולכים לאוהל מועד ופונים אל ה'. ה' אומר למשה: “קח את המטה, אסוף את העם, ודברו אל הסלע, והוא ייתן מים.” אבל משה, עצוב וכועס, מכה בסלע פעמיים. המים פורצים! הרבה מים, מספיק לכולם, ואפילו לכבשים ולגמלים. אבל ה' אומר למשה ולאהרן שהיה צריך רק לדבר אל הסלע, ובגלל זה הם לא ייכנסו לארץ.
 
 ```text
 Illustration for page 7 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
@@ -164,7 +164,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 9
 
-> “את יודעת,” אומרת סבתא, “מרים לא נעלמה לגמרי. היא לימדה אותנו לשיר גם כשקשה. לשמור אחד על השני, כמו ששמרה על משה. להאמין שיהיו מים גם במדבר. כל הדברים האלה נשארו איתנו, בפנים.”
+> “את יודעת,” אומרת סבתא, “מרים לא נעלמה לגמרי. היא לימדה אותנו לשיר גם כשקשה. לשמור אחד על השני, כמו ששמרה על משה. להאמין שה' ידאג לנו גם במדבר. כל הדברים האלה נשארו איתנו, בפנים.”
 
 ```text
 Illustration for page 9 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
@@ -181,13 +181,13 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 10
 
-> כעבור זמן, בני ישראל מגיעים לבאר חדשה. הם עומדים סביבה ושרים לה שיר: “עלי באר, ענו לה!” יעל שרה הכי חזק, ומתופפת על כד ריק, בדיוק כמו שמרים לימדה אותה. והיא מחייכת.
+> כעבור זמן, ה' מחזיר להם את הבאר. בני ישראל עומדים סביבה ושרים לה שיר: “עלי באר, ענו לה!” יעל שרה הכי חזק, ומתופפת על כד ריק, בדיוק כמו שמרים לימדה אותה. והיא מחייכת.
 
 ```text
 Illustration for page 10 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
 Format: 4:3 landscape.
 
-Scene: At a new well in the desert, the people stand in a circle singing with joyful faces, hands raised. Yael stands in front, singing loudest, drumming on an empty clay jug like a tambourine, smiling broadly; Grandma claps beside her. Water bubbles up from the well. Bright festive light, medium-wide shot.
+Scene: At the well that Hashem has given back to them in the desert, the people stand in a circle singing with joyful faces, hands raised. Yael stands in front, singing loudest, drumming on an empty clay jug like a tambourine, smiling broadly; Grandma claps beside her. Water bubbles up from the well. Aaron is not in this picture (he has already passed away); Moses may stand at the back. Bright festive light, medium-wide shot.
 
 Characters in this picture (keep exactly this look):
 - Yael: Girl about 7, slim, warm olive skin, shoulder-length curly black hair with a yellow ribbon, large dark expressive eyes, ankle-length leaf-green dress with a cream sash, barefoot.
@@ -198,13 +198,13 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 11
 
-> כשמישהו שאנחנו אוהבים כבר לא איתנו, מותר להיות עצובים ולהתגעגע. ואפשר גם לזכור: את השירים שהוא שר, את הסיפורים שסיפר, את הטוב שלימד אותנו. ככה הטוב שלו ממשיך לזרום, כמו מים מבאר.
+> כשמישהו שאנחנו אוהבים כבר לא איתנו, מותר להיות עצובים ולהתגעגע. ואפשר גם לזכור: את השירים שהוא שר, את הסיפורים שסיפר, את הטוב שלימד אותנו. ככה הטוב שלו ממשיך לזרום, כמו מים מבאר. ובזכות הטוב שעשה, ה' ממשיך לתת לנו טוב.
 
 ```text
 Illustration for page 11 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
 Format: 4:3 landscape.
 
-Scene: Evening: a small stream of clear water flows from the well through the sand, and green plants sprout along its banks. Yael sits by it with Miriam's tambourine on her lap, gently tapping it, a peaceful smile on her face, Grandma's hand on her shoulder. The sunset sky is soft pink and gold. Calm, comforting, wide shot.
+Scene: Evening: a small stream of clear water flows from the well through the sand, and green plants sprout along its banks. Yael sits by it with Miriam's tambourine on her lap, gently tapping it, a peaceful smile on her face, Grandma's hand on her shoulder. The sunset sky is soft pink and gold. Calm, comforting, wide shot; Yael and Grandma both fully inside the frame, faces not cut by the edges.
 
 Characters in this picture (keep exactly this look):
 - Yael: Girl about 7, slim, warm olive skin, shoulder-length curly black hair with a yellow ribbon, large dark expressive eyes, ankle-length leaf-green dress with a cream sash, barefoot.

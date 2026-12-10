@@ -1,15 +1,19 @@
 import type { Metadata } from "next";
+import { cookies } from "next/headers";
 import Link from "next/link";
 import { BookRowActions } from "@/components/admin/BookRowActions";
+import { BooksViewToggle } from "@/components/admin/BooksViewToggle";
 import { StatusChip } from "@/components/admin/StatusChip";
 import { Button, ButtonLink, EmptyState, Input, Label, Select } from "@/components/ui";
+import { cn } from "@/lib/cn";
 import { mediaUrl } from "@/lib/media/url";
 import { getRepo } from "@/lib/repo";
 import type { BookSort } from "@/lib/repo/types";
 import { routes } from "@/lib/routes";
 import { ageGroupLabel } from "@/lib/taxonomy";
-import { BOOK_LANGUAGES, BOOK_STATUSES, BookLanguageSchema, BookStatusSchema, SYSTEM_OWNER_ID } from "@/lib/types";
+import { BOOK_LANGUAGES, BOOK_STATUSES, BookLanguageSchema, BookStatusSchema, SYSTEM_OWNER_ID, type Book } from "@/lib/types";
 import { LANGUAGE_NAMES_HE } from "@/lib/credits";
+import { BOOKS_VIEW_COOKIE, parseBooksView } from "../_lib/books-view";
 import { requireAdminPage } from "../_lib/guard";
 import { formatDate, ORIGIN_LABELS, STATUS_LABELS } from "../_lib/labels";
 import { adminPaths } from "../_lib/paths";
@@ -18,7 +22,8 @@ import { missingPublishCredits, ownerNames } from "../_lib/service";
 export const metadata: Metadata = { title: "כל הספרים" };
 export const dynamic = "force-dynamic";
 
-const PAGE_SIZE = 25;
+/** Fills whole rows of 2, 3 or 4 cards. */
+const PAGE_SIZE = 24;
 /** Author filter value for books without an author. */
 const NO_AUTHOR = "-";
 
@@ -35,6 +40,21 @@ function first(value: string | string[] | undefined): string {
   return (Array.isArray(value) ? value[0] : value) ?? "";
 }
 
+function Cover({ book, className }: { book: Pick<Book, "coverImage" | "updatedAt">; className?: string }) {
+  const src = mediaUrl(book.coverImage, book.updatedAt);
+  return src ? (
+    <img
+      src={src}
+      alt=""
+      loading="lazy"
+      decoding="async"
+      className={cn("aspect-[3/4] bg-surface-2 object-cover", className)}
+    />
+  ) : (
+    <div className={cn("flex aspect-[3/4] items-center justify-center bg-surface-2 text-5xl", className)}>📖</div>
+  );
+}
+
 export default async function AdminBooksPage({
   searchParams,
 }: {
@@ -42,6 +62,7 @@ export default async function AdminBooksPage({
 }) {
   const viewer = await requireAdminPage(adminPaths.books());
   const params = await searchParams;
+  const view = parseBooksView((await cookies()).get(BOOKS_VIEW_COOKIE)?.value);
   const query = first(params.q).trim().slice(0, 200);
   const statusParam = BookStatusSchema.safeParse(first(params.status));
   const status = statusParam.success ? statusParam.data : undefined;
@@ -90,11 +111,62 @@ export default async function AdminBooksPage({
     lang: language,
   };
 
+  // The parts of a book that the table and the cards share.
+  type BookRow = (typeof books)[number];
+  const ownerName = (book: BookRow) =>
+    book.ownerId === SYSTEM_OWNER_ID ? "ספריית האתר" : (owners.get(book.ownerId) ?? "לא ידוע");
+  const titleLink = (book: BookRow) => (
+    <Link href={adminPaths.book(book.id)} lang={book.language ?? "he"} className="font-semibold underline">
+      {book.title}
+    </Link>
+  );
+  const details = (book: BookRow) => (
+    <>
+      <div className="text-sm text-muted">
+        {ageGroupLabel(book.ageGroup)} · {ORIGIN_LABELS[book.origin]}
+        {settings.bookOfTheWeekId === book.id ? " · ספר השבוע" : ""}
+      </div>
+      <div className="mt-1 flex flex-wrap gap-x-3 text-sm">
+        <Link href={routes.read(book.slug)} className="underline">
+          קריאה
+        </Link>
+        <Link href={routes.studioBook(book.id)} className="underline">
+          עריכה בסטודיו
+        </Link>
+      </div>
+    </>
+  );
+  const authorLink = (book: BookRow) =>
+    book.author.trim() ? (
+      <Link
+        href={adminPaths.books({ ...linkParams, author: book.author })}
+        className="hover:underline"
+        title="רק ספרים של המחבר הזה"
+      >
+        {book.author}
+      </Link>
+    ) : (
+      <span className="text-muted">—</span>
+    );
+  const actions = (book: BookRow) => (
+    <BookRowActions
+      bookId={book.id}
+      title={book.title}
+      status={book.status}
+      isBookOfTheWeek={settings.bookOfTheWeekId === book.id}
+      missingCredits={missingPublishCredits(book)}
+      canWaiveCredits={viewer.role === "admin"}
+    />
+  );
+
   return (
     <section aria-labelledby="books-heading" className="flex flex-col gap-4">
-      <h2 id="books-heading" className="text-2xl font-bold">
-        כל הספרים ({total})
-      </h2>
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <h2 id="books-heading" className="text-2xl font-bold">
+          כל הספרים ({total})
+        </h2>
+        <BooksViewToggle view={view} />
+      </div>
 
       <form method="get" action={adminPaths.books()} role="search" className="flex flex-wrap items-end gap-3">
         <div className="flex min-w-56 flex-1 flex-col gap-1.5">
@@ -176,6 +248,35 @@ export default async function AdminBooksPage({
           title={filtered ? "לא נמצאו ספרים" : "אין ספרים באתר"}
           description={filtered ? "נסו מילת חיפוש, סטטוס או סינון אחר." : undefined}
         />
+      ) : view === "grid" ? (
+        <ul className="grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3 lg:grid-cols-4">
+          {books.map((book) => (
+            <li
+              key={book.id}
+              className="flex flex-col overflow-hidden rounded-lg border border-border bg-surface shadow-card"
+            >
+              {/* Same target as the title link below, so keyboard and screen readers skip it. */}
+              <Link href={adminPaths.book(book.id)} tabIndex={-1} aria-hidden="true" className="block">
+                <Cover book={book} className="w-full" />
+              </Link>
+              <div className="flex flex-1 flex-col gap-2 p-3">
+                <div>
+                  <StatusChip status={book.status} />
+                </div>
+                <div>
+                  <h3 className="text-lg leading-snug">{titleLink(book)}</h3>
+                  <div className="text-sm">{authorLink(book)}</div>
+                  {details(book)}
+                </div>
+                <div className="text-sm text-muted">
+                  {ownerName(book)} · <span className="tabular-nums">{book.viewCount}</span> צפיות ·{" "}
+                  {formatDate(book.updatedAt)}
+                </div>
+                <div className="mt-auto pt-1">{actions(book)}</div>
+              </div>
+            </li>
+          ))}
+        </ul>
       ) : (
         <div className="overflow-x-auto rounded-lg border border-border bg-surface shadow-card">
           <table className="w-full min-w-[60rem] border-collapse text-start">
@@ -211,78 +312,29 @@ export default async function AdminBooksPage({
               </tr>
             </thead>
             <tbody>
-              {books.map((book) => {
-                const cover = mediaUrl(book.coverImage, book.updatedAt);
-                return (
+              {books.map((book) => (
                 <tr key={book.id} className="border-t border-border align-top">
                   <th scope="row" className="p-3 text-start font-normal">
-                    <div className="flex items-start gap-3">
-                      {cover ? (
-                        // eslint-disable-next-line @next/next/no-img-element
-                        <img
-                          src={cover}
-                          alt=""
-                          loading="lazy"
-                          className="h-20 w-16 shrink-0 rounded-md border border-border object-cover"
-                        />
-                      ) : (
-                        <div className="flex h-20 w-16 shrink-0 items-center justify-center rounded-md border border-border bg-surface-2 text-xl">
-                          📖
-                        </div>
-                      )}
+                    <div className="flex items-start gap-4">
+                      <Link href={adminPaths.book(book.id)} tabIndex={-1} aria-hidden="true" className="shrink-0">
+                        <Cover book={book} className="w-32 rounded-md border border-border" />
+                      </Link>
                       <div className="min-w-0">
-                    <Link href={adminPaths.book(book.id)} lang={book.language ?? "he"} className="font-semibold underline">
-                      {book.title}
-                    </Link>
-                    <div className="text-sm text-muted">
-                      {ageGroupLabel(book.ageGroup)} · {ORIGIN_LABELS[book.origin]}
-                      {settings.bookOfTheWeekId === book.id ? " · ספר השבוע" : ""}
-                    </div>
-                    <div className="mt-1 flex gap-3 text-sm">
-                      <Link href={routes.read(book.slug)} className="underline">
-                        קריאה
-                      </Link>
-                      <Link href={routes.studioBook(book.id)} className="underline">
-                        עריכה בסטודיו
-                      </Link>
-                    </div>
+                        {titleLink(book)}
+                        {details(book)}
                       </div>
                     </div>
                   </th>
-                  <td className="p-3">
-                    {book.author.trim() ? (
-                      <Link
-                        href={adminPaths.books({ ...linkParams, author: book.author })}
-                        className="hover:underline"
-                        title="רק ספרים של המחבר הזה"
-                      >
-                        {book.author}
-                      </Link>
-                    ) : (
-                      <span className="text-muted">—</span>
-                    )}
-                  </td>
+                  <td className="p-3">{authorLink(book)}</td>
                   <td className="p-3">
                     <StatusChip status={book.status} />
                   </td>
-                  <td className="p-3">
-                    {book.ownerId === SYSTEM_OWNER_ID ? "ספריית האתר" : (owners.get(book.ownerId) ?? "לא ידוע")}
-                  </td>
+                  <td className="p-3">{ownerName(book)}</td>
                   <td className="p-3 tabular-nums">{book.viewCount}</td>
                   <td className="whitespace-nowrap p-3">{formatDate(book.updatedAt)}</td>
-                  <td className="p-3">
-                    <BookRowActions
-                      bookId={book.id}
-                      title={book.title}
-                      status={book.status}
-                      isBookOfTheWeek={settings.bookOfTheWeekId === book.id}
-                      missingCredits={missingPublishCredits(book)}
-                      canWaiveCredits={viewer.role === "admin"}
-                    />
-                  </td>
+                  <td className="p-3">{actions(book)}</td>
                 </tr>
-                );
-              })}
+              ))}
             </tbody>
           </table>
         </div>

@@ -81,7 +81,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 4
 
-> בבוקר יום הכיפורים כל העם התאסף ליד המשכן. אהרן יצא אליהם, ולא בבגדים הצבעוניים והנוצצים שלו, עם אבני החושן והפעמונים. הפעם לבש בגדים לבנים ופשוטים, בלי שום קישוט.
+> בבוקר יום הכיפורים כל העם התאסף ליד המשכן. לעבודה המיוחדת של היום, בקודש הקודשים, החליף אהרן את הבגדים הצבעוניים והנוצצים שלו, עם אבני החושן והפעמונים. הוא לבש בגדים לבנים ופשוטים, בלי שום קישוט.
 
 ```text
 Illustration for page 4 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
@@ -123,7 +123,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 Illustration for page 6 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
 Format: 4:3 landscape.
 
-Scene: Aaron stands at the entrance of the Mishkan with his arms lifted slightly, eyes closed in prayer, a soft warm light glowing gently around the tent. The whole camp is silent; only the wind moves the curtains and the people's head scarves. Elad, small among the crowd, closes his eyes and holds his hands together, hopeful. Wide, serene composition.
+Scene: Aaron is not visible: he is inside, before Hashem. The entrance curtain of the Mishkan hangs closed, a soft warm light glowing gently around the tent. Outside, the whole camp waits in silence; only the wind moves the curtains and the people's head scarves. Elad, small among the crowd, closes his eyes and holds his hands together, hopeful. Wide, serene composition.
 
 Characters in this picture (keep exactly this look):
 - Aaron: The High Priest, about 80, upright and gentle, olive skin, soft deep-brown eyes with smile lines, long flowing white beard. In this story he wears only plain pure-white linen garments: a long simple white tunic, a white sash and a white wrapped turban, no gold, no gems, no bells, barefoot. No halo.
@@ -218,7 +218,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 12
 
-> גם אנחנו טועים לפעמים. כולם טועים. אבל תמיד אפשר לבקש סליחה, ותמיד אפשר לסלוח, ולהתחיל דף חדש ונקי. וזאת, אולי, המתנה הכי יפה של יום כיפור.
+> גם אנחנו טועים לפעמים. כולם טועים. אבל תמיד אפשר לבקש סליחה מחבר, ותמיד אפשר לסלוח. וה' סולח לנו ביום כיפור, ואנחנו מתחילים דף חדש ונקי. וזאת, אולי, המתנה הכי יפה של יום כיפור.
 
 ```text
 Illustration for page 12 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.

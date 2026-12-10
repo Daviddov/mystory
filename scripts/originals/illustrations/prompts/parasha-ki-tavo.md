@@ -54,7 +54,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 2
 
-> ״אבא! אבא! תאנה ראשונה!״ אבא בא, קטף גבעול ארוך של גומא, צמח שגדל ליד המים, וקשר אותו סביב הענף. ״זאת תהיה מהביכורים,״ אמר. ״הפירות הראשונים הולכים לירושלים.״
+> ״אבא! אבא! תאנה ראשונה!״ אבא בא, קטף גבעול ארוך של גומא, צמח שגדל ליד המים, וקשר אותו סביב התאנה הראשונה. ״זאת תהיה מהביכורים,״ אמר. ״הפירות הראשונים הולכים לירושלים.״
 
 ```text
 Illustration for page 2 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.

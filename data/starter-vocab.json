@@ -1,0 +1,10006 @@
+{
+ "note": "Frequency-ranked normalized Hebrew forms from the 505 Hebrew books in data/books. Prefix-stripped surface forms, not true lemmas.",
+ "corpusRunningWords": null,
+ "words": [
+  {
+   "rank": 1,
+   "word": "את",
+   "count": 3084
+  },
+  {
+   "rank": 2,
+   "word": "לא",
+   "count": 2453
+  },
+  {
+   "rank": 3,
+   "word": "על",
+   "count": 2033
+  },
+  {
+   "rank": 4,
+   "word": "כל",
+   "count": 1648
+  },
+  {
+   "rank": 5,
+   "word": "הוא",
+   "count": 1583
+  },
+  {
+   "rank": 6,
+   "word": "אני",
+   "count": 1384
+  },
+  {
+   "rank": 7,
+   "word": "מה",
+   "count": 1361
+  },
+  {
+   "rank": 8,
+   "word": "של",
+   "count": 1336
+  },
+  {
+   "rank": 9,
+   "word": "לי",
+   "count": 1329
+  },
+  {
+   "rank": 10,
+   "word": "היא",
+   "count": 1220
+  },
+  {
+   "rank": 11,
+   "word": "זה",
+   "count": 1160
+  },
+  {
+   "rank": 12,
+   "word": "עם",
+   "count": 1131
+  },
+  {
+   "rank": 13,
+   "word": "אבל",
+   "count": 985
+  },
+  {
+   "rank": 14,
+   "word": "כמו",
+   "count": 966
+  },
+  {
+   "rank": 15,
+   "word": "לו",
+   "count": 933
+  },
+  {
+   "rank": 16,
+   "word": "לה",
+   "count": 842
+  },
+  {
+   "rank": 17,
+   "word": "אמר",
+   "count": 804
+  },
+  {
+   "rank": 18,
+   "word": "עוד",
+   "count": 800
+  },
+  {
+   "rank": 19,
+   "word": "אחד",
+   "count": 764
+  },
+  {
+   "rank": 20,
+   "word": "הם",
+   "count": 745
+  },
+  {
+   "rank": 21,
+   "word": "אל",
+   "count": 698
+  },
+  {
+   "rank": 22,
+   "word": "יום",
+   "count": 689
+  },
+  {
+   "rank": 23,
+   "word": "היה",
+   "count": 683
+  },
+  {
+   "rank": 24,
+   "word": "אז",
+   "count": 682
+  },
+  {
+   "rank": 25,
+   "word": "לך",
+   "count": 642
+  },
+  {
+   "rank": 26,
+   "word": "גם",
+   "count": 619
+  },
+  {
+   "rank": 27,
+   "word": "יש",
+   "count": 617
+  },
+  {
+   "rank": 28,
+   "word": "אמא",
+   "count": 578
+  },
+  {
+   "rank": 29,
+   "word": "יד",
+   "count": 548
+  },
+  {
+   "rank": 30,
+   "word": "רק",
+   "count": 545
+  },
+  {
+   "rank": 31,
+   "word": "בית",
+   "count": 527
+  },
+  {
+   "rank": 32,
+   "word": "כי",
+   "count": 513
+  },
+  {
+   "rank": 33,
+   "word": "אמרה",
+   "count": 510
+  },
+  {
+   "rank": 34,
+   "word": "שם",
+   "count": 496
+  },
+  {
+   "rank": 35,
+   "word": "אבא",
+   "count": 490
+  },
+  {
+   "rank": 36,
+   "word": "אותו",
+   "count": 465
+  },
+  {
+   "rank": 37,
+   "word": "קטן",
+   "count": 465
+  },
+  {
+   "rank": 38,
+   "word": "כולם",
+   "count": 462
+  },
+  {
+   "rank": 39,
+   "word": "כך",
+   "count": 457
+  },
+  {
+   "rank": 40,
+   "word": "גדול",
+   "count": 426
+  },
+  {
+   "rank": 41,
+   "word": "עד",
+   "count": 407
+  },
+  {
+   "rank": 42,
+   "word": "מאוד",
+   "count": 385
+  },
+  {
+   "rank": 43,
+   "word": "נו",
+   "count": 385
+  },
+  {
+   "rank": 44,
+   "word": "מים",
+   "count": 380
+  },
+  {
+   "rank": 45,
+   "word": "עכשיו",
+   "count": 377
+  },
+  {
+   "rank": 46,
+   "word": "ה",
+   "count": 365
+  },
+  {
+   "rank": 47,
+   "word": "יותר",
+   "count": 356
+  },
+  {
+   "rank": 48,
+   "word": "די",
+   "count": 347
+  },
+  {
+   "rank": 49,
+   "word": "אף",
+   "count": 340
+  },
+  {
+   "rank": 50,
+   "word": "אם",
+   "count": 337
+  },
+  {
+   "rank": 51,
+   "word": "לב",
+   "count": 325
+  },
+  {
+   "rank": 52,
+   "word": "דרך",
+   "count": 324
+  },
+  {
+   "rank": 53,
+   "word": "עץ",
+   "count": 318
+  },
+  {
+   "rank": 54,
+   "word": "פעם",
+   "count": 313
+  },
+  {
+   "rank": 55,
+   "word": "אחת",
+   "count": 309
+  },
+  {
+   "rank": 56,
+   "word": "הר",
+   "count": 307
+  },
+  {
+   "rank": 57,
+   "word": "מי",
+   "count": 307
+  },
+  {
+   "rank": 58,
+   "word": "כבר",
+   "count": 301
+  },
+  {
+   "rank": 59,
+   "word": "טוב",
+   "count": 301
+  },
+  {
+   "rank": 60,
+   "word": "מקום",
+   "count": 298
+  },
+  {
+   "rank": 61,
+   "word": "אתה",
+   "count": 287
+  },
+  {
+   "rank": 62,
+   "word": "קטנה",
+   "count": 285
+  },
+  {
+   "rank": 63,
+   "word": "אלה",
+   "count": 281
+  },
+  {
+   "rank": 64,
+   "word": "לילה",
+   "count": 272
+  },
+  {
+   "rank": 65,
+   "word": "פה",
+   "count": 271
+  },
+  {
+   "rank": 66,
+   "word": "ספר",
+   "count": 270
+  },
+  {
+   "rank": 67,
+   "word": "שוב",
+   "count": 257
+  },
+  {
+   "rank": 68,
+   "word": "הרבה",
+   "count": 255
+  },
+  {
+   "rank": 69,
+   "word": "אין",
+   "count": 252
+  },
+  {
+   "rank": 70,
+   "word": "ראש",
+   "count": 251
+  },
+  {
+   "rank": 71,
+   "word": "גדולה",
+   "count": 249
+  },
+  {
+   "rank": 72,
+   "word": "הייתה",
+   "count": 246
+  },
+  {
+   "rank": 73,
+   "word": "אותה",
+   "count": 244
+  },
+  {
+   "rank": 74,
+   "word": "בוקר",
+   "count": 244
+  },
+  {
+   "rank": 75,
+   "word": "קצת",
+   "count": 241
+  },
+  {
+   "rank": 76,
+   "word": "רוצה",
+   "count": 241
+  },
+  {
+   "rank": 77,
+   "word": "אחרי",
+   "count": 239
+  },
+  {
+   "rank": 78,
+   "word": "זמן",
+   "count": 239
+  },
+  {
+   "rank": 79,
+   "word": "קול",
+   "count": 239
+  },
+  {
+   "rank": 80,
+   "word": "אחר",
+   "count": 238
+  },
+  {
+   "rank": 81,
+   "word": "אוי",
+   "count": 237
+  },
+  {
+   "rank": 82,
+   "word": "או",
+   "count": 236
+  },
+  {
+   "rank": 83,
+   "word": "משהו",
+   "count": 233
+  },
+  {
+   "rank": 84,
+   "word": "אולי",
+   "count": 228
+  },
+  {
+   "rank": 85,
+   "word": "זאת",
+   "count": 228
+  },
+  {
+   "rank": 86,
+   "word": "שקט",
+   "count": 226
+  },
+  {
+   "rank": 87,
+   "word": "דבר",
+   "count": 222
+  },
+  {
+   "rank": 88,
+   "word": "אנחנו",
+   "count": 221
+  },
+  {
+   "rank": 89,
+   "word": "סוף",
+   "count": 218
+  },
+  {
+   "rank": 90,
+   "word": "היו",
+   "count": 217
+  },
+  {
+   "rank": 91,
+   "word": "סבתא",
+   "count": 217
+  },
+  {
+   "rank": 92,
+   "word": "חייך",
+   "count": 210
+  },
+  {
+   "rank": 93,
+   "word": "בדיוק",
+   "count": 208
+  },
+  {
+   "rank": 94,
+   "word": "עיניים",
+   "count": 205
+  },
+  {
+   "rank": 95,
+   "word": "שה",
+   "count": 203
+  },
+  {
+   "rank": 96,
+   "word": "ג",
+   "count": 201
+  },
+  {
+   "rank": 97,
+   "word": "נסים",
+   "count": 200
+  },
+  {
+   "rank": 98,
+   "word": "ילדים",
+   "count": 195
+  },
+  {
+   "rank": 99,
+   "word": "שני",
+   "count": 195
+  },
+  {
+   "rank": 100,
+   "word": "סבא",
+   "count": 195
+  },
+  {
+   "rank": 101,
+   "word": "רגע",
+   "count": 192
+  },
+  {
+   "rank": 102,
+   "word": "בן",
+   "count": 191
+  },
+  {
+   "rank": 103,
+   "word": "חם",
+   "count": 189
+  },
+  {
+   "rank": 104,
+   "word": "שמש",
+   "count": 189
+  },
+  {
+   "rank": 105,
+   "word": "רבי",
+   "count": 188
+  },
+  {
+   "rank": 106,
+   "word": "איך",
+   "count": 185
+  },
+  {
+   "rank": 107,
+   "word": "אומר",
+   "count": 181
+  },
+  {
+   "rank": 108,
+   "word": "הן",
+   "count": 177
+  },
+  {
+   "rank": 109,
+   "word": "בין",
+   "count": 176
+  },
+  {
+   "rank": 110,
+   "word": "פתאום",
+   "count": 171
+  },
+  {
+   "rank": 111,
+   "word": "ראה",
+   "count": 170
+  },
+  {
+   "rank": 112,
+   "word": "חול",
+   "count": 170
+  },
+  {
+   "rank": 113,
+   "word": "הביתה",
+   "count": 169
+  },
+  {
+   "rank": 114,
+   "word": "כן",
+   "count": 169
+  },
+  {
+   "rank": 115,
+   "word": "לאט",
+   "count": 169
+  },
+  {
+   "rank": 116,
+   "word": "איפה",
+   "count": 167
+  },
+  {
+   "rank": 117,
+   "word": "הגיע",
+   "count": 166
+  },
+  {
+   "rank": 118,
+   "word": "יחד",
+   "count": 165
+  },
+  {
+   "rank": 119,
+   "word": "אתם",
+   "count": 164
+  },
+  {
+   "rank": 120,
+   "word": "חזק",
+   "count": 164
+  },
+  {
+   "rank": 121,
+   "word": "מתחת",
+   "count": 164
+  },
+  {
+   "rank": 122,
+   "word": "בת",
+   "count": 163
+  },
+  {
+   "rank": 123,
+   "word": "יהיה",
+   "count": 163
+  },
+  {
+   "rank": 124,
+   "word": "צריך",
+   "count": 162
+  },
+  {
+   "rank": 125,
+   "word": "צפרו",
+   "count": 157
+  },
+  {
+   "rank": 126,
+   "word": "גבוה",
+   "count": 156
+  },
+  {
+   "rank": 127,
+   "word": "אפשר",
+   "count": 155
+  },
+  {
+   "rank": 128,
+   "word": "ידיים",
+   "count": 154
+  },
+  {
+   "rank": 129,
+   "word": "אותי",
+   "count": 152
+  },
+  {
+   "rank": 130,
+   "word": "בו",
+   "count": 151
+  },
+  {
+   "rank": 131,
+   "word": "הרים",
+   "count": 151
+  },
+  {
+   "rank": 132,
+   "word": "ים",
+   "count": 151
+  },
+  {
+   "rank": 133,
+   "word": "למעלה",
+   "count": 149
+  },
+  {
+   "rank": 134,
+   "word": "הכול",
+   "count": 148
+  },
+  {
+   "rank": 135,
+   "word": "שמחה",
+   "count": 148
+  },
+  {
+   "rank": 136,
+   "word": "תמיד",
+   "count": 148
+  },
+  {
+   "rank": 137,
+   "word": "אפילו",
+   "count": 147
+  },
+  {
+   "rank": 138,
+   "word": "גשם",
+   "count": 147
+  },
+  {
+   "rank": 139,
+   "word": "הרשל",
+   "count": 147
+  },
+  {
+   "rank": 140,
+   "word": "ככה",
+   "count": 146
+  },
+  {
+   "rank": 141,
+   "word": "איזה",
+   "count": 146
+  },
+  {
+   "rank": 142,
+   "word": "פנים",
+   "count": 145
+  },
+  {
+   "rank": 143,
+   "word": "חברים",
+   "count": 145
+  },
+  {
+   "rank": 144,
+   "word": "חתול",
+   "count": 145
+  },
+  {
+   "rank": 145,
+   "word": "קל",
+   "count": 144
+  },
+  {
+   "rank": 146,
+   "word": "עמרם",
+   "count": 143
+  },
+  {
+   "rank": 147,
+   "word": "חלון",
+   "count": 142
+  },
+  {
+   "rank": 148,
+   "word": "בא",
+   "count": 141
+  },
+  {
+   "rank": 149,
+   "word": "ערב",
+   "count": 141
+  },
+  {
+   "rank": 150,
+   "word": "אוכל",
+   "count": 141
+  },
+  {
+   "rank": 151,
+   "word": "פיל",
+   "count": 139
+  },
+  {
+   "rank": 152,
+   "word": "מכלוף",
+   "count": 139
+  },
+  {
+   "rank": 153,
+   "word": "איש",
+   "count": 138
+  },
+  {
+   "rank": 154,
+   "word": "יער",
+   "count": 138
+  },
+  {
+   "rank": 155,
+   "word": "דברים",
+   "count": 137
+  },
+  {
+   "rank": 156,
+   "word": "עצים",
+   "count": 136
+  },
+  {
+   "rank": 157,
+   "word": "קטנים",
+   "count": 134
+  },
+  {
+   "rank": 158,
+   "word": "יפה",
+   "count": 133
+  },
+  {
+   "rank": 159,
+   "word": "אותם",
+   "count": 133
+  },
+  {
+   "rank": 160,
+   "word": "בשביל",
+   "count": 132
+  },
+  {
+   "rank": 161,
+   "word": "שום",
+   "count": 132
+  },
+  {
+   "rank": 162,
+   "word": "כובע",
+   "count": 131
+  },
+  {
+   "rank": 163,
+   "word": "נראה",
+   "count": 130
+  },
+  {
+   "rank": 164,
+   "word": "רגליים",
+   "count": 128
+  },
+  {
+   "rank": 165,
+   "word": "אה",
+   "count": 128
+  },
+  {
+   "rank": 166,
+   "word": "כדור",
+   "count": 128
+  },
+  {
+   "rank": 167,
+   "word": "בה",
+   "count": 126
+  },
+  {
+   "rank": 168,
+   "word": "רואה",
+   "count": 126
+  },
+  {
+   "rank": 169,
+   "word": "אור",
+   "count": 126
+  },
+  {
+   "rank": 170,
+   "word": "כאן",
+   "count": 125
+  },
+  {
+   "rank": 171,
+   "word": "שלום",
+   "count": 124
+  },
+  {
+   "rank": 172,
+   "word": "הסתכל",
+   "count": 122
+  },
+  {
+   "rank": 173,
+   "word": "חשב",
+   "count": 122
+  },
+  {
+   "rank": 174,
+   "word": "יודע",
+   "count": 122
+  },
+  {
+   "rank": 175,
+   "word": "רחוק",
+   "count": 122
+  },
+  {
+   "rank": 176,
+   "word": "ירח",
+   "count": 120
+  },
+  {
+   "rank": 177,
+   "word": "יכול",
+   "count": 119
+  },
+  {
+   "rank": 178,
+   "word": "קרא",
+   "count": 119
+  },
+  {
+   "rank": 179,
+   "word": "דלת",
+   "count": 118
+  },
+  {
+   "rank": 180,
+   "word": "לפני",
+   "count": 117
+  },
+  {
+   "rank": 181,
+   "word": "צעק",
+   "count": 117
+  },
+  {
+   "rank": 182,
+   "word": "חדש",
+   "count": 117
+  },
+  {
+   "rank": 183,
+   "word": "רוח",
+   "count": 117
+  },
+  {
+   "rank": 184,
+   "word": "התחיל",
+   "count": 117
+  },
+  {
+   "rank": 185,
+   "word": "אומרת",
+   "count": 117
+  },
+  {
+   "rank": 186,
+   "word": "אדמה",
+   "count": 115
+  },
+  {
+   "rank": 187,
+   "word": "שמיים",
+   "count": 115
+  },
+  {
+   "rank": 188,
+   "word": "עלה",
+   "count": 115
+  },
+  {
+   "rank": 189,
+   "word": "צחק",
+   "count": 115
+  },
+  {
+   "rank": 190,
+   "word": "רגל",
+   "count": 115
+  },
+  {
+   "rank": 191,
+   "word": "בום",
+   "count": 115
+  },
+  {
+   "rank": 192,
+   "word": "בטן",
+   "count": 115
+  },
+  {
+   "rank": 193,
+   "word": "גברת",
+   "count": 115
+  },
+  {
+   "rank": 194,
+   "word": "ענן",
+   "count": 114
+  },
+  {
+   "rank": 195,
+   "word": "רצה",
+   "count": 113
+  },
+  {
+   "rank": 196,
+   "word": "פעמים",
+   "count": 113
+  },
+  {
+   "rank": 197,
+   "word": "לבד",
+   "count": 113
+  },
+  {
+   "rank": 198,
+   "word": "דוד",
+   "count": 113
+  },
+  {
+   "rank": 199,
+   "word": "להיות",
+   "count": 112
+  },
+  {
+   "rank": 200,
+   "word": "כיס",
+   "count": 112
+  },
+  {
+   "rank": 201,
+   "word": "ממש",
+   "count": 111
+  },
+  {
+   "rank": 202,
+   "word": "אדום",
+   "count": 111
+  },
+  {
+   "rank": 203,
+   "word": "ציפור",
+   "count": 111
+  },
+  {
+   "rank": 204,
+   "word": "הנה",
+   "count": 110
+  },
+  {
+   "rank": 205,
+   "word": "צד",
+   "count": 110
+  },
+  {
+   "rank": 206,
+   "word": "ילדה",
+   "count": 109
+  },
+  {
+   "rank": 207,
+   "word": "אנשים",
+   "count": 109
+  },
+  {
+   "rank": 208,
+   "word": "מישהו",
+   "count": 109
+  },
+  {
+   "rank": 209,
+   "word": "פתח",
+   "count": 108
+  },
+  {
+   "rank": 210,
+   "word": "מעט",
+   "count": 108
+  },
+  {
+   "rank": 211,
+   "word": "קפץ",
+   "count": 107
+  },
+  {
+   "rank": 212,
+   "word": "אריה",
+   "count": 107
+  },
+  {
+   "rank": 213,
+   "word": "חוץ",
+   "count": 106
+  },
+  {
+   "rank": 214,
+   "word": "לעשות",
+   "count": 106
+  },
+  {
+   "rank": 215,
+   "word": "דג",
+   "count": 106
+  },
+  {
+   "rank": 216,
+   "word": "זקן",
+   "count": 106
+  },
+  {
+   "rank": 217,
+   "word": "שיר",
+   "count": 106
+  },
+  {
+   "rank": 218,
+   "word": "חיות",
+   "count": 106
+  },
+  {
+   "rank": 219,
+   "word": "עמד",
+   "count": 105
+  },
+  {
+   "rank": 220,
+   "word": "חבר",
+   "count": 105
+  },
+  {
+   "rank": 221,
+   "word": "צ",
+   "count": 105
+  },
+  {
+   "rank": 222,
+   "word": "רץ",
+   "count": 104
+  },
+  {
+   "rank": 223,
+   "word": "חיוך",
+   "count": 103
+  },
+  {
+   "rank": 224,
+   "word": "תודה",
+   "count": 102
+  },
+  {
+   "rank": 225,
+   "word": "ר",
+   "count": 101
+  },
+  {
+   "rank": 226,
+   "word": "לחש",
+   "count": 100
+  },
+  {
+   "rank": 227,
+   "word": "שרה",
+   "count": 100
+  },
+  {
+   "rank": 228,
+   "word": "ענה",
+   "count": 100
+  },
+  {
+   "rank": 229,
+   "word": "עליו",
+   "count": 100
+  },
+  {
+   "rank": 230,
+   "word": "חלם",
+   "count": 100
+  },
+  {
+   "rank": 231,
+   "word": "עכבר",
+   "count": 100
+  },
+  {
+   "rank": 232,
+   "word": "לראות",
+   "count": 99
+  },
+  {
+   "rank": 233,
+   "word": "ארץ",
+   "count": 99
+  },
+  {
+   "rank": 234,
+   "word": "ישב",
+   "count": 99
+  },
+  {
+   "rank": 235,
+   "word": "חכם",
+   "count": 99
+  },
+  {
+   "rank": 236,
+   "word": "שתי",
+   "count": 98
+  },
+  {
+   "rank": 237,
+   "word": "לשחק",
+   "count": 97
+  },
+  {
+   "rank": 238,
+   "word": "המורה",
+   "count": 97
+  },
+  {
+   "rank": 239,
+   "word": "ו",
+   "count": 96
+  },
+  {
+   "rank": 240,
+   "word": "סביב",
+   "count": 96
+  },
+  {
+   "rank": 241,
+   "word": "קשה",
+   "count": 95
+  },
+  {
+   "rank": 242,
+   "word": "בתוך",
+   "count": 95
+  },
+  {
+   "rank": 243,
+   "word": "ללכת",
+   "count": 93
+  },
+  {
+   "rank": 244,
+   "word": "שולחן",
+   "count": 93
+  },
+  {
+   "rank": 245,
+   "word": "ירוק",
+   "count": 93
+  },
+  {
+   "rank": 246,
+   "word": "למטה",
+   "count": 92
+  },
+  {
+   "rank": 247,
+   "word": "קרה",
+   "count": 92
+  },
+  {
+   "rank": 248,
+   "word": "יודעת",
+   "count": 92
+  },
+  {
+   "rank": 249,
+   "word": "ילד",
+   "count": 91
+  },
+  {
+   "rank": 250,
+   "word": "חמור",
+   "count": 91
+  },
+  {
+   "rank": 251,
+   "word": "ציפורים",
+   "count": 91
+  },
+  {
+   "rank": 252,
+   "word": "יכולה",
+   "count": 91
+  },
+  {
+   "rank": 253,
+   "word": "לאכול",
+   "count": 91
+  },
+  {
+   "rank": 254,
+   "word": "לכם",
+   "count": 90
+  },
+  {
+   "rank": 255,
+   "word": "מילה",
+   "count": 90
+  },
+  {
+   "rank": 256,
+   "word": "צב",
+   "count": 90
+  },
+  {
+   "rank": 257,
+   "word": "נהר",
+   "count": 89
+  },
+  {
+   "rank": 258,
+   "word": "מחר",
+   "count": 89
+  },
+  {
+   "rank": 259,
+   "word": "ארנב",
+   "count": 89
+  },
+  {
+   "rank": 260,
+   "word": "עלים",
+   "count": 88
+  },
+  {
+   "rank": 261,
+   "word": "קראה",
+   "count": 87
+  },
+  {
+   "rank": 262,
+   "word": "עבר",
+   "count": 87
+  },
+  {
+   "rank": 263,
+   "word": "עז",
+   "count": 86
+  },
+  {
+   "rank": 264,
+   "word": "ראשון",
+   "count": 86
+  },
+  {
+   "rank": 265,
+   "word": "צבע",
+   "count": 86
+  },
+  {
+   "rank": 266,
+   "word": "חכמים",
+   "count": 85
+  },
+  {
+   "rank": 267,
+   "word": "ארוך",
+   "count": 85
+  },
+  {
+   "rank": 268,
+   "word": "יוסף",
+   "count": 85
+  },
+  {
+   "rank": 269,
+   "word": "נתן",
+   "count": 85
+  },
+  {
+   "rank": 270,
+   "word": "נשאר",
+   "count": 84
+  },
+  {
+   "rank": 271,
+   "word": "ני",
+   "count": 84
+  },
+  {
+   "rank": 272,
+   "word": "סדר",
+   "count": 84
+  },
+  {
+   "rank": 273,
+   "word": "חזרה",
+   "count": 83
+  },
+  {
+   "rank": 274,
+   "word": "צעקה",
+   "count": 83
+  },
+  {
+   "rank": 275,
+   "word": "צעד",
+   "count": 83
+  },
+  {
+   "rank": 276,
+   "word": "חור",
+   "count": 83
+  },
+  {
+   "rank": 277,
+   "word": "אוהבת",
+   "count": 82
+  },
+  {
+   "rank": 278,
+   "word": "בבקשה",
+   "count": 81
+  },
+  {
+   "rank": 279,
+   "word": "העיר",
+   "count": 81
+  },
+  {
+   "rank": 280,
+   "word": "מן",
+   "count": 81
+  },
+  {
+   "rank": 281,
+   "word": "גג",
+   "count": 81
+  },
+  {
+   "rank": 282,
+   "word": "יצא",
+   "count": 80
+  },
+  {
+   "rank": 283,
+   "word": "עושה",
+   "count": 80
+  },
+  {
+   "rank": 284,
+   "word": "ראתה",
+   "count": 79
+  },
+  {
+   "rank": 285,
+   "word": "ישן",
+   "count": 79
+  },
+  {
+   "rank": 286,
+   "word": "אוויר",
+   "count": 79
+  },
+  {
+   "rank": 287,
+   "word": "אוהב",
+   "count": 78
+  },
+  {
+   "rank": 288,
+   "word": "חנניה",
+   "count": 78
+  },
+  {
+   "rank": 289,
+   "word": "עוגה",
+   "count": 77
+  },
+  {
+   "rank": 290,
+   "word": "רעש",
+   "count": 77
+  },
+  {
+   "rank": 291,
+   "word": "כנפיים",
+   "count": 76
+  },
+  {
+   "rank": 292,
+   "word": "חלק",
+   "count": 76
+  },
+  {
+   "rank": 293,
+   "word": "שלוש",
+   "count": 75
+  },
+  {
+   "rank": 294,
+   "word": "קח",
+   "count": 75
+  },
+  {
+   "rank": 295,
+   "word": "אי",
+   "count": 75
+  },
+  {
+   "rank": 296,
+   "word": "השמיים",
+   "count": 74
+  },
+  {
+   "rank": 297,
+   "word": "ביצים",
+   "count": 74
+  },
+  {
+   "rank": 298,
+   "word": "שנה",
+   "count": 73
+  },
+  {
+   "rank": 299,
+   "word": "שמח",
+   "count": 73
+  },
+  {
+   "rank": 300,
+   "word": "רימה",
+   "count": 73
+  },
+  {
+   "rank": 301,
+   "word": "ור",
+   "count": 73
+  },
+  {
+   "rank": 302,
+   "word": "שאנטי",
+   "count": 73
+  },
+  {
+   "rank": 303,
+   "word": "משפחה",
+   "count": 72
+  },
+  {
+   "rank": 304,
+   "word": "שתיים",
+   "count": 72
+  },
+  {
+   "rank": 305,
+   "word": "סל",
+   "count": 72
+  },
+  {
+   "rank": 306,
+   "word": "גדל",
+   "count": 71
+  },
+  {
+   "rank": 307,
+   "word": "טובה",
+   "count": 71
+  },
+  {
+   "rank": 308,
+   "word": "קודם",
+   "count": 71
+  },
+  {
+   "rank": 309,
+   "word": "זו",
+   "count": 71
+  },
+  {
+   "rank": 310,
+   "word": "נר",
+   "count": 71
+  },
+  {
+   "rank": 311,
+   "word": "צל",
+   "count": 70
+  },
+  {
+   "rank": 312,
+   "word": "יכולים",
+   "count": 70
+  },
+  {
+   "rank": 313,
+   "word": "נכון",
+   "count": 70
+  },
+  {
+   "rank": 314,
+   "word": "הסתכלה",
+   "count": 70
+  },
+  {
+   "rank": 315,
+   "word": "עיר",
+   "count": 70
+  },
+  {
+   "rank": 316,
+   "word": "גן",
+   "count": 70
+  },
+  {
+   "rank": 317,
+   "word": "מר",
+   "count": 70
+  },
+  {
+   "rank": 318,
+   "word": "יעקב",
+   "count": 70
+  },
+  {
+   "rank": 319,
+   "word": "דודה",
+   "count": 70
+  },
+  {
+   "rank": 320,
+   "word": "רך",
+   "count": 70
+  },
+  {
+   "rank": 321,
+   "word": "אבן",
+   "count": 70
+  },
+  {
+   "rank": 322,
+   "word": "טוק",
+   "count": 70
+  },
+  {
+   "rank": 323,
+   "word": "החוצה",
+   "count": 69
+  },
+  {
+   "rank": 324,
+   "word": "באמצע",
+   "count": 69
+  },
+  {
+   "rank": 325,
+   "word": "שוק",
+   "count": 69
+  },
+  {
+   "rank": 326,
+   "word": "אנו",
+   "count": 69
+  },
+  {
+   "rank": 327,
+   "word": "קוף",
+   "count": 69
+  },
+  {
+   "rank": 328,
+   "word": "נועה",
+   "count": 68
+  },
+  {
+   "rank": 329,
+   "word": "ירד",
+   "count": 68
+  },
+  {
+   "rank": 330,
+   "word": "ראיתי",
+   "count": 68
+  },
+  {
+   "rank": 331,
+   "word": "בכלל",
+   "count": 68
+  },
+  {
+   "rank": 332,
+   "word": "כסף",
+   "count": 67
+  },
+  {
+   "rank": 333,
+   "word": "ביצה",
+   "count": 67
+  },
+  {
+   "rank": 334,
+   "word": "חזר",
+   "count": 67
+  },
+  {
+   "rank": 335,
+   "word": "סיפור",
+   "count": 67
+  },
+  {
+   "rank": 336,
+   "word": "שדה",
+   "count": 67
+  },
+  {
+   "rank": 337,
+   "word": "אש",
+   "count": 66
+  },
+  {
+   "rank": 338,
+   "word": "לכו",
+   "count": 66
+  },
+  {
+   "rank": 339,
+   "word": "תורה",
+   "count": 66
+  },
+  {
+   "rank": 340,
+   "word": "חצי",
+   "count": 66
+  },
+  {
+   "rank": 341,
+   "word": "רעב",
+   "count": 65
+  },
+  {
+   "rank": 342,
+   "word": "למחרת",
+   "count": 65
+  },
+  {
+   "rank": 343,
+   "word": "שלושה",
+   "count": 64
+  },
+  {
+   "rank": 344,
+   "word": "חשבה",
+   "count": 64
+  },
+  {
+   "rank": 345,
+   "word": "ער",
+   "count": 64
+  },
+  {
+   "rank": 346,
+   "word": "שנים",
+   "count": 64
+  },
+  {
+   "rank": 347,
+   "word": "תרנגולת",
+   "count": 64
+  },
+  {
+   "rank": 348,
+   "word": "רב",
+   "count": 64
+  },
+  {
+   "rank": 349,
+   "word": "תמר",
+   "count": 64
+  },
+  {
+   "rank": 350,
+   "word": "אברהם",
+   "count": 63
+  },
+  {
+   "rank": 351,
+   "word": "עצמו",
+   "count": 63
+  },
+  {
+   "rank": 352,
+   "word": "הביא",
+   "count": 63
+  },
+  {
+   "rank": 353,
+   "word": "עף",
+   "count": 63
+  },
+  {
+   "rank": 354,
+   "word": "אותן",
+   "count": 63
+  },
+  {
+   "rank": 355,
+   "word": "כלום",
+   "count": 63
+  },
+  {
+   "rank": 356,
+   "word": "ימים",
+   "count": 63
+  },
+  {
+   "rank": 357,
+   "word": "שש",
+   "count": 63
+  },
+  {
+   "rank": 358,
+   "word": "חתולה",
+   "count": 63
+  },
+  {
+   "rank": 359,
+   "word": "חייכה",
+   "count": 63
+  },
+  {
+   "rank": 360,
+   "word": "עדיין",
+   "count": 63
+  },
+  {
+   "rank": 361,
+   "word": "דובי",
+   "count": 63
+  },
+  {
+   "rank": 362,
+   "word": "הא",
+   "count": 63
+  },
+  {
+   "rank": 363,
+   "word": "כוכבים",
+   "count": 62
+  },
+  {
+   "rank": 364,
+   "word": "הייתי",
+   "count": 62
+  },
+  {
+   "rank": 365,
+   "word": "מתנה",
+   "count": 62
+  },
+  {
+   "rank": 366,
+   "word": "צהוב",
+   "count": 62
+  },
+  {
+   "rank": 367,
+   "word": "קופסה",
+   "count": 62
+  },
+  {
+   "rank": 368,
+   "word": "פחד",
+   "count": 61
+  },
+  {
+   "rank": 369,
+   "word": "אהרן",
+   "count": 61
+  },
+  {
+   "rank": 370,
+   "word": "נהיה",
+   "count": 61
+  },
+  {
+   "rank": 371,
+   "word": "מיטה",
+   "count": 61
+  },
+  {
+   "rank": 372,
+   "word": "מתוק",
+   "count": 61
+  },
+  {
+   "rank": 373,
+   "word": "עליה",
+   "count": 60
+  },
+  {
+   "rank": 374,
+   "word": "רעיון",
+   "count": 60
+  },
+  {
+   "rank": 375,
+   "word": "אבנים",
+   "count": 60
+  },
+  {
+   "rank": 376,
+   "word": "בוא",
+   "count": 60
+  },
+  {
+   "rank": 377,
+   "word": "אותך",
+   "count": 60
+  },
+  {
+   "rank": 378,
+   "word": "התחילה",
+   "count": 60
+  },
+  {
+   "rank": 379,
+   "word": "צריכה",
+   "count": 60
+  },
+  {
+   "rank": 380,
+   "word": "אצבע",
+   "count": 60
+  },
+  {
+   "rank": 381,
+   "word": "שר",
+   "count": 60
+  },
+  {
+   "rank": 382,
+   "word": "רצו",
+   "count": 59
+  },
+  {
+   "rank": 383,
+   "word": "פינה",
+   "count": 59
+  },
+  {
+   "rank": 384,
+   "word": "נפל",
+   "count": 59
+  },
+  {
+   "rank": 385,
+   "word": "רחוב",
+   "count": 59
+  },
+  {
+   "rank": 386,
+   "word": "אמרו",
+   "count": 59
+  },
+  {
+   "rank": 387,
+   "word": "חיים",
+   "count": 59
+  },
+  {
+   "rank": 388,
+   "word": "עפה",
+   "count": 59
+  },
+  {
+   "rank": 389,
+   "word": "יצאה",
+   "count": 59
+  },
+  {
+   "rank": 390,
+   "word": "הגב",
+   "count": 59
+  },
+  {
+   "rank": 391,
+   "word": "צייר",
+   "count": 59
+  },
+  {
+   "rank": 392,
+   "word": "קראו",
+   "count": 58
+  },
+  {
+   "rank": 393,
+   "word": "עשה",
+   "count": 58
+  },
+  {
+   "rank": 394,
+   "word": "לישון",
+   "count": 58
+  },
+  {
+   "rank": 395,
+   "word": "בנה",
+   "count": 58
+  },
+  {
+   "rank": 396,
+   "word": "ישראל",
+   "count": 58
+  },
+  {
+   "rank": 397,
+   "word": "שמור",
+   "count": 58
+  },
+  {
+   "rank": 398,
+   "word": "גדולים",
+   "count": 58
+  },
+  {
+   "rank": 399,
+   "word": "חצר",
+   "count": 58
+  },
+  {
+   "rank": 400,
+   "word": "יוקל",
+   "count": 58
+  },
+  {
+   "rank": 401,
+   "word": "אילו",
+   "count": 57
+  },
+  {
+   "rank": 402,
+   "word": "רכה",
+   "count": 57
+  },
+  {
+   "rank": 403,
+   "word": "ארוכה",
+   "count": 57
+  },
+  {
+   "rank": 404,
+   "word": "תינוק",
+   "count": 57
+  },
+  {
+   "rank": 405,
+   "word": "פירות",
+   "count": 57
+  },
+  {
+   "rank": 406,
+   "word": "פרחים",
+   "count": 57
+  },
+  {
+   "rank": 407,
+   "word": "ריח",
+   "count": 57
+  },
+  {
+   "rank": 408,
+   "word": "תום",
+   "count": 57
+  },
+  {
+   "rank": 409,
+   "word": "נרדם",
+   "count": 57
+  },
+  {
+   "rank": 410,
+   "word": "נכנס",
+   "count": 57
+  },
+  {
+   "rank": 411,
+   "word": "העולם",
+   "count": 56
+  },
+  {
+   "rank": 412,
+   "word": "תה",
+   "count": 56
+  },
+  {
+   "rank": 413,
+   "word": "חשוב",
+   "count": 56
+  },
+  {
+   "rank": 414,
+   "word": "בואו",
+   "count": 56
+  },
+  {
+   "rank": 415,
+   "word": "ספרים",
+   "count": 56
+  },
+  {
+   "rank": 416,
+   "word": "אוזניים",
+   "count": 56
+  },
+  {
+   "rank": 417,
+   "word": "קורה",
+   "count": 56
+  },
+  {
+   "rank": 418,
+   "word": "צחקה",
+   "count": 56
+  },
+  {
+   "rank": 419,
+   "word": "לעזור",
+   "count": 56
+  },
+  {
+   "rank": 420,
+   "word": "ענתה",
+   "count": 56
+  },
+  {
+   "rank": 421,
+   "word": "חדר",
+   "count": 56
+  },
+  {
+   "rank": 422,
+   "word": "קיר",
+   "count": 56
+  },
+  {
+   "rank": 423,
+   "word": "שמע",
+   "count": 55
+  },
+  {
+   "rank": 424,
+   "word": "כעס",
+   "count": 55
+  },
+  {
+   "rank": 425,
+   "word": "צהריים",
+   "count": 55
+  },
+  {
+   "rank": 426,
+   "word": "המון",
+   "count": 55
+  },
+  {
+   "rank": 427,
+   "word": "ארוחת",
+   "count": 54
+  },
+  {
+   "rank": 428,
+   "word": "באמת",
+   "count": 54
+  },
+  {
+   "rank": 429,
+   "word": "נוח",
+   "count": 54
+  },
+  {
+   "rank": 430,
+   "word": "עושים",
+   "count": 54
+  },
+  {
+   "rank": 431,
+   "word": "אחרים",
+   "count": 54
+  },
+  {
+   "rank": 432,
+   "word": "קרוב",
+   "count": 54
+  },
+  {
+   "rank": 433,
+   "word": "טק",
+   "count": 54
+  },
+  {
+   "rank": 434,
+   "word": "יצאו",
+   "count": 53
+  },
+  {
+   "rank": 435,
+   "word": "הופ",
+   "count": 53
+  },
+  {
+   "rank": 436,
+   "word": "אחריו",
+   "count": 53
+  },
+  {
+   "rank": 437,
+   "word": "יעיש",
+   "count": 53
+  },
+  {
+   "rank": 438,
+   "word": "עמוק",
+   "count": 52
+  },
+  {
+   "rank": 439,
+   "word": "צחוק",
+   "count": 52
+  },
+  {
+   "rank": 440,
+   "word": "פשוט",
+   "count": 52
+  },
+  {
+   "rank": 441,
+   "word": "לבנות",
+   "count": 52
+  },
+  {
+   "rank": 442,
+   "word": "כובעים",
+   "count": 52
+  },
+  {
+   "rank": 443,
+   "word": "עגול",
+   "count": 52
+  },
+  {
+   "rank": 444,
+   "word": "קוראים",
+   "count": 51
+  },
+  {
+   "rank": 445,
+   "word": "חלה",
+   "count": 51
+  },
+  {
+   "rank": 446,
+   "word": "איזו",
+   "count": 51
+  },
+  {
+   "rank": 447,
+   "word": "זז",
+   "count": 51
+  },
+  {
+   "rank": 448,
+   "word": "עצמה",
+   "count": 50
+  },
+  {
+   "rank": 449,
+   "word": "אכל",
+   "count": 50
+  },
+  {
+   "rank": 450,
+   "word": "עצם",
+   "count": 50
+  },
+  {
+   "rank": 451,
+   "word": "גר",
+   "count": 50
+  },
+  {
+   "rank": 452,
+   "word": "אופניים",
+   "count": 50
+  },
+  {
+   "rank": 453,
+   "word": "מאחורי",
+   "count": 50
+  },
+  {
+   "rank": 454,
+   "word": "גדולות",
+   "count": 50
+  },
+  {
+   "rank": 455,
+   "word": "נעל",
+   "count": 50
+  },
+  {
+   "rank": 456,
+   "word": "חוט",
+   "count": 50
+  },
+  {
+   "rank": 457,
+   "word": "חלום",
+   "count": 50
+  },
+  {
+   "rank": 458,
+   "word": "דוב",
+   "count": 50
+  },
+  {
+   "rank": 459,
+   "word": "הלכה",
+   "count": 49
+  },
+  {
+   "rank": 460,
+   "word": "עזרה",
+   "count": 49
+  },
+  {
+   "rank": 461,
+   "word": "הגיעו",
+   "count": 49
+  },
+  {
+   "rank": 462,
+   "word": "המשיך",
+   "count": 49
+  },
+  {
+   "rank": 463,
+   "word": "חדשה",
+   "count": 49
+  },
+  {
+   "rank": 464,
+   "word": "ענק",
+   "count": 49
+  },
+  {
+   "rank": 465,
+   "word": "מספיק",
+   "count": 49
+  },
+  {
+   "rank": 466,
+   "word": "נחש",
+   "count": 49
+  },
+  {
+   "rank": 467,
+   "word": "אוטובוס",
+   "count": 49
+  },
+  {
+   "rank": 468,
+   "word": "לג",
+   "count": 49
+  },
+  {
+   "rank": 469,
+   "word": "עבודה",
+   "count": 49
+  },
+  {
+   "rank": 470,
+   "word": "לקרוא",
+   "count": 49
+  },
+  {
+   "rank": 471,
+   "word": "סוס",
+   "count": 49
+  },
+  {
+   "rank": 472,
+   "word": "בעולם",
+   "count": 49
+  },
+  {
+   "rank": 473,
+   "word": "גילי",
+   "count": 49
+  },
+  {
+   "rank": 474,
+   "word": "מירה",
+   "count": 49
+  },
+  {
+   "rank": 475,
+   "word": "הולכים",
+   "count": 48
+  },
+  {
+   "rank": 476,
+   "word": "עצוב",
+   "count": 48
+  },
+  {
+   "rank": 477,
+   "word": "כיסא",
+   "count": 48
+  },
+  {
+   "rank": 478,
+   "word": "ישר",
+   "count": 48
+  },
+  {
+   "rank": 479,
+   "word": "חום",
+   "count": 48
+  },
+  {
+   "rank": 480,
+   "word": "פרה",
+   "count": 48
+  },
+  {
+   "rank": 481,
+   "word": "הכפר",
+   "count": 48
+  },
+  {
+   "rank": 482,
+   "word": "כיתה",
+   "count": 48
+  },
+  {
+   "rank": 483,
+   "word": "לחפש",
+   "count": 48
+  },
+  {
+   "rank": 484,
+   "word": "זנב",
+   "count": 48
+  },
+  {
+   "rank": 485,
+   "word": "חושך",
+   "count": 48
+  },
+  {
+   "rank": 486,
+   "word": "שמיכה",
+   "count": 48
+  },
+  {
+   "rank": 487,
+   "word": "ציף",
+   "count": 48
+  },
+  {
+   "rank": 488,
+   "word": "ברוך",
+   "count": 48
+  },
+  {
+   "rank": 489,
+   "word": "ארבע",
+   "count": 48
+  },
+  {
+   "rank": 490,
+   "word": "חלב",
+   "count": 47
+  },
+  {
+   "rank": 491,
+   "word": "הרגיש",
+   "count": 47
+  },
+  {
+   "rank": 492,
+   "word": "התיישב",
+   "count": 47
+  },
+  {
+   "rank": 493,
+   "word": "אדומה",
+   "count": 47
+  },
+  {
+   "rank": 494,
+   "word": "ענף",
+   "count": 47
+  },
+  {
+   "rank": 495,
+   "word": "בטח",
+   "count": 47
+  },
+  {
+   "rank": 496,
+   "word": "לתוך",
+   "count": 47
+  },
+  {
+   "rank": 497,
+   "word": "קו",
+   "count": 47
+  },
+  {
+   "rank": 498,
+   "word": "אוהל",
+   "count": 46
+  },
+  {
+   "rank": 499,
+   "word": "הרצפה",
+   "count": 46
+  },
+  {
+   "rank": 500,
+   "word": "עמדה",
+   "count": 46
+  },
+  {
+   "rank": 501,
+   "word": "תינוקת",
+   "count": 46
+  },
+  {
+   "rank": 502,
+   "word": "תראו",
+   "count": 46
+  },
+  {
+   "rank": 503,
+   "word": "דגים",
+   "count": 46
+  },
+  {
+   "rank": 504,
+   "word": "הביט",
+   "count": 46
+  },
+  {
+   "rank": 505,
+   "word": "חמאה",
+   "count": 46
+  },
+  {
+   "rank": 506,
+   "word": "גזר",
+   "count": 46
+  },
+  {
+   "rank": 507,
+   "word": "אהבה",
+   "count": 45
+  },
+  {
+   "rank": 508,
+   "word": "עשר",
+   "count": 45
+  },
+  {
+   "rank": 509,
+   "word": "הכין",
+   "count": 45
+  },
+  {
+   "rank": 510,
+   "word": "בנים",
+   "count": 45
+  },
+  {
+   "rank": 511,
+   "word": "אומרים",
+   "count": 45
+  },
+  {
+   "rank": 512,
+   "word": "מוכר",
+   "count": 45
+  },
+  {
+   "rank": 513,
+   "word": "לאן",
+   "count": 45
+  },
+  {
+   "rank": 514,
+   "word": "החזיק",
+   "count": 45
+  },
+  {
+   "rank": 515,
+   "word": "זהב",
+   "count": 45
+  },
+  {
+   "rank": 516,
+   "word": "מיוחד",
+   "count": 45
+  },
+  {
+   "rank": 517,
+   "word": "גבעה",
+   "count": 45
+  },
+  {
+   "rank": 518,
+   "word": "צבעים",
+   "count": 45
+  },
+  {
+   "rank": 519,
+   "word": "ימין",
+   "count": 45
+  },
+  {
+   "rank": 520,
+   "word": "סולם",
+   "count": 45
+  },
+  {
+   "rank": 521,
+   "word": "שניים",
+   "count": 44
+  },
+  {
+   "rank": 522,
+   "word": "קם",
+   "count": 44
+  },
+  {
+   "rank": 523,
+   "word": "לקחה",
+   "count": 44
+  },
+  {
+   "rank": 524,
+   "word": "לבכות",
+   "count": 44
+  },
+  {
+   "rank": 525,
+   "word": "אליו",
+   "count": 44
+  },
+  {
+   "rank": 526,
+   "word": "הולכת",
+   "count": 44
+  },
+  {
+   "rank": 527,
+   "word": "נח",
+   "count": 44
+  },
+  {
+   "rank": 528,
+   "word": "אקו",
+   "count": 44
+  },
+  {
+   "rank": 529,
+   "word": "סיר",
+   "count": 43
+  },
+  {
+   "rank": 530,
+   "word": "צלחת",
+   "count": 43
+  },
+  {
+   "rank": 531,
+   "word": "צחקו",
+   "count": 43
+  },
+  {
+   "rank": 532,
+   "word": "הקשיב",
+   "count": 43
+  },
+  {
+   "rank": 533,
+   "word": "למצוא",
+   "count": 43
+  },
+  {
+   "rank": 534,
+   "word": "שניהם",
+   "count": 43
+  },
+  {
+   "rank": 535,
+   "word": "צפרדע",
+   "count": 43
+  },
+  {
+   "rank": 536,
+   "word": "במיטה",
+   "count": 43
+  },
+  {
+   "rank": 537,
+   "word": "קטנות",
+   "count": 43
+  },
+  {
+   "rank": 538,
+   "word": "הלל",
+   "count": 43
+  },
+  {
+   "rank": 539,
+   "word": "תרנגול",
+   "count": 43
+  },
+  {
+   "rank": 540,
+   "word": "צא",
+   "count": 43
+  },
+  {
+   "rank": 541,
+   "word": "קצה",
+   "count": 43
+  },
+  {
+   "rank": 542,
+   "word": "פרפר",
+   "count": 43
+  },
+  {
+   "rank": 543,
+   "word": "עגלה",
+   "count": 42
+  },
+  {
+   "rank": 544,
+   "word": "עולה",
+   "count": 42
+  },
+  {
+   "rank": 545,
+   "word": "ידו",
+   "count": 42
+  },
+  {
+   "rank": 546,
+   "word": "שומר",
+   "count": 42
+  },
+  {
+   "rank": 547,
+   "word": "אח",
+   "count": 42
+  },
+  {
+   "rank": 548,
+   "word": "נפלה",
+   "count": 42
+  },
+  {
+   "rank": 549,
+   "word": "אצבעות",
+   "count": 42
+  },
+  {
+   "rank": 550,
+   "word": "ארנבת",
+   "count": 42
+  },
+  {
+   "rank": 551,
+   "word": "מול",
+   "count": 42
+  },
+  {
+   "rank": 552,
+   "word": "הולך",
+   "count": 42
+  },
+  {
+   "rank": 553,
+   "word": "קר",
+   "count": 42
+  },
+  {
+   "rank": 554,
+   "word": "שואלת",
+   "count": 42
+  },
+  {
+   "rank": 555,
+   "word": "שמאל",
+   "count": 42
+  },
+  {
+   "rank": 556,
+   "word": "כפית",
+   "count": 42
+  },
+  {
+   "rank": 557,
+   "word": "נשמע",
+   "count": 41
+  },
+  {
+   "rank": 558,
+   "word": "לצאת",
+   "count": 41
+  },
+  {
+   "rank": 559,
+   "word": "איתי",
+   "count": 41
+  },
+  {
+   "rank": 560,
+   "word": "באר",
+   "count": 41
+  },
+  {
+   "rank": 561,
+   "word": "גינה",
+   "count": 41
+  },
+  {
+   "rank": 562,
+   "word": "סלע",
+   "count": 41
+  },
+  {
+   "rank": 563,
+   "word": "מרים",
+   "count": 41
+  },
+  {
+   "rank": 564,
+   "word": "בתים",
+   "count": 41
+  },
+  {
+   "rank": 565,
+   "word": "פרפרים",
+   "count": 41
+  },
+  {
+   "rank": 566,
+   "word": "שורה",
+   "count": 41
+  },
+  {
+   "rank": 567,
+   "word": "אפצ",
+   "count": 41
+  },
+  {
+   "rank": 568,
+   "word": "עונה",
+   "count": 41
+  },
+  {
+   "rank": 569,
+   "word": "כפיים",
+   "count": 40
+  },
+  {
+   "rank": 570,
+   "word": "רוצים",
+   "count": 40
+  },
+  {
+   "rank": 571,
+   "word": "נעלם",
+   "count": 40
+  },
+  {
+   "rank": 572,
+   "word": "אות",
+   "count": 40
+  },
+  {
+   "rank": 573,
+   "word": "משקפיים",
+   "count": 40
+  },
+  {
+   "rank": 574,
+   "word": "הציץ",
+   "count": 40
+  },
+  {
+   "rank": 575,
+   "word": "מנה",
+   "count": 40
+  },
+  {
+   "rank": 576,
+   "word": "נעליים",
+   "count": 40
+  },
+  {
+   "rank": 577,
+   "word": "גיטל",
+   "count": 40
+  },
+  {
+   "rank": 578,
+   "word": "נדל",
+   "count": 40
+  },
+  {
+   "rank": 579,
+   "word": "י",
+   "count": 40
+  },
+  {
+   "rank": 580,
+   "word": "חושב",
+   "count": 39
+  },
+  {
+   "rank": 581,
+   "word": "עשרה",
+   "count": 39
+  },
+  {
+   "rank": 582,
+   "word": "איתנו",
+   "count": 39
+  },
+  {
+   "rank": 583,
+   "word": "תנור",
+   "count": 39
+  },
+  {
+   "rank": 584,
+   "word": "חה",
+   "count": 39
+  },
+  {
+   "rank": 585,
+   "word": "ידע",
+   "count": 39
+  },
+  {
+   "rank": 586,
+   "word": "דפק",
+   "count": 39
+  },
+  {
+   "rank": 587,
+   "word": "אוהבים",
+   "count": 39
+  },
+  {
+   "rank": 588,
+   "word": "הסתובב",
+   "count": 39
+  },
+  {
+   "rank": 589,
+   "word": "ציור",
+   "count": 39
+  },
+  {
+   "rank": 590,
+   "word": "קראנץ",
+   "count": 39
+  },
+  {
+   "rank": 591,
+   "word": "כתוב",
+   "count": 39
+  },
+  {
+   "rank": 592,
+   "word": "אליה",
+   "count": 39
+  },
+  {
+   "rank": 593,
+   "word": "נמלה",
+   "count": 39
+  },
+  {
+   "rank": 594,
+   "word": "שמונה",
+   "count": 39
+  },
+  {
+   "rank": 595,
+   "word": "עננים",
+   "count": 39
+  },
+  {
+   "rank": 596,
+   "word": "שוקולד",
+   "count": 39
+  },
+  {
+   "rank": 597,
+   "word": "הסתכלו",
+   "count": 38
+  },
+  {
+   "rank": 598,
+   "word": "הוציא",
+   "count": 38
+  },
+  {
+   "rank": 599,
+   "word": "גרד",
+   "count": 38
+  },
+  {
+   "rank": 600,
+   "word": "נעים",
+   "count": 38
+  },
+  {
+   "rank": 601,
+   "word": "מילים",
+   "count": 38
+  },
+  {
+   "rank": 602,
+   "word": "קופים",
+   "count": 38
+  },
+  {
+   "rank": 603,
+   "word": "נעשה",
+   "count": 38
+  },
+  {
+   "rank": 604,
+   "word": "רם",
+   "count": 38
+  },
+  {
+   "rank": 605,
+   "word": "מנגו",
+   "count": 38
+  },
+  {
+   "rank": 606,
+   "word": "חברה",
+   "count": 38
+  },
+  {
+   "rank": 607,
+   "word": "לרוץ",
+   "count": 38
+  },
+  {
+   "rank": 608,
+   "word": "שפם",
+   "count": 38
+  },
+  {
+   "rank": 609,
+   "word": "גדר",
+   "count": 38
+  },
+  {
+   "rank": 610,
+   "word": "כיף",
+   "count": 38
+  },
+  {
+   "rank": 611,
+   "word": "חדשים",
+   "count": 37
+  },
+  {
+   "rank": 612,
+   "word": "מו",
+   "count": 37
+  },
+  {
+   "rank": 613,
+   "word": "ראשונה",
+   "count": 37
+  },
+  {
+   "rank": 614,
+   "word": "צעקו",
+   "count": 37
+  },
+  {
+   "rank": 615,
+   "word": "לומר",
+   "count": 37
+  },
+  {
+   "rank": 616,
+   "word": "שאר",
+   "count": 37
+  },
+  {
+   "rank": 617,
+   "word": "זהירות",
+   "count": 37
+  },
+  {
+   "rank": 618,
+   "word": "דבורים",
+   "count": 37
+  },
+  {
+   "rank": 619,
+   "word": "סלים",
+   "count": 37
+  },
+  {
+   "rank": 620,
+   "word": "צריכים",
+   "count": 37
+  },
+  {
+   "rank": 621,
+   "word": "יקרה",
+   "count": 37
+  },
+  {
+   "rank": 622,
+   "word": "לחשה",
+   "count": 37
+  },
+  {
+   "rank": 623,
+   "word": "גשר",
+   "count": 37
+  },
+  {
+   "rank": 624,
+   "word": "רצתה",
+   "count": 36
+  },
+  {
+   "rank": 625,
+   "word": "כוח",
+   "count": 36
+  },
+  {
+   "rank": 626,
+   "word": "סליחה",
+   "count": 36
+  },
+  {
+   "rank": 627,
+   "word": "בגדים",
+   "count": 36
+  },
+  {
+   "rank": 628,
+   "word": "קורא",
+   "count": 36
+  },
+  {
+   "rank": 629,
+   "word": "תהיה",
+   "count": 36
+  },
+  {
+   "rank": 630,
+   "word": "חזקים",
+   "count": 36
+  },
+  {
+   "rank": 631,
+   "word": "שמעה",
+   "count": 36
+  },
+  {
+   "rank": 632,
+   "word": "יודעים",
+   "count": 36
+  },
+  {
+   "rank": 633,
+   "word": "חושבת",
+   "count": 36
+  },
+  {
+   "rank": 634,
+   "word": "ניסתה",
+   "count": 36
+  },
+  {
+   "rank": 635,
+   "word": "קש",
+   "count": 36
+  },
+  {
+   "rank": 636,
+   "word": "שאלו",
+   "count": 36
+  },
+  {
+   "rank": 637,
+   "word": "קן",
+   "count": 36
+  },
+  {
+   "rank": 638,
+   "word": "מוניה",
+   "count": 36
+  },
+  {
+   "rank": 639,
+   "word": "ידעה",
+   "count": 35
+  },
+  {
+   "rank": 640,
+   "word": "אחים",
+   "count": 35
+  },
+  {
+   "rank": 641,
+   "word": "יהיו",
+   "count": 35
+  },
+  {
+   "rank": 642,
+   "word": "רואים",
+   "count": 35
+  },
+  {
+   "rank": 643,
+   "word": "קריק",
+   "count": 35
+  },
+  {
+   "rank": 644,
+   "word": "אותנו",
+   "count": 35
+  },
+  {
+   "rank": 645,
+   "word": "כבשים",
+   "count": 35
+  },
+  {
+   "rank": 646,
+   "word": "חכה",
+   "count": 35
+  },
+  {
+   "rank": 647,
+   "word": "כולנו",
+   "count": 35
+  },
+  {
+   "rank": 648,
+   "word": "גור",
+   "count": 35
+  },
+  {
+   "rank": 649,
+   "word": "ירוקים",
+   "count": 35
+  },
+  {
+   "rank": 650,
+   "word": "אחרת",
+   "count": 35
+  },
+  {
+   "rank": 651,
+   "word": "כול",
+   "count": 35
+  },
+  {
+   "rank": 652,
+   "word": "טיפה",
+   "count": 35
+  },
+  {
+   "rank": 653,
+   "word": "להגיד",
+   "count": 35
+  },
+  {
+   "rank": 654,
+   "word": "טובים",
+   "count": 35
+  },
+  {
+   "rank": 655,
+   "word": "נחת",
+   "count": 35
+  },
+  {
+   "rank": 656,
+   "word": "טיק",
+   "count": 35
+  },
+  {
+   "rank": 657,
+   "word": "שמערל",
+   "count": 35
+  },
+  {
+   "rank": 658,
+   "word": "פעמון",
+   "count": 35
+  },
+  {
+   "rank": 659,
+   "word": "נחום",
+   "count": 35
+  },
+  {
+   "rank": 660,
+   "word": "דבש",
+   "count": 35
+  },
+  {
+   "rank": 661,
+   "word": "סיפורים",
+   "count": 35
+  },
+  {
+   "rank": 662,
+   "word": "ראנג",
+   "count": 35
+  },
+  {
+   "rank": 663,
+   "word": "חמה",
+   "count": 34
+  },
+  {
+   "rank": 664,
+   "word": "ללמוד",
+   "count": 34
+  },
+  {
+   "rank": 665,
+   "word": "פחות",
+   "count": 34
+  },
+  {
+   "rank": 666,
+   "word": "חבל",
+   "count": 34
+  },
+  {
+   "rank": 667,
+   "word": "שלישי",
+   "count": 34
+  },
+  {
+   "rank": 668,
+   "word": "שלם",
+   "count": 34
+  },
+  {
+   "rank": 669,
+   "word": "קווה",
+   "count": 34
+  },
+  {
+   "rank": 670,
+   "word": "רוב",
+   "count": 34
+  },
+  {
+   "rank": 671,
+   "word": "ענפים",
+   "count": 34
+  },
+  {
+   "rank": 672,
+   "word": "קשת",
+   "count": 34
+  },
+  {
+   "rank": 673,
+   "word": "עברו",
+   "count": 34
+  },
+  {
+   "rank": 674,
+   "word": "תוף",
+   "count": 34
+  },
+  {
+   "rank": 675,
+   "word": "ארון",
+   "count": 34
+  },
+  {
+   "rank": 676,
+   "word": "שיניים",
+   "count": 34
+  },
+  {
+   "rank": 677,
+   "word": "שירה",
+   "count": 34
+  },
+  {
+   "rank": 678,
+   "word": "פנס",
+   "count": 34
+  },
+  {
+   "rank": 679,
+   "word": "מיקה",
+   "count": 34
+  },
+  {
+   "rank": 680,
+   "word": "שבע",
+   "count": 33
+  },
+  {
+   "rank": 681,
+   "word": "תוך",
+   "count": 33
+  },
+  {
+   "rank": 682,
+   "word": "כבד",
+   "count": 33
+  },
+  {
+   "rank": 683,
+   "word": "ישבו",
+   "count": 33
+  },
+  {
+   "rank": 684,
+   "word": "לקחת",
+   "count": 33
+  },
+  {
+   "rank": 685,
+   "word": "התחילו",
+   "count": 33
+  },
+  {
+   "rank": 686,
+   "word": "תראי",
+   "count": 33
+  },
+  {
+   "rank": 687,
+   "word": "חומה",
+   "count": 33
+  },
+  {
+   "rank": 688,
+   "word": "טיפס",
+   "count": 33
+  },
+  {
+   "rank": 689,
+   "word": "נדנדה",
+   "count": 33
+  },
+  {
+   "rank": 690,
+   "word": "בוץ",
+   "count": 33
+  },
+  {
+   "rank": 691,
+   "word": "בואי",
+   "count": 33
+  },
+  {
+   "rank": 692,
+   "word": "שישי",
+   "count": 33
+  },
+  {
+   "rank": 693,
+   "word": "תיק",
+   "count": 33
+  },
+  {
+   "rank": 694,
+   "word": "זלמן",
+   "count": 33
+  },
+  {
+   "rank": 695,
+   "word": "חלל",
+   "count": 33
+  },
+  {
+   "rank": 696,
+   "word": "נשים",
+   "count": 32
+  },
+  {
+   "rank": 697,
+   "word": "תפוח",
+   "count": 32
+  },
+  {
+   "rank": 698,
+   "word": "סיפר",
+   "count": 32
+  },
+  {
+   "rank": 699,
+   "word": "ביקש",
+   "count": 32
+  },
+  {
+   "rank": 700,
+   "word": "הניח",
+   "count": 32
+  },
+  {
+   "rank": 701,
+   "word": "אדם",
+   "count": 32
+  },
+  {
+   "rank": 702,
+   "word": "התחלה",
+   "count": 32
+  },
+  {
+   "rank": 703,
+   "word": "ברור",
+   "count": 32
+  },
+  {
+   "rank": 704,
+   "word": "לעוף",
+   "count": 32
+  },
+  {
+   "rank": 705,
+   "word": "קדימה",
+   "count": 32
+  },
+  {
+   "rank": 706,
+   "word": "חיכה",
+   "count": 32
+  },
+  {
+   "rank": 707,
+   "word": "חוף",
+   "count": 32
+  },
+  {
+   "rank": 708,
+   "word": "מעיל",
+   "count": 32
+  },
+  {
+   "rank": 709,
+   "word": "נורה",
+   "count": 32
+  },
+  {
+   "rank": 710,
+   "word": "מצאה",
+   "count": 32
+  },
+  {
+   "rank": 711,
+   "word": "אמרתי",
+   "count": 32
+  },
+  {
+   "rank": 712,
+   "word": "ון",
+   "count": 32
+  },
+  {
+   "rank": 713,
+   "word": "עורב",
+   "count": 32
+  },
+  {
+   "rank": 714,
+   "word": "ישבה",
+   "count": 32
+  },
+  {
+   "rank": 715,
+   "word": "מיאו",
+   "count": 32
+  },
+  {
+   "rank": 716,
+   "word": "כחולים",
+   "count": 32
+  },
+  {
+   "rank": 717,
+   "word": "תנין",
+   "count": 32
+  },
+  {
+   "rank": 718,
+   "word": "ברל",
+   "count": 32
+  },
+  {
+   "rank": 719,
+   "word": "כתב",
+   "count": 32
+  },
+  {
+   "rank": 720,
+   "word": "צהובה",
+   "count": 32
+  },
+  {
+   "rank": 721,
+   "word": "עין",
+   "count": 32
+  },
+  {
+   "rank": 722,
+   "word": "סיבה",
+   "count": 32
+  },
+  {
+   "rank": 723,
+   "word": "כף",
+   "count": 32
+  },
+  {
+   "rank": 724,
+   "word": "פוף",
+   "count": 32
+  },
+  {
+   "rank": 725,
+   "word": "יואב",
+   "count": 32
+  },
+  {
+   "rank": 726,
+   "word": "צרור",
+   "count": 32
+  },
+  {
+   "rank": 727,
+   "word": "פאטמה",
+   "count": 32
+  },
+  {
+   "rank": 728,
+   "word": "שעה",
+   "count": 31
+  },
+  {
+   "rank": 729,
+   "word": "אנשי",
+   "count": 31
+  },
+  {
+   "rank": 730,
+   "word": "מלפפון",
+   "count": 31
+  },
+  {
+   "rank": 731,
+   "word": "בגלל",
+   "count": 31
+  },
+  {
+   "rank": 732,
+   "word": "אסור",
+   "count": 31
+  },
+  {
+   "rank": 733,
+   "word": "נתנה",
+   "count": 31
+  },
+  {
+   "rank": 734,
+   "word": "רע",
+   "count": 31
+  },
+  {
+   "rank": 735,
+   "word": "עפר",
+   "count": 31
+  },
+  {
+   "rank": 736,
+   "word": "הכניס",
+   "count": 31
+  },
+  {
+   "rank": 737,
+   "word": "קפצה",
+   "count": 31
+  },
+  {
+   "rank": 738,
+   "word": "עליהם",
+   "count": 31
+  },
+  {
+   "rank": 739,
+   "word": "כרית",
+   "count": 31
+  },
+  {
+   "rank": 740,
+   "word": "שנייה",
+   "count": 31
+  },
+  {
+   "rank": 741,
+   "word": "ענקית",
+   "count": 31
+  },
+  {
+   "rank": 742,
+   "word": "דף",
+   "count": 31
+  },
+  {
+   "rank": 743,
+   "word": "לחזור",
+   "count": 31
+  },
+  {
+   "rank": 744,
+   "word": "אגם",
+   "count": 31
+  },
+  {
+   "rank": 745,
+   "word": "לשחות",
+   "count": 31
+  },
+  {
+   "rank": 746,
+   "word": "הגיעה",
+   "count": 31
+  },
+  {
+   "rank": 747,
+   "word": "קרץ",
+   "count": 31
+  },
+  {
+   "rank": 748,
+   "word": "אנה",
+   "count": 31
+  },
+  {
+   "rank": 749,
+   "word": "נמר",
+   "count": 31
+  },
+  {
+   "rank": 750,
+   "word": "נורא",
+   "count": 31
+  },
+  {
+   "rank": 751,
+   "word": "זרקה",
+   "count": 31
+  },
+  {
+   "rank": 752,
+   "word": "קאוויה",
+   "count": 31
+  },
+  {
+   "rank": 753,
+   "word": "טעים",
+   "count": 30
+  },
+  {
+   "rank": 754,
+   "word": "מוזר",
+   "count": 30
+  },
+  {
+   "rank": 755,
+   "word": "ברח",
+   "count": 30
+  },
+  {
+   "rank": 756,
+   "word": "יצחק",
+   "count": 30
+  },
+  {
+   "rank": 757,
+   "word": "נגמר",
+   "count": 30
+  },
+  {
+   "rank": 758,
+   "word": "עמדו",
+   "count": 30
+  },
+  {
+   "rank": 759,
+   "word": "זחל",
+   "count": 30
+  },
+  {
+   "rank": 760,
+   "word": "פרח",
+   "count": 30
+  },
+  {
+   "rank": 761,
+   "word": "אהב",
+   "count": 30
+  },
+  {
+   "rank": 762,
+   "word": "מתי",
+   "count": 30
+  },
+  {
+   "rank": 763,
+   "word": "צועק",
+   "count": 30
+  },
+  {
+   "rank": 764,
+   "word": "הב",
+   "count": 30
+  },
+  {
+   "rank": 765,
+   "word": "נאנח",
+   "count": 30
+  },
+  {
+   "rank": 766,
+   "word": "הרגישה",
+   "count": 30
+  },
+  {
+   "rank": 767,
+   "word": "טיפ",
+   "count": 30
+  },
+  {
+   "rank": 768,
+   "word": "יוצא",
+   "count": 30
+  },
+  {
+   "rank": 769,
+   "word": "דב",
+   "count": 30
+  },
+  {
+   "rank": 770,
+   "word": "דרורית",
+   "count": 30
+  },
+  {
+   "rank": 771,
+   "word": "פנימה",
+   "count": 29
+  },
+  {
+   "rank": 772,
+   "word": "עומד",
+   "count": 29
+  },
+  {
+   "rank": 773,
+   "word": "נצצו",
+   "count": 29
+  },
+  {
+   "rank": 774,
+   "word": "עיניו",
+   "count": 29
+  },
+  {
+   "rank": 775,
+   "word": "עולם",
+   "count": 29
+  },
+  {
+   "rank": 776,
+   "word": "קפוץ",
+   "count": 29
+  },
+  {
+   "rank": 777,
+   "word": "צמח",
+   "count": 29
+  },
+  {
+   "rank": 778,
+   "word": "וג",
+   "count": 29
+  },
+  {
+   "rank": 779,
+   "word": "נקי",
+   "count": 29
+  },
+  {
+   "rank": 780,
+   "word": "חזקה",
+   "count": 29
+  },
+  {
+   "rank": 781,
+   "word": "אחותי",
+   "count": 29
+  },
+  {
+   "rank": 782,
+   "word": "סגול",
+   "count": 29
+  },
+  {
+   "rank": 783,
+   "word": "בננות",
+   "count": 29
+  },
+  {
+   "rank": 784,
+   "word": "נמלים",
+   "count": 29
+  },
+  {
+   "rank": 785,
+   "word": "מאיר",
+   "count": 29
+  },
+  {
+   "rank": 786,
+   "word": "רעם",
+   "count": 29
+  },
+  {
+   "rank": 787,
+   "word": "הידד",
+   "count": 29
+  },
+  {
+   "rank": 788,
+   "word": "ואבוי",
+   "count": 29
+  },
+  {
+   "rank": 789,
+   "word": "נייר",
+   "count": 29
+  },
+  {
+   "rank": 790,
+   "word": "מטרייה",
+   "count": 29
+  },
+  {
+   "rank": 791,
+   "word": "בלון",
+   "count": 29
+  },
+  {
+   "rank": 792,
+   "word": "משך",
+   "count": 29
+  },
+  {
+   "rank": 793,
+   "word": "עשיו",
+   "count": 29
+  },
+  {
+   "rank": 794,
+   "word": "חוני",
+   "count": 29
+  },
+  {
+   "rank": 795,
+   "word": "לוסי",
+   "count": 29
+  },
+  {
+   "rank": 796,
+   "word": "מזג",
+   "count": 29
+  },
+  {
+   "rank": 797,
+   "word": "בכפר",
+   "count": 28
+  },
+  {
+   "rank": 798,
+   "word": "קשר",
+   "count": 28
+  },
+  {
+   "rank": 799,
+   "word": "איתו",
+   "count": 28
+  },
+  {
+   "rank": 800,
+   "word": "גבוהים",
+   "count": 28
+  },
+  {
+   "rank": 801,
+   "word": "פרצוף",
+   "count": 28
+  },
+  {
+   "rank": 802,
+   "word": "קפצו",
+   "count": 28
+  },
+  {
+   "rank": 803,
+   "word": "פרות",
+   "count": 28
+  },
+  {
+   "rank": 804,
+   "word": "ארוחה",
+   "count": 28
+  },
+  {
+   "rank": 805,
+   "word": "מלאה",
+   "count": 28
+  },
+  {
+   "rank": 806,
+   "word": "פרי",
+   "count": 28
+  },
+  {
+   "rank": 807,
+   "word": "ענבים",
+   "count": 28
+  },
+  {
+   "rank": 808,
+   "word": "עשב",
+   "count": 28
+  },
+  {
+   "rank": 809,
+   "word": "תוכי",
+   "count": 28
+  },
+  {
+   "rank": 810,
+   "word": "יורד",
+   "count": 28
+  },
+  {
+   "rank": 811,
+   "word": "נשימה",
+   "count": 28
+  },
+  {
+   "rank": 812,
+   "word": "כבוד",
+   "count": 28
+  },
+  {
+   "rank": 813,
+   "word": "יק",
+   "count": 28
+  },
+  {
+   "rank": 814,
+   "word": "נרות",
+   "count": 28
+  },
+  {
+   "rank": 815,
+   "word": "חיכתה",
+   "count": 28
+  },
+  {
+   "rank": 816,
+   "word": "לרקוד",
+   "count": 28
+  },
+  {
+   "rank": 817,
+   "word": "דומה",
+   "count": 28
+  },
+  {
+   "rank": 818,
+   "word": "שלף",
+   "count": 28
+  },
+  {
+   "rank": 819,
+   "word": "ראדיה",
+   "count": 28
+  },
+  {
+   "rank": 820,
+   "word": "כד",
+   "count": 27
+  },
+  {
+   "rank": 821,
+   "word": "שמעו",
+   "count": 27
+  },
+  {
+   "rank": 822,
+   "word": "בעדינות",
+   "count": 27
+  },
+  {
+   "rank": 823,
+   "word": "ארמון",
+   "count": 27
+  },
+  {
+   "rank": 824,
+   "word": "תיבה",
+   "count": 27
+  },
+  {
+   "rank": 825,
+   "word": "הוריד",
+   "count": 27
+  },
+  {
+   "rank": 826,
+   "word": "עליי",
+   "count": 27
+  },
+  {
+   "rank": 827,
+   "word": "מצרים",
+   "count": 27
+  },
+  {
+   "rank": 828,
+   "word": "הצליח",
+   "count": 27
+  },
+  {
+   "rank": 829,
+   "word": "ישנה",
+   "count": 27
+  },
+  {
+   "rank": 830,
+   "word": "חמש",
+   "count": 27
+  },
+  {
+   "rank": 831,
+   "word": "שמעתי",
+   "count": 27
+  },
+  {
+   "rank": 832,
+   "word": "שוחה",
+   "count": 27
+  },
+  {
+   "rank": 833,
+   "word": "גרה",
+   "count": 27
+  },
+  {
+   "rank": 834,
+   "word": "קופצת",
+   "count": 27
+  },
+  {
+   "rank": 835,
+   "word": "שביל",
+   "count": 27
+  },
+  {
+   "rank": 836,
+   "word": "לוח",
+   "count": 27
+  },
+  {
+   "rank": 837,
+   "word": "מסתכלת",
+   "count": 27
+  },
+  {
+   "rank": 838,
+   "word": "הביאו",
+   "count": 27
+  },
+  {
+   "rank": 839,
+   "word": "יהושע",
+   "count": 27
+  },
+  {
+   "rank": 840,
+   "word": "דודו",
+   "count": 27
+  },
+  {
+   "rank": 841,
+   "word": "עברה",
+   "count": 27
+  },
+  {
+   "rank": 842,
+   "word": "דבורה",
+   "count": 27
+  },
+  {
+   "rank": 843,
+   "word": "ציירה",
+   "count": 27
+  },
+  {
+   "rank": 844,
+   "word": "בינטי",
+   "count": 27
+  },
+  {
+   "rank": 845,
+   "word": "ראגו",
+   "count": 27
+  },
+  {
+   "rank": 846,
+   "word": "גוםגום",
+   "count": 27
+  },
+  {
+   "rank": 847,
+   "word": "רעד",
+   "count": 26
+  },
+  {
+   "rank": 848,
+   "word": "ביס",
+   "count": 26
+  },
+  {
+   "rank": 849,
+   "word": "עשתה",
+   "count": 26
+  },
+  {
+   "rank": 850,
+   "word": "עלתה",
+   "count": 26
+  },
+  {
+   "rank": 851,
+   "word": "ארבעים",
+   "count": 26
+  },
+  {
+   "rank": 852,
+   "word": "הפסיק",
+   "count": 26
+  },
+  {
+   "rank": 853,
+   "word": "שכנים",
+   "count": 26
+  },
+  {
+   "rank": 854,
+   "word": "דחף",
+   "count": 26
+  },
+  {
+   "rank": 855,
+   "word": "וואו",
+   "count": 26
+  },
+  {
+   "rank": 856,
+   "word": "לקנות",
+   "count": 26
+  },
+  {
+   "rank": 857,
+   "word": "לגמרי",
+   "count": 26
+  },
+  {
+   "rank": 858,
+   "word": "התעורר",
+   "count": 26
+  },
+  {
+   "rank": 859,
+   "word": "חיבוק",
+   "count": 26
+  },
+  {
+   "rank": 860,
+   "word": "רצים",
+   "count": 26
+  },
+  {
+   "rank": 861,
+   "word": "יושבת",
+   "count": 26
+  },
+  {
+   "rank": 862,
+   "word": "חנות",
+   "count": 26
+  },
+  {
+   "rank": 863,
+   "word": "ירוקה",
+   "count": 26
+  },
+  {
+   "rank": 864,
+   "word": "לטפס",
+   "count": 26
+  },
+  {
+   "rank": 865,
+   "word": "חברות",
+   "count": 26
+  },
+  {
+   "rank": 866,
+   "word": "הודו",
+   "count": 26
+  },
+  {
+   "rank": 867,
+   "word": "קרש",
+   "count": 26
+  },
+  {
+   "rank": 868,
+   "word": "הגוף",
+   "count": 26
+  },
+  {
+   "rank": 869,
+   "word": "ראית",
+   "count": 26
+  },
+  {
+   "rank": 870,
+   "word": "מרי",
+   "count": 26
+  },
+  {
+   "rank": 871,
+   "word": "טיטלמאוס",
+   "count": 26
+  },
+  {
+   "rank": 872,
+   "word": "יקו",
+   "count": 26
+  },
+  {
+   "rank": 873,
+   "word": "ייייי",
+   "count": 26
+  },
+  {
+   "rank": 874,
+   "word": "ירקות",
+   "count": 25
+  },
+  {
+   "rank": 875,
+   "word": "מצאתי",
+   "count": 25
+  },
+  {
+   "rank": 876,
+   "word": "אוכלים",
+   "count": 25
+  },
+  {
+   "rank": 877,
+   "word": "למד",
+   "count": 25
+  },
+  {
+   "rank": 878,
+   "word": "ראו",
+   "count": 25
+  },
+  {
+   "rank": 879,
+   "word": "נלך",
+   "count": 25
+  },
+  {
+   "rank": 880,
+   "word": "פרעה",
+   "count": 25
+  },
+  {
+   "rank": 881,
+   "word": "נשם",
+   "count": 25
+  },
+  {
+   "rank": 882,
+   "word": "לרדת",
+   "count": 25
+  },
+  {
+   "rank": 883,
+   "word": "עייף",
+   "count": 25
+  },
+  {
+   "rank": 884,
+   "word": "עצר",
+   "count": 25
+  },
+  {
+   "rank": 885,
+   "word": "עצב",
+   "count": 25
+  },
+  {
+   "rank": 886,
+   "word": "עלי",
+   "count": 25
+  },
+  {
+   "rank": 887,
+   "word": "מוקדם",
+   "count": 25
+  },
+  {
+   "rank": 888,
+   "word": "שרו",
+   "count": 25
+  },
+  {
+   "rank": 889,
+   "word": "כוס",
+   "count": 25
+  },
+  {
+   "rank": 890,
+   "word": "סוכר",
+   "count": 25
+  },
+  {
+   "rank": 891,
+   "word": "כתף",
+   "count": 25
+  },
+  {
+   "rank": 892,
+   "word": "לידה",
+   "count": 25
+  },
+  {
+   "rank": 893,
+   "word": "שמלה",
+   "count": 25
+  },
+  {
+   "rank": 894,
+   "word": "פתחה",
+   "count": 25
+  },
+  {
+   "rank": 895,
+   "word": "תראה",
+   "count": 25
+  },
+  {
+   "rank": 896,
+   "word": "שבוע",
+   "count": 25
+  },
+  {
+   "rank": 897,
+   "word": "מממ",
+   "count": 25
+  },
+  {
+   "rank": 898,
+   "word": "תוכל",
+   "count": 25
+  },
+  {
+   "rank": 899,
+   "word": "אמיתי",
+   "count": 25
+  },
+  {
+   "rank": 900,
+   "word": "דינג",
+   "count": 25
+  },
+  {
+   "rank": 901,
+   "word": "חולה",
+   "count": 25
+  },
+  {
+   "rank": 902,
+   "word": "שמעון",
+   "count": 25
+  },
+  {
+   "rank": 903,
+   "word": "טרה",
+   "count": 25
+  },
+  {
+   "rank": 904,
+   "word": "עשיר",
+   "count": 25
+  },
+  {
+   "rank": 905,
+   "word": "זכוכית",
+   "count": 25
+  },
+  {
+   "rank": 906,
+   "word": "אמל",
+   "count": 25
+  },
+  {
+   "rank": 907,
+   "word": "לחכות",
+   "count": 24
+  },
+  {
+   "rank": 908,
+   "word": "לתת",
+   "count": 24
+  },
+  {
+   "rank": 909,
+   "word": "פני",
+   "count": 24
+  },
+  {
+   "rank": 910,
+   "word": "חזרו",
+   "count": 24
+  },
+  {
+   "rank": 911,
+   "word": "קערה",
+   "count": 24
+  },
+  {
+   "rank": 912,
+   "word": "קיבל",
+   "count": 24
+  },
+  {
+   "rank": 913,
+   "word": "מוכן",
+   "count": 24
+  },
+  {
+   "rank": 914,
+   "word": "סביבה",
+   "count": 24
+  },
+  {
+   "rank": 915,
+   "word": "וה",
+   "count": 24
+  },
+  {
+   "rank": 916,
+   "word": "כתר",
+   "count": 24
+  },
+  {
+   "rank": 917,
+   "word": "אהיה",
+   "count": 24
+  },
+  {
+   "rank": 918,
+   "word": "שק",
+   "count": 24
+  },
+  {
+   "rank": 919,
+   "word": "יהודה",
+   "count": 24
+  },
+  {
+   "rank": 920,
+   "word": "תן",
+   "count": 24
+  },
+  {
+   "rank": 921,
+   "word": "אנאנסי",
+   "count": 24
+  },
+  {
+   "rank": 922,
+   "word": "דאגה",
+   "count": 24
+  },
+  {
+   "rank": 923,
+   "word": "גבוהה",
+   "count": 24
+  },
+  {
+   "rank": 924,
+   "word": "בטוח",
+   "count": 24
+  },
+  {
+   "rank": 925,
+   "word": "גירד",
+   "count": 24
+  },
+  {
+   "rank": 926,
+   "word": "תגיד",
+   "count": 24
+  },
+  {
+   "rank": 927,
+   "word": "מסתכל",
+   "count": 24
+  },
+  {
+   "rank": 928,
+   "word": "מרגישה",
+   "count": 24
+  },
+  {
+   "rank": 929,
+   "word": "חתונה",
+   "count": 24
+  },
+  {
+   "rank": 930,
+   "word": "חורף",
+   "count": 24
+  },
+  {
+   "rank": 931,
+   "word": "מתוקה",
+   "count": 24
+  },
+  {
+   "rank": 932,
+   "word": "עייפה",
+   "count": 24
+  },
+  {
+   "rank": 933,
+   "word": "ריקה",
+   "count": 24
+  },
+  {
+   "rank": 934,
+   "word": "יר",
+   "count": 24
+  },
+  {
+   "rank": 935,
+   "word": "פטיש",
+   "count": 24
+  },
+  {
+   "rank": 936,
+   "word": "פרוסה",
+   "count": 24
+  },
+  {
+   "rank": 937,
+   "word": "שבט",
+   "count": 24
+  },
+  {
+   "rank": 938,
+   "word": "סופי",
+   "count": 24
+  },
+  {
+   "rank": 939,
+   "word": "בד",
+   "count": 24
+  },
+  {
+   "rank": 940,
+   "word": "דירא",
+   "count": 24
+  },
+  {
+   "rank": 941,
+   "word": "גמביר",
+   "count": 24
+  },
+  {
+   "rank": 942,
+   "word": "טססק",
+   "count": 24
+  },
+  {
+   "rank": 943,
+   "word": "הצליחה",
+   "count": 23
+  },
+  {
+   "rank": 944,
+   "word": "פלופ",
+   "count": 23
+  },
+  {
+   "rank": 945,
+   "word": "שלח",
+   "count": 23
+  },
+  {
+   "rank": 946,
+   "word": "לספור",
+   "count": 23
+  },
+  {
+   "rank": 947,
+   "word": "איתך",
+   "count": 23
+  },
+  {
+   "rank": 948,
+   "word": "חיה",
+   "count": 23
+  },
+  {
+   "rank": 949,
+   "word": "זבוב",
+   "count": 23
+  },
+  {
+   "rank": 950,
+   "word": "קנה",
+   "count": 23
+  },
+  {
+   "rank": 951,
+   "word": "צועקים",
+   "count": 23
+  },
+  {
+   "rank": 952,
+   "word": "לשאול",
+   "count": 23
+  },
+  {
+   "rank": 953,
+   "word": "מגיע",
+   "count": 23
+  },
+  {
+   "rank": 954,
+   "word": "עגולה",
+   "count": 23
+  },
+  {
+   "rank": 955,
+   "word": "ממתקים",
+   "count": 23
+  },
+  {
+   "rank": 956,
+   "word": "דייסה",
+   "count": 23
+  },
+  {
+   "rank": 957,
+   "word": "רטוב",
+   "count": 23
+  },
+  {
+   "rank": 958,
+   "word": "רביעי",
+   "count": 23
+  },
+  {
+   "rank": 959,
+   "word": "מקומות",
+   "count": 23
+  },
+  {
+   "rank": 960,
+   "word": "ריק",
+   "count": 23
+  },
+  {
+   "rank": 961,
+   "word": "סובב",
+   "count": 23
+  },
+  {
+   "rank": 962,
+   "word": "רחב",
+   "count": 23
+  },
+  {
+   "rank": 963,
+   "word": "צרה",
+   "count": 23
+  },
+  {
+   "rank": 964,
+   "word": "פילים",
+   "count": 23
+  },
+  {
+   "rank": 965,
+   "word": "שחורה",
+   "count": 23
+  },
+  {
+   "rank": 966,
+   "word": "צנצנת",
+   "count": 23
+  },
+  {
+   "rank": 967,
+   "word": "שומע",
+   "count": 23
+  },
+  {
+   "rank": 968,
+   "word": "אווזה",
+   "count": 23
+  },
+  {
+   "rank": 969,
+   "word": "תאנה",
+   "count": 23
+  },
+  {
+   "rank": 970,
+   "word": "ח",
+   "count": 23
+  },
+  {
+   "rank": 971,
+   "word": "מבוזה",
+   "count": 23
+  },
+  {
+   "rank": 972,
+   "word": "עצור",
+   "count": 22
+  },
+  {
+   "rank": 973,
+   "word": "אכלו",
+   "count": 22
+  },
+  {
+   "rank": 974,
+   "word": "חתיכה",
+   "count": 22
+  },
+  {
+   "rank": 975,
+   "word": "פירור",
+   "count": 22
+  },
+  {
+   "rank": 976,
+   "word": "כולן",
+   "count": 22
+  },
+  {
+   "rank": 977,
+   "word": "אלף",
+   "count": 22
+  },
+  {
+   "rank": 978,
+   "word": "רבים",
+   "count": 22
+  },
+  {
+   "rank": 979,
+   "word": "מצחיק",
+   "count": 22
+  },
+  {
+   "rank": 980,
+   "word": "הו",
+   "count": 22
+  },
+  {
+   "rank": 981,
+   "word": "זזה",
+   "count": 22
+  },
+  {
+   "rank": 982,
+   "word": "לשמוע",
+   "count": 22
+  },
+  {
+   "rank": 983,
+   "word": "קצר",
+   "count": 22
+  },
+  {
+   "rank": 984,
+   "word": "צבים",
+   "count": 22
+  },
+  {
+   "rank": 985,
+   "word": "ניסה",
+   "count": 22
+  },
+  {
+   "rank": 986,
+   "word": "קוראת",
+   "count": 22
+  },
+  {
+   "rank": 987,
+   "word": "מקור",
+   "count": 22
+  },
+  {
+   "rank": 988,
+   "word": "רועה",
+   "count": 22
+  },
+  {
+   "rank": 989,
+   "word": "שתל",
+   "count": 22
+  },
+  {
+   "rank": 990,
+   "word": "שקים",
+   "count": 22
+  },
+  {
+   "rank": 991,
+   "word": "אורז",
+   "count": 22
+  },
+  {
+   "rank": 992,
+   "word": "צוחק",
+   "count": 22
+  },
+  {
+   "rank": 993,
+   "word": "איכר",
+   "count": 22
+  },
+  {
+   "rank": 994,
+   "word": "תחנה",
+   "count": 22
+  },
+  {
+   "rank": 995,
+   "word": "הביאה",
+   "count": 22
+  },
+  {
+   "rank": 996,
+   "word": "גב",
+   "count": 22
+  },
+  {
+   "rank": 997,
+   "word": "מנהג",
+   "count": 22
+  },
+  {
+   "rank": 998,
+   "word": "ריבה",
+   "count": 22
+  },
+  {
+   "rank": 999,
+   "word": "החזיר",
+   "count": 22
+  },
+  {
+   "rank": 1000,
+   "word": "סוליקה",
+   "count": 22
+  },
+  {
+   "rank": 1001,
+   "word": "זבל",
+   "count": 22
+  },
+  {
+   "rank": 1002,
+   "word": "חשבו",
+   "count": 21
+  },
+  {
+   "rank": 1003,
+   "word": "מטבח",
+   "count": 21
+  },
+  {
+   "rank": 1004,
+   "word": "ידעו",
+   "count": 21
+  },
+  {
+   "rank": 1005,
+   "word": "קחו",
+   "count": 21
+  },
+  {
+   "rank": 1006,
+   "word": "אחורה",
+   "count": 21
+  },
+  {
+   "rank": 1007,
+   "word": "לבקר",
+   "count": 21
+  },
+  {
+   "rank": 1008,
+   "word": "אמת",
+   "count": 21
+  },
+  {
+   "rank": 1009,
+   "word": "בכתה",
+   "count": 21
+  },
+  {
+   "rank": 1010,
+   "word": "מצאו",
+   "count": 21
+  },
+  {
+   "rank": 1011,
+   "word": "דמעות",
+   "count": 21
+  },
+  {
+   "rank": 1012,
+   "word": "מילא",
+   "count": 21
+  },
+  {
+   "rank": 1013,
+   "word": "טיול",
+   "count": 21
+  },
+  {
+   "rank": 1014,
+   "word": "נוסעים",
+   "count": 21
+  },
+  {
+   "rank": 1015,
+   "word": "הברכיים",
+   "count": 21
+  },
+  {
+   "rank": 1016,
+   "word": "נכנסה",
+   "count": 21
+  },
+  {
+   "rank": 1017,
+   "word": "בננה",
+   "count": 21
+  },
+  {
+   "rank": 1018,
+   "word": "ארנבים",
+   "count": 21
+  },
+  {
+   "rank": 1019,
+   "word": "קטנטן",
+   "count": 21
+  },
+  {
+   "rank": 1020,
+   "word": "שאלות",
+   "count": 21
+  },
+  {
+   "rank": 1021,
+   "word": "מוכנה",
+   "count": 21
+  },
+  {
+   "rank": 1022,
+   "word": "משחק",
+   "count": 21
+  },
+  {
+   "rank": 1023,
+   "word": "אצל",
+   "count": 21
+  },
+  {
+   "rank": 1024,
+   "word": "התחבא",
+   "count": 21
+  },
+  {
+   "rank": 1025,
+   "word": "אוזן",
+   "count": 21
+  },
+  {
+   "rank": 1026,
+   "word": "פו",
+   "count": 21
+  },
+  {
+   "rank": 1027,
+   "word": "לאיבוד",
+   "count": 21
+  },
+  {
+   "rank": 1028,
+   "word": "תפס",
+   "count": 21
+  },
+  {
+   "rank": 1029,
+   "word": "זוז",
+   "count": 21
+  },
+  {
+   "rank": 1030,
+   "word": "אפור",
+   "count": 21
+  },
+  {
+   "rank": 1031,
+   "word": "מטבע",
+   "count": 21
+  },
+  {
+   "rank": 1032,
+   "word": "טיף",
+   "count": 21
+  },
+  {
+   "rank": 1033,
+   "word": "שלולית",
+   "count": 21
+  },
+  {
+   "rank": 1034,
+   "word": "תלמידים",
+   "count": 21
+  },
+  {
+   "rank": 1035,
+   "word": "עשו",
+   "count": 21
+  },
+  {
+   "rank": 1036,
+   "word": "כנסת",
+   "count": 21
+  },
+  {
+   "rank": 1037,
+   "word": "מדרש",
+   "count": 21
+  },
+  {
+   "rank": 1038,
+   "word": "סערה",
+   "count": 21
+  },
+  {
+   "rank": 1039,
+   "word": "קצות",
+   "count": 21
+  },
+  {
+   "rank": 1040,
+   "word": "גנב",
+   "count": 21
+  },
+  {
+   "rank": 1041,
+   "word": "עמוקה",
+   "count": 21
+  },
+  {
+   "rank": 1042,
+   "word": "הפך",
+   "count": 21
+  },
+  {
+   "rank": 1043,
+   "word": "שעון",
+   "count": 21
+  },
+  {
+   "rank": 1044,
+   "word": "נחל",
+   "count": 21
+  },
+  {
+   "rank": 1045,
+   "word": "כוכב",
+   "count": 21
+  },
+  {
+   "rank": 1046,
+   "word": "עקיבא",
+   "count": 21
+  },
+  {
+   "rank": 1047,
+   "word": "מתחבא",
+   "count": 21
+  },
+  {
+   "rank": 1048,
+   "word": "בהאבו",
+   "count": 21
+  },
+  {
+   "rank": 1049,
+   "word": "לוקו",
+   "count": 21
+  },
+  {
+   "rank": 1050,
+   "word": "נאני",
+   "count": 21
+  },
+  {
+   "rank": 1051,
+   "word": "יפים",
+   "count": 20
+  },
+  {
+   "rank": 1052,
+   "word": "גבינה",
+   "count": 20
+  },
+  {
+   "rank": 1053,
+   "word": "סעודה",
+   "count": 20
+  },
+  {
+   "rank": 1054,
+   "word": "יושב",
+   "count": 20
+  },
+  {
+   "rank": 1055,
+   "word": "נבהל",
+   "count": 20
+  },
+  {
+   "rank": 1056,
+   "word": "חמישה",
+   "count": 20
+  },
+  {
+   "rank": 1057,
+   "word": "פתוח",
+   "count": 20
+  },
+  {
+   "rank": 1058,
+   "word": "בשבילך",
+   "count": 20
+  },
+  {
+   "rank": 1059,
+   "word": "צוחקים",
+   "count": 20
+  },
+  {
+   "rank": 1060,
+   "word": "נמצא",
+   "count": 20
+  },
+  {
+   "rank": 1061,
+   "word": "אליי",
+   "count": 20
+  },
+  {
+   "rank": 1062,
+   "word": "בינתיים",
+   "count": 20
+  },
+  {
+   "rank": 1063,
+   "word": "עצמי",
+   "count": 20
+  },
+  {
+   "rank": 1064,
+   "word": "הולדת",
+   "count": 20
+  },
+  {
+   "rank": 1065,
+   "word": "מחייכת",
+   "count": 20
+  },
+  {
+   "rank": 1066,
+   "word": "חרקים",
+   "count": 20
+  },
+  {
+   "rank": 1067,
+   "word": "דשא",
+   "count": 20
+  },
+  {
+   "rank": 1068,
+   "word": "נהדר",
+   "count": 20
+  },
+  {
+   "rank": 1069,
+   "word": "נראית",
+   "count": 20
+  },
+  {
+   "rank": 1070,
+   "word": "מרגיש",
+   "count": 20
+  },
+  {
+   "rank": 1071,
+   "word": "ז",
+   "count": 20
+  },
+  {
+   "rank": 1072,
+   "word": "חיכו",
+   "count": 20
+  },
+  {
+   "rank": 1073,
+   "word": "אכלה",
+   "count": 20
+  },
+  {
+   "rank": 1074,
+   "word": "כולו",
+   "count": 20
+  },
+  {
+   "rank": 1075,
+   "word": "סימן",
+   "count": 20
+  },
+  {
+   "rank": 1076,
+   "word": "חיפשתי",
+   "count": 20
+  },
+  {
+   "rank": 1077,
+   "word": "עוזר",
+   "count": 20
+  },
+  {
+   "rank": 1078,
+   "word": "קופץ",
+   "count": 20
+  },
+  {
+   "rank": 1079,
+   "word": "מאיה",
+   "count": 20
+  },
+  {
+   "rank": 1080,
+   "word": "גדי",
+   "count": 20
+  },
+  {
+   "rank": 1081,
+   "word": "יבוא",
+   "count": 20
+  },
+  {
+   "rank": 1082,
+   "word": "סבלנות",
+   "count": 20
+  },
+  {
+   "rank": 1083,
+   "word": "לחשו",
+   "count": 20
+  },
+  {
+   "rank": 1084,
+   "word": "הצביע",
+   "count": 20
+  },
+  {
+   "rank": 1085,
+   "word": "הרי",
+   "count": 20
+  },
+  {
+   "rank": 1086,
+   "word": "ארבעה",
+   "count": 20
+  },
+  {
+   "rank": 1087,
+   "word": "לאורך",
+   "count": 20
+  },
+  {
+   "rank": 1088,
+   "word": "דומים",
+   "count": 20
+  },
+  {
+   "rank": 1089,
+   "word": "הכתפיים",
+   "count": 20
+  },
+  {
+   "rank": 1090,
+   "word": "יצורים",
+   "count": 20
+  },
+  {
+   "rank": 1091,
+   "word": "מדרגות",
+   "count": 20
+  },
+  {
+   "rank": 1092,
+   "word": "איתה",
+   "count": 20
+  },
+  {
+   "rank": 1093,
+   "word": "גבס",
+   "count": 20
+  },
+  {
+   "rank": 1094,
+   "word": "כדאי",
+   "count": 20
+  },
+  {
+   "rank": 1095,
+   "word": "פיהוק",
+   "count": 20
+  },
+  {
+   "rank": 1096,
+   "word": "לעבוד",
+   "count": 20
+  },
+  {
+   "rank": 1097,
+   "word": "צבה",
+   "count": 20
+  },
+  {
+   "rank": 1098,
+   "word": "למקרה",
+   "count": 20
+  },
+  {
+   "rank": 1099,
+   "word": "פיצ",
+   "count": 20
+  },
+  {
+   "rank": 1100,
+   "word": "סבנה",
+   "count": 20
+  },
+  {
+   "rank": 1101,
+   "word": "אאי",
+   "count": 20
+  },
+  {
+   "rank": 1102,
+   "word": "תיאו",
+   "count": 20
+  },
+  {
+   "rank": 1103,
+   "word": "משחקת",
+   "count": 19
+  },
+  {
+   "rank": 1104,
+   "word": "קיבלה",
+   "count": 19
+  },
+  {
+   "rank": 1105,
+   "word": "ידעתי",
+   "count": 19
+  },
+  {
+   "rank": 1106,
+   "word": "עגבנייה",
+   "count": 19
+  },
+  {
+   "rank": 1107,
+   "word": "אורח",
+   "count": 19
+  },
+  {
+   "rank": 1108,
+   "word": "סוד",
+   "count": 19
+  },
+  {
+   "rank": 1109,
+   "word": "פעמיים",
+   "count": 19
+  },
+  {
+   "rank": 1110,
+   "word": "נכדים",
+   "count": 19
+  },
+  {
+   "rank": 1111,
+   "word": "עצי",
+   "count": 19
+  },
+  {
+   "rank": 1112,
+   "word": "אתן",
+   "count": 19
+  },
+  {
+   "rank": 1113,
+   "word": "תרנגולות",
+   "count": 19
+  },
+  {
+   "rank": 1114,
+   "word": "שונה",
+   "count": 19
+  },
+  {
+   "rank": 1115,
+   "word": "עלו",
+   "count": 19
+  },
+  {
+   "rank": 1116,
+   "word": "שכב",
+   "count": 19
+  },
+  {
+   "rank": 1117,
+   "word": "קוקו",
+   "count": 19
+  },
+  {
+   "rank": 1118,
+   "word": "שאלתי",
+   "count": 19
+  },
+  {
+   "rank": 1119,
+   "word": "יבש",
+   "count": 19
+  },
+  {
+   "rank": 1120,
+   "word": "תפוזים",
+   "count": 19
+  },
+  {
+   "rank": 1121,
+   "word": "א",
+   "count": 19
+  },
+  {
+   "rank": 1122,
+   "word": "צעדים",
+   "count": 19
+  },
+  {
+   "rank": 1123,
+   "word": "כאב",
+   "count": 19
+  },
+  {
+   "rank": 1124,
+   "word": "חזה",
+   "count": 19
+  },
+  {
+   "rank": 1125,
+   "word": "משחקים",
+   "count": 19
+  },
+  {
+   "rank": 1126,
+   "word": "הפתעה",
+   "count": 19
+  },
+  {
+   "rank": 1127,
+   "word": "ברווזים",
+   "count": 19
+  },
+  {
+   "rank": 1128,
+   "word": "ארוכות",
+   "count": 19
+  },
+  {
+   "rank": 1129,
+   "word": "מורה",
+   "count": 19
+  },
+  {
+   "rank": 1130,
+   "word": "אוף",
+   "count": 19
+  },
+  {
+   "rank": 1131,
+   "word": "פלאש",
+   "count": 19
+  },
+  {
+   "rank": 1132,
+   "word": "בוכה",
+   "count": 19
+  },
+  {
+   "rank": 1133,
+   "word": "חיפשו",
+   "count": 19
+  },
+  {
+   "rank": 1134,
+   "word": "ערימה",
+   "count": 19
+  },
+  {
+   "rank": 1135,
+   "word": "תסתכל",
+   "count": 19
+  },
+  {
+   "rank": 1136,
+   "word": "עידו",
+   "count": 19
+  },
+  {
+   "rank": 1137,
+   "word": "קופסת",
+   "count": 19
+  },
+  {
+   "rank": 1138,
+   "word": "המשכן",
+   "count": 19
+  },
+  {
+   "rank": 1139,
+   "word": "פנחס",
+   "count": 19
+  },
+  {
+   "rank": 1140,
+   "word": "שבעים",
+   "count": 19
+  },
+  {
+   "rank": 1141,
+   "word": "קנים",
+   "count": 19
+  },
+  {
+   "rank": 1142,
+   "word": "זרח",
+   "count": 19
+  },
+  {
+   "rank": 1143,
+   "word": "מלכה",
+   "count": 19
+  },
+  {
+   "rank": 1144,
+   "word": "אורות",
+   "count": 19
+  },
+  {
+   "rank": 1145,
+   "word": "חיטה",
+   "count": 19
+  },
+  {
+   "rank": 1146,
+   "word": "חיבקה",
+   "count": 19
+  },
+  {
+   "rank": 1147,
+   "word": "רבקה",
+   "count": 19
+  },
+  {
+   "rank": 1148,
+   "word": "חללית",
+   "count": 19
+  },
+  {
+   "rank": 1149,
+   "word": "נילה",
+   "count": 19
+  },
+  {
+   "rank": 1150,
+   "word": "הארמדילו",
+   "count": 19
+  },
+  {
+   "rank": 1151,
+   "word": "ינו",
+   "count": 19
+  },
+  {
+   "rank": 1152,
+   "word": "עצרו",
+   "count": 18
+  },
+  {
+   "rank": 1153,
+   "word": "נשף",
+   "count": 18
+  },
+  {
+   "rank": 1154,
+   "word": "שתק",
+   "count": 18
+  },
+  {
+   "rank": 1155,
+   "word": "איתם",
+   "count": 18
+  },
+  {
+   "rank": 1156,
+   "word": "נתנו",
+   "count": 18
+  },
+  {
+   "rank": 1157,
+   "word": "גרו",
+   "count": 18
+  },
+  {
+   "rank": 1158,
+   "word": "האהוב",
+   "count": 18
+  },
+  {
+   "rank": 1159,
+   "word": "צפרדעים",
+   "count": 18
+  },
+  {
+   "rank": 1160,
+   "word": "המשיכה",
+   "count": 18
+  },
+  {
+   "rank": 1161,
+   "word": "עמוד",
+   "count": 18
+  },
+  {
+   "rank": 1162,
+   "word": "נמוך",
+   "count": 18
+  },
+  {
+   "rank": 1163,
+   "word": "רבה",
+   "count": 18
+  },
+  {
+   "rank": 1164,
+   "word": "כלבים",
+   "count": 18
+  },
+  {
+   "rank": 1165,
+   "word": "בשבילי",
+   "count": 18
+  },
+  {
+   "rank": 1166,
+   "word": "רקדו",
+   "count": 18
+  },
+  {
+   "rank": 1167,
+   "word": "עזים",
+   "count": 18
+  },
+  {
+   "rank": 1168,
+   "word": "שמאלה",
+   "count": 18
+  },
+  {
+   "rank": 1169,
+   "word": "תפוחי",
+   "count": 18
+  },
+  {
+   "rank": 1170,
+   "word": "כדורגל",
+   "count": 18
+  },
+  {
+   "rank": 1171,
+   "word": "לעבור",
+   "count": 18
+  },
+  {
+   "rank": 1172,
+   "word": "רכבת",
+   "count": 18
+  },
+  {
+   "rank": 1173,
+   "word": "החליט",
+   "count": 18
+  },
+  {
+   "rank": 1174,
+   "word": "רוצי",
+   "count": 18
+  },
+  {
+   "rank": 1175,
+   "word": "כפות",
+   "count": 18
+  },
+  {
+   "rank": 1176,
+   "word": "אוכלת",
+   "count": 18
+  },
+  {
+   "rank": 1177,
+   "word": "נשארו",
+   "count": 18
+  },
+  {
+   "rank": 1178,
+   "word": "גאה",
+   "count": 18
+  },
+  {
+   "rank": 1179,
+   "word": "שתיל",
+   "count": 18
+  },
+  {
+   "rank": 1180,
+   "word": "אלא",
+   "count": 18
+  },
+  {
+   "rank": 1181,
+   "word": "שירים",
+   "count": 18
+  },
+  {
+   "rank": 1182,
+   "word": "ווסי",
+   "count": 18
+  },
+  {
+   "rank": 1183,
+   "word": "דרכו",
+   "count": 18
+  },
+  {
+   "rank": 1184,
+   "word": "יקר",
+   "count": 18
+  },
+  {
+   "rank": 1185,
+   "word": "שרים",
+   "count": 18
+  },
+  {
+   "rank": 1186,
+   "word": "גרגר",
+   "count": 18
+  },
+  {
+   "rank": 1187,
+   "word": "חתולים",
+   "count": 18
+  },
+  {
+   "rank": 1188,
+   "word": "תשובה",
+   "count": 18
+  },
+  {
+   "rank": 1189,
+   "word": "מחאו",
+   "count": 18
+  },
+  {
+   "rank": 1190,
+   "word": "דק",
+   "count": 18
+  },
+  {
+   "rank": 1191,
+   "word": "התקרה",
+   "count": 18
+  },
+  {
+   "rank": 1192,
+   "word": "מטאטא",
+   "count": 18
+  },
+  {
+   "rank": 1193,
+   "word": "מגפיים",
+   "count": 18
+  },
+  {
+   "rank": 1194,
+   "word": "כמובן",
+   "count": 18
+  },
+  {
+   "rank": 1195,
+   "word": "רחוקה",
+   "count": 18
+  },
+  {
+   "rank": 1196,
+   "word": "טיח",
+   "count": 18
+  },
+  {
+   "rank": 1197,
+   "word": "לרכוב",
+   "count": 18
+  },
+  {
+   "rank": 1198,
+   "word": "רקד",
+   "count": 18
+  },
+  {
+   "rank": 1199,
+   "word": "בי",
+   "count": 18
+  },
+  {
+   "rank": 1200,
+   "word": "תמרינדי",
+   "count": 18
+  },
+  {
+   "rank": 1201,
+   "word": "עצובה",
+   "count": 18
+  },
+  {
+   "rank": 1202,
+   "word": "זרע",
+   "count": 18
+  },
+  {
+   "rank": 1203,
+   "word": "ינג",
+   "count": 18
+  },
+  {
+   "rank": 1204,
+   "word": "צבי",
+   "count": 18
+  },
+  {
+   "rank": 1205,
+   "word": "קרנפית",
+   "count": 18
+  },
+  {
+   "rank": 1206,
+   "word": "סאמי",
+   "count": 18
+  },
+  {
+   "rank": 1207,
+   "word": "שדות",
+   "count": 17
+  },
+  {
+   "rank": 1208,
+   "word": "זרעים",
+   "count": 17
+  },
+  {
+   "rank": 1209,
+   "word": "חשוך",
+   "count": 17
+  },
+  {
+   "rank": 1210,
+   "word": "חכמה",
+   "count": 17
+  },
+  {
+   "rank": 1211,
+   "word": "ההורים",
+   "count": 17
+  },
+  {
+   "rank": 1212,
+   "word": "משכו",
+   "count": 17
+  },
+  {
+   "rank": 1213,
+   "word": "אומה",
+   "count": 17
+  },
+  {
+   "rank": 1214,
+   "word": "ממני",
+   "count": 17
+  },
+  {
+   "rank": 1215,
+   "word": "עדר",
+   "count": 17
+  },
+  {
+   "rank": 1216,
+   "word": "רגיל",
+   "count": 17
+  },
+  {
+   "rank": 1217,
+   "word": "התמלא",
+   "count": 17
+  },
+  {
+   "rank": 1218,
+   "word": "אחי",
+   "count": 17
+  },
+  {
+   "rank": 1219,
+   "word": "אתכם",
+   "count": 17
+  },
+  {
+   "rank": 1220,
+   "word": "לנסות",
+   "count": 17
+  },
+  {
+   "rank": 1221,
+   "word": "לצעוק",
+   "count": 17
+  },
+  {
+   "rank": 1222,
+   "word": "טיפסה",
+   "count": 17
+  },
+  {
+   "rank": 1223,
+   "word": "עזר",
+   "count": 17
+  },
+  {
+   "rank": 1224,
+   "word": "כביסה",
+   "count": 17
+  },
+  {
+   "rank": 1225,
+   "word": "בועות",
+   "count": 17
+  },
+  {
+   "rank": 1226,
+   "word": "ימינה",
+   "count": 17
+  },
+  {
+   "rank": 1227,
+   "word": "מוכנים",
+   "count": 17
+  },
+  {
+   "rank": 1228,
+   "word": "חיפש",
+   "count": 17
+  },
+  {
+   "rank": 1229,
+   "word": "מתחיל",
+   "count": 17
+  },
+  {
+   "rank": 1230,
+   "word": "יופי",
+   "count": 17
+  },
+  {
+   "rank": 1231,
+   "word": "בלונים",
+   "count": 17
+  },
+  {
+   "rank": 1232,
+   "word": "זקנה",
+   "count": 17
+  },
+  {
+   "rank": 1233,
+   "word": "היית",
+   "count": 17
+  },
+  {
+   "rank": 1234,
+   "word": "לוקח",
+   "count": 17
+  },
+  {
+   "rank": 1235,
+   "word": "בונים",
+   "count": 17
+  },
+  {
+   "rank": 1236,
+   "word": "ווש",
+   "count": 17
+  },
+  {
+   "rank": 1237,
+   "word": "נכונה",
+   "count": 17
+  },
+  {
+   "rank": 1238,
+   "word": "אדומים",
+   "count": 17
+  },
+  {
+   "rank": 1239,
+   "word": "זקנים",
+   "count": 17
+  },
+  {
+   "rank": 1240,
+   "word": "עיגול",
+   "count": 17
+  },
+  {
+   "rank": 1241,
+   "word": "צלצל",
+   "count": 17
+  },
+  {
+   "rank": 1242,
+   "word": "פתחו",
+   "count": 17
+  },
+  {
+   "rank": 1243,
+   "word": "פלא",
+   "count": 17
+  },
+  {
+   "rank": 1244,
+   "word": "תינוקות",
+   "count": 17
+  },
+  {
+   "rank": 1245,
+   "word": "הכיכר",
+   "count": 17
+  },
+  {
+   "rank": 1246,
+   "word": "סיבוב",
+   "count": 17
+  },
+  {
+   "rank": 1247,
+   "word": "בצורת",
+   "count": 17
+  },
+  {
+   "rank": 1248,
+   "word": "באים",
+   "count": 17
+  },
+  {
+   "rank": 1249,
+   "word": "לחץ",
+   "count": 17
+  },
+  {
+   "rank": 1250,
+   "word": "לאסוף",
+   "count": 17
+  },
+  {
+   "rank": 1251,
+   "word": "טובות",
+   "count": 17
+  },
+  {
+   "rank": 1252,
+   "word": "דולי",
+   "count": 17
+  },
+  {
+   "rank": 1253,
+   "word": "נשמה",
+   "count": 17
+  },
+  {
+   "rank": 1254,
+   "word": "אעזור",
+   "count": 17
+  },
+  {
+   "rank": 1255,
+   "word": "זזז",
+   "count": 17
+  },
+  {
+   "rank": 1256,
+   "word": "מקלות",
+   "count": 17
+  },
+  {
+   "rank": 1257,
+   "word": "גודל",
+   "count": 17
+  },
+  {
+   "rank": 1258,
+   "word": "אחות",
+   "count": 17
+  },
+  {
+   "rank": 1259,
+   "word": "קולות",
+   "count": 17
+  },
+  {
+   "rank": 1260,
+   "word": "אלון",
+   "count": 17
+  },
+  {
+   "rank": 1261,
+   "word": "מאגר",
+   "count": 17
+  },
+  {
+   "rank": 1262,
+   "word": "התרבוש",
+   "count": 17
+  },
+  {
+   "rank": 1263,
+   "word": "נופיקי",
+   "count": 17
+  },
+  {
+   "rank": 1264,
+   "word": "דליה",
+   "count": 17
+  },
+  {
+   "rank": 1265,
+   "word": "זויה",
+   "count": 17
+  },
+  {
+   "rank": 1266,
+   "word": "עאמר",
+   "count": 17
+  },
+  {
+   "rank": 1267,
+   "word": "לוויתן",
+   "count": 17
+  },
+  {
+   "rank": 1268,
+   "word": "אבנה",
+   "count": 17
+  },
+  {
+   "rank": 1269,
+   "word": "צמחים",
+   "count": 16
+  },
+  {
+   "rank": 1270,
+   "word": "רעבה",
+   "count": 16
+  },
+  {
+   "rank": 1271,
+   "word": "סתם",
+   "count": 16
+  },
+  {
+   "rank": 1272,
+   "word": "שלט",
+   "count": 16
+  },
+  {
+   "rank": 1273,
+   "word": "עומדים",
+   "count": 16
+  },
+  {
+   "rank": 1274,
+   "word": "אורחים",
+   "count": 16
+  },
+  {
+   "rank": 1275,
+   "word": "אחיו",
+   "count": 16
+  },
+  {
+   "rank": 1276,
+   "word": "התפלל",
+   "count": 16
+  },
+  {
+   "rank": 1277,
+   "word": "יוצאים",
+   "count": 16
+  },
+  {
+   "rank": 1278,
+   "word": "שיחים",
+   "count": 16
+  },
+  {
+   "rank": 1279,
+   "word": "אליהם",
+   "count": 16
+  },
+  {
+   "rank": 1280,
+   "word": "ירושלים",
+   "count": 16
+  },
+  {
+   "rank": 1281,
+   "word": "תעשה",
+   "count": 16
+  },
+  {
+   "rank": 1282,
+   "word": "טף",
+   "count": 16
+  },
+  {
+   "rank": 1283,
+   "word": "רקדה",
+   "count": 16
+  },
+  {
+   "rank": 1284,
+   "word": "חולצה",
+   "count": 16
+  },
+  {
+   "rank": 1285,
+   "word": "נוצץ",
+   "count": 16
+  },
+  {
+   "rank": 1286,
+   "word": "משכה",
+   "count": 16
+  },
+  {
+   "rank": 1287,
+   "word": "לכיוון",
+   "count": 16
+  },
+  {
+   "rank": 1288,
+   "word": "עפו",
+   "count": 16
+  },
+  {
+   "rank": 1289,
+   "word": "זמזם",
+   "count": 16
+  },
+  {
+   "rank": 1290,
+   "word": "חייב",
+   "count": 16
+  },
+  {
+   "rank": 1291,
+   "word": "כועס",
+   "count": 16
+  },
+  {
+   "rank": 1292,
+   "word": "פסים",
+   "count": 16
+  },
+  {
+   "rank": 1293,
+   "word": "חסר",
+   "count": 16
+  },
+  {
+   "rank": 1294,
+   "word": "ונגל",
+   "count": 16
+  },
+  {
+   "rank": 1295,
+   "word": "חלקים",
+   "count": 16
+  },
+  {
+   "rank": 1296,
+   "word": "נופף",
+   "count": 16
+  },
+  {
+   "rank": 1297,
+   "word": "שבלול",
+   "count": 16
+  },
+  {
+   "rank": 1298,
+   "word": "דובון",
+   "count": 16
+  },
+  {
+   "rank": 1299,
+   "word": "חייבת",
+   "count": 16
+  },
+  {
+   "rank": 1300,
+   "word": "מכה",
+   "count": 16
+  },
+  {
+   "rank": 1301,
+   "word": "עפרונות",
+   "count": 16
+  },
+  {
+   "rank": 1302,
+   "word": "להיכנס",
+   "count": 16
+  },
+  {
+   "rank": 1303,
+   "word": "קרים",
+   "count": 16
+  },
+  {
+   "rank": 1304,
+   "word": "אכפת",
+   "count": 16
+  },
+  {
+   "rank": 1305,
+   "word": "לכפר",
+   "count": 16
+  },
+  {
+   "rank": 1306,
+   "word": "שבעה",
+   "count": 16
+  },
+  {
+   "rank": 1307,
+   "word": "אחרון",
+   "count": 16
+  },
+  {
+   "rank": 1308,
+   "word": "האחרונה",
+   "count": 16
+  },
+  {
+   "rank": 1309,
+   "word": "צוחקת",
+   "count": 16
+  },
+  {
+   "rank": 1310,
+   "word": "ישנים",
+   "count": 16
+  },
+  {
+   "rank": 1311,
+   "word": "עומר",
+   "count": 16
+  },
+  {
+   "rank": 1312,
+   "word": "דגדג",
+   "count": 16
+  },
+  {
+   "rank": 1313,
+   "word": "סירה",
+   "count": 16
+  },
+  {
+   "rank": 1314,
+   "word": "טיפות",
+   "count": 16
+  },
+  {
+   "rank": 1315,
+   "word": "צמר",
+   "count": 16
+  },
+  {
+   "rank": 1316,
+   "word": "חלמאים",
+   "count": 16
+  },
+  {
+   "rank": 1317,
+   "word": "מגיעים",
+   "count": 16
+  },
+  {
+   "rank": 1318,
+   "word": "זאב",
+   "count": 16
+  },
+  {
+   "rank": 1319,
+   "word": "סרגל",
+   "count": 16
+  },
+  {
+   "rank": 1320,
+   "word": "חייכו",
+   "count": 16
+  },
+  {
+   "rank": 1321,
+   "word": "פי",
+   "count": 16
+  },
+  {
+   "rank": 1322,
+   "word": "כפתור",
+   "count": 16
+  },
+  {
+   "rank": 1323,
+   "word": "מיוחדת",
+   "count": 16
+  },
+  {
+   "rank": 1324,
+   "word": "מנסה",
+   "count": 16
+  },
+  {
+   "rank": 1325,
+   "word": "מוצא",
+   "count": 16
+  },
+  {
+   "rank": 1326,
+   "word": "מחפש",
+   "count": 16
+  },
+  {
+   "rank": 1327,
+   "word": "כמוני",
+   "count": 16
+  },
+  {
+   "rank": 1328,
+   "word": "פח",
+   "count": 16
+  },
+  {
+   "rank": 1329,
+   "word": "החליטה",
+   "count": 16
+  },
+  {
+   "rank": 1330,
+   "word": "שן",
+   "count": 16
+  },
+  {
+   "rank": 1331,
+   "word": "אפרוחים",
+   "count": 16
+  },
+  {
+   "rank": 1332,
+   "word": "גלידה",
+   "count": 16
+  },
+  {
+   "rank": 1333,
+   "word": "גלים",
+   "count": 16
+  },
+  {
+   "rank": 1334,
+   "word": "בריכה",
+   "count": 16
+  },
+  {
+   "rank": 1335,
+   "word": "מיכל",
+   "count": 16
+  },
+  {
+   "rank": 1336,
+   "word": "צימוק",
+   "count": 16
+  },
+  {
+   "rank": 1337,
+   "word": "הגביר",
+   "count": 16
+  },
+  {
+   "rank": 1338,
+   "word": "ארמן",
+   "count": 16
+  },
+  {
+   "rank": 1339,
+   "word": "גורו",
+   "count": 16
+  },
+  {
+   "rank": 1340,
+   "word": "ממטה",
+   "count": 16
+  },
+  {
+   "rank": 1341,
+   "word": "גאורי",
+   "count": 16
+  },
+  {
+   "rank": 1342,
+   "word": "אננד",
+   "count": 16
+  },
+  {
+   "rank": 1343,
+   "word": "וינקי",
+   "count": 16
+  },
+  {
+   "rank": 1344,
+   "word": "מאחור",
+   "count": 15
+  },
+  {
+   "rank": 1345,
+   "word": "מכסה",
+   "count": 15
+  },
+  {
+   "rank": 1346,
+   "word": "זר",
+   "count": 15
+  },
+  {
+   "rank": 1347,
+   "word": "ניגש",
+   "count": 15
+  },
+  {
+   "rank": 1348,
+   "word": "לעלות",
+   "count": 15
+  },
+  {
+   "rank": 1349,
+   "word": "קשור",
+   "count": 15
+  },
+  {
+   "rank": 1350,
+   "word": "לשתות",
+   "count": 15
+  },
+  {
+   "rank": 1351,
+   "word": "התנדנד",
+   "count": 15
+  },
+  {
+   "rank": 1352,
+   "word": "אחרות",
+   "count": 15
+  },
+  {
+   "rank": 1353,
+   "word": "חי",
+   "count": 15
+  },
+  {
+   "rank": 1354,
+   "word": "שמחים",
+   "count": 15
+  },
+  {
+   "rank": 1355,
+   "word": "רוץ",
+   "count": 15
+  },
+  {
+   "rank": 1356,
+   "word": "ספסל",
+   "count": 15
+  },
+  {
+   "rank": 1357,
+   "word": "צהובות",
+   "count": 15
+  },
+  {
+   "rank": 1358,
+   "word": "חורים",
+   "count": 15
+  },
+  {
+   "rank": 1359,
+   "word": "נהג",
+   "count": 15
+  },
+  {
+   "rank": 1360,
+   "word": "שעות",
+   "count": 15
+  },
+  {
+   "rank": 1361,
+   "word": "נופל",
+   "count": 15
+  },
+  {
+   "rank": 1362,
+   "word": "נותן",
+   "count": 15
+  },
+  {
+   "rank": 1363,
+   "word": "שיחקו",
+   "count": 15
+  },
+  {
+   "rank": 1364,
+   "word": "צר",
+   "count": 15
+  },
+  {
+   "rank": 1365,
+   "word": "הפוך",
+   "count": 15
+  },
+  {
+   "rank": 1366,
+   "word": "דאג",
+   "count": 15
+  },
+  {
+   "rank": 1367,
+   "word": "זרק",
+   "count": 15
+  },
+  {
+   "rank": 1368,
+   "word": "חלונות",
+   "count": 15
+  },
+  {
+   "rank": 1369,
+   "word": "המדף",
+   "count": 15
+  },
+  {
+   "rank": 1370,
+   "word": "פסח",
+   "count": 15
+  },
+  {
+   "rank": 1371,
+   "word": "נועם",
+   "count": 15
+  },
+  {
+   "rank": 1372,
+   "word": "כיסה",
+   "count": 15
+  },
+  {
+   "rank": 1373,
+   "word": "סינר",
+   "count": 15
+  },
+  {
+   "rank": 1374,
+   "word": "עלינו",
+   "count": 15
+  },
+  {
+   "rank": 1375,
+   "word": "אדים",
+   "count": 15
+  },
+  {
+   "rank": 1376,
+   "word": "דלי",
+   "count": 15
+  },
+  {
+   "rank": 1377,
+   "word": "עגולות",
+   "count": 15
+  },
+  {
+   "rank": 1378,
+   "word": "נוצה",
+   "count": 15
+  },
+  {
+   "rank": 1379,
+   "word": "לנשום",
+   "count": 15
+  },
+  {
+   "rank": 1380,
+   "word": "פתק",
+   "count": 15
+  },
+  {
+   "rank": 1381,
+   "word": "עצה",
+   "count": 15
+  },
+  {
+   "rank": 1382,
+   "word": "אדומות",
+   "count": 15
+  },
+  {
+   "rank": 1383,
+   "word": "כריות",
+   "count": 15
+  },
+  {
+   "rank": 1384,
+   "word": "להקה",
+   "count": 15
+  },
+  {
+   "rank": 1385,
+   "word": "נהייתה",
+   "count": 15
+  },
+  {
+   "rank": 1386,
+   "word": "במורד",
+   "count": 15
+  },
+  {
+   "rank": 1387,
+   "word": "נקודות",
+   "count": 15
+  },
+  {
+   "rank": 1388,
+   "word": "חיפושית",
+   "count": 15
+  },
+  {
+   "rank": 1389,
+   "word": "ביתן",
+   "count": 15
+  },
+  {
+   "rank": 1390,
+   "word": "סאלה",
+   "count": 15
+  },
+  {
+   "rank": 1391,
+   "word": "התיישבה",
+   "count": 15
+  },
+  {
+   "rank": 1392,
+   "word": "דקות",
+   "count": 15
+  },
+  {
+   "rank": 1393,
+   "word": "אורי",
+   "count": 15
+  },
+  {
+   "rank": 1394,
+   "word": "אבו",
+   "count": 15
+  },
+  {
+   "rank": 1395,
+   "word": "תחרות",
+   "count": 15
+  },
+  {
+   "rank": 1396,
+   "word": "ביני",
+   "count": 15
+  },
+  {
+   "rank": 1397,
+   "word": "נכדה",
+   "count": 15
+  },
+  {
+   "rank": 1398,
+   "word": "רחמן",
+   "count": 15
+  },
+  {
+   "rank": 1399,
+   "word": "דיה",
+   "count": 15
+  },
+  {
+   "rank": 1400,
+   "word": "בהימה",
+   "count": 15
+  },
+  {
+   "rank": 1401,
+   "word": "אחיה",
+   "count": 14
+  },
+  {
+   "rank": 1402,
+   "word": "לדעת",
+   "count": 14
+  },
+  {
+   "rank": 1403,
+   "word": "בזכות",
+   "count": 14
+  },
+  {
+   "rank": 1404,
+   "word": "אישה",
+   "count": 14
+  },
+  {
+   "rank": 1405,
+   "word": "אתמול",
+   "count": 14
+  },
+  {
+   "rank": 1406,
+   "word": "הוציאה",
+   "count": 14
+  },
+  {
+   "rank": 1407,
+   "word": "עגבניות",
+   "count": 14
+  },
+  {
+   "rank": 1408,
+   "word": "האמין",
+   "count": 14
+  },
+  {
+   "rank": 1409,
+   "word": "זית",
+   "count": 14
+  },
+  {
+   "rank": 1410,
+   "word": "מפחיד",
+   "count": 14
+  },
+  {
+   "rank": 1411,
+   "word": "צעיר",
+   "count": 14
+  },
+  {
+   "rank": 1412,
+   "word": "בכה",
+   "count": 14
+  },
+  {
+   "rank": 1413,
+   "word": "מתנות",
+   "count": 14
+  },
+  {
+   "rank": 1414,
+   "word": "יפות",
+   "count": 14
+  },
+  {
+   "rank": 1415,
+   "word": "הושיט",
+   "count": 14
+  },
+  {
+   "rank": 1416,
+   "word": "נחמד",
+   "count": 14
+  },
+  {
+   "rank": 1417,
+   "word": "סלעים",
+   "count": 14
+  },
+  {
+   "rank": 1418,
+   "word": "נראתה",
+   "count": 14
+  },
+  {
+   "rank": 1419,
+   "word": "הג",
+   "count": 14
+  },
+  {
+   "rank": 1420,
+   "word": "רזה",
+   "count": 14
+  },
+  {
+   "rank": 1421,
+   "word": "טעם",
+   "count": 14
+  },
+  {
+   "rank": 1422,
+   "word": "שקית",
+   "count": 14
+  },
+  {
+   "rank": 1423,
+   "word": "יושבים",
+   "count": 14
+  },
+  {
+   "rank": 1424,
+   "word": "טעימה",
+   "count": 14
+  },
+  {
+   "rank": 1425,
+   "word": "אדון",
+   "count": 14
+  },
+  {
+   "rank": 1426,
+   "word": "נוצות",
+   "count": 14
+  },
+  {
+   "rank": 1427,
+   "word": "צבעוניים",
+   "count": 14
+  },
+  {
+   "rank": 1428,
+   "word": "השאיר",
+   "count": 14
+  },
+  {
+   "rank": 1429,
+   "word": "כעסה",
+   "count": 14
+  },
+  {
+   "rank": 1430,
+   "word": "שותה",
+   "count": 14
+  },
+  {
+   "rank": 1431,
+   "word": "ציווה",
+   "count": 14
+  },
+  {
+   "rank": 1432,
+   "word": "קלה",
+   "count": 14
+  },
+  {
+   "rank": 1433,
+   "word": "נותנת",
+   "count": 14
+  },
+  {
+   "rank": 1434,
+   "word": "צבוע",
+   "count": 14
+  },
+  {
+   "rank": 1435,
+   "word": "חושבים",
+   "count": 14
+  },
+  {
+   "rank": 1436,
+   "word": "לוחש",
+   "count": 14
+  },
+  {
+   "rank": 1437,
+   "word": "תירס",
+   "count": 14
+  },
+  {
+   "rank": 1438,
+   "word": "פגש",
+   "count": 14
+  },
+  {
+   "rank": 1439,
+   "word": "ברזל",
+   "count": 14
+  },
+  {
+   "rank": 1440,
+   "word": "שווה",
+   "count": 14
+  },
+  {
+   "rank": 1441,
+   "word": "טראח",
+   "count": 14
+  },
+  {
+   "rank": 1442,
+   "word": "טעות",
+   "count": 14
+  },
+  {
+   "rank": 1443,
+   "word": "קפא",
+   "count": 14
+  },
+  {
+   "rank": 1444,
+   "word": "גלגל",
+   "count": 14
+  },
+  {
+   "rank": 1445,
+   "word": "לומדים",
+   "count": 14
+  },
+  {
+   "rank": 1446,
+   "word": "הבטחה",
+   "count": 14
+  },
+  {
+   "rank": 1447,
+   "word": "חמים",
+   "count": 14
+  },
+  {
+   "rank": 1448,
+   "word": "גבי",
+   "count": 14
+  },
+  {
+   "rank": 1449,
+   "word": "הציצו",
+   "count": 14
+  },
+  {
+   "rank": 1450,
+   "word": "עבה",
+   "count": 14
+  },
+  {
+   "rank": 1451,
+   "word": "פלאפ",
+   "count": 14
+  },
+  {
+   "rank": 1452,
+   "word": "זהוב",
+   "count": 14
+  },
+  {
+   "rank": 1453,
+   "word": "שותל",
+   "count": 14
+  },
+  {
+   "rank": 1454,
+   "word": "מתוקים",
+   "count": 14
+  },
+  {
+   "rank": 1455,
+   "word": "נדבק",
+   "count": 14
+  },
+  {
+   "rank": 1456,
+   "word": "דמא",
+   "count": 14
+  },
+  {
+   "rank": 1457,
+   "word": "אליעזר",
+   "count": 14
+  },
+  {
+   "rank": 1458,
+   "word": "הדליק",
+   "count": 14
+  },
+  {
+   "rank": 1459,
+   "word": "קורים",
+   "count": 14
+  },
+  {
+   "rank": 1460,
+   "word": "נחשים",
+   "count": 14
+  },
+  {
+   "rank": 1461,
+   "word": "וזי",
+   "count": 14
+  },
+  {
+   "rank": 1462,
+   "word": "ננסה",
+   "count": 14
+  },
+  {
+   "rank": 1463,
+   "word": "כפתורים",
+   "count": 14
+  },
+  {
+   "rank": 1464,
+   "word": "צהובים",
+   "count": 14
+  },
+  {
+   "rank": 1465,
+   "word": "טיגי",
+   "count": 14
+  },
+  {
+   "rank": 1466,
+   "word": "וינקל",
+   "count": 14
+  },
+  {
+   "rank": 1467,
+   "word": "קסון",
+   "count": 14
+  },
+  {
+   "rank": 1468,
+   "word": "צמא",
+   "count": 14
+  },
+  {
+   "rank": 1469,
+   "word": "הזיז",
+   "count": 14
+  },
+  {
+   "rank": 1470,
+   "word": "מרגלית",
+   "count": 14
+  },
+  {
+   "rank": 1471,
+   "word": "גריני",
+   "count": 14
+  },
+  {
+   "rank": 1472,
+   "word": "עפים",
+   "count": 14
+  },
+  {
+   "rank": 1473,
+   "word": "בנתה",
+   "count": 14
+  },
+  {
+   "rank": 1474,
+   "word": "נין",
+   "count": 14
+  },
+  {
+   "rank": 1475,
+   "word": "יטו",
+   "count": 14
+  },
+  {
+   "rank": 1476,
+   "word": "גאות",
+   "count": 14
+  },
+  {
+   "rank": 1477,
+   "word": "התייש",
+   "count": 14
+  },
+  {
+   "rank": 1478,
+   "word": "סונה",
+   "count": 14
+  },
+  {
+   "rank": 1479,
+   "word": "פאיו",
+   "count": 14
+  },
+  {
+   "rank": 1480,
+   "word": "לחמנייה",
+   "count": 14
+  },
+  {
+   "rank": 1481,
+   "word": "לולו",
+   "count": 14
+  },
+  {
+   "rank": 1482,
+   "word": "שונים",
+   "count": 14
+  },
+  {
+   "rank": 1483,
+   "word": "אמיש",
+   "count": 14
+  },
+  {
+   "rank": 1484,
+   "word": "רונה",
+   "count": 14
+  },
+  {
+   "rank": 1485,
+   "word": "ונגארי",
+   "count": 13
+  },
+  {
+   "rank": 1486,
+   "word": "קטנטנים",
+   "count": 13
+  },
+  {
+   "rank": 1487,
+   "word": "תעזור",
+   "count": 13
+  },
+  {
+   "rank": 1488,
+   "word": "לימדה",
+   "count": 13
+  },
+  {
+   "rank": 1489,
+   "word": "בפליאה",
+   "count": 13
+  },
+  {
+   "rank": 1490,
+   "word": "נפלו",
+   "count": 13
+  },
+  {
+   "rank": 1491,
+   "word": "אשר",
+   "count": 13
+  },
+  {
+   "rank": 1492,
+   "word": "רעים",
+   "count": 13
+  },
+  {
+   "rank": 1493,
+   "word": "נגע",
+   "count": 13
+  },
+  {
+   "rank": 1494,
+   "word": "מזבח",
+   "count": 13
+  },
+  {
+   "rank": 1495,
+   "word": "לגלות",
+   "count": 13
+  },
+  {
+   "rank": 1496,
+   "word": "גמלים",
+   "count": 13
+  },
+  {
+   "rank": 1497,
+   "word": "נפנפה",
+   "count": 13
+  },
+  {
+   "rank": 1498,
+   "word": "רכות",
+   "count": 13
+  },
+  {
+   "rank": 1499,
+   "word": "הצוואר",
+   "count": 13
+  },
+  {
+   "rank": 1500,
+   "word": "הלכתי",
+   "count": 13
+  },
+  {
+   "rank": 1501,
+   "word": "חשבתי",
+   "count": 13
+  },
+  {
+   "rank": 1502,
+   "word": "לטייל",
+   "count": 13
+  },
+  {
+   "rank": 1503,
+   "word": "עשית",
+   "count": 13
+  },
+  {
+   "rank": 1504,
+   "word": "תפוחים",
+   "count": 13
+  },
+  {
+   "rank": 1505,
+   "word": "מסתכלים",
+   "count": 13
+  },
+  {
+   "rank": 1506,
+   "word": "תלוי",
+   "count": 13
+  },
+  {
+   "rank": 1507,
+   "word": "חתיכת",
+   "count": 13
+  },
+  {
+   "rank": 1508,
+   "word": "ברחה",
+   "count": 13
+  },
+  {
+   "rank": 1509,
+   "word": "ב",
+   "count": 13
+  },
+  {
+   "rank": 1510,
+   "word": "מסתובב",
+   "count": 13
+  },
+  {
+   "rank": 1511,
+   "word": "חדשות",
+   "count": 13
+  },
+  {
+   "rank": 1512,
+   "word": "עיפרון",
+   "count": 13
+  },
+  {
+   "rank": 1513,
+   "word": "אגה",
+   "count": 13
+  },
+  {
+   "rank": 1514,
+   "word": "קרניים",
+   "count": 13
+  },
+  {
+   "rank": 1515,
+   "word": "קיקה",
+   "count": 13
+  },
+  {
+   "rank": 1516,
+   "word": "נוכל",
+   "count": 13
+  },
+  {
+   "rank": 1517,
+   "word": "כלבלב",
+   "count": 13
+  },
+  {
+   "rank": 1518,
+   "word": "דליים",
+   "count": 13
+  },
+  {
+   "rank": 1519,
+   "word": "חוזרים",
+   "count": 13
+  },
+  {
+   "rank": 1520,
+   "word": "חוזר",
+   "count": 13
+  },
+  {
+   "rank": 1521,
+   "word": "מבקש",
+   "count": 13
+  },
+  {
+   "rank": 1522,
+   "word": "שכח",
+   "count": 13
+  },
+  {
+   "rank": 1523,
+   "word": "היי",
+   "count": 13
+  },
+  {
+   "rank": 1524,
+   "word": "ממשיך",
+   "count": 13
+  },
+  {
+   "rank": 1525,
+   "word": "בלופ",
+   "count": 13
+  },
+  {
+   "rank": 1526,
+   "word": "גמל",
+   "count": 13
+  },
+  {
+   "rank": 1527,
+   "word": "צלחות",
+   "count": 13
+  },
+  {
+   "rank": 1528,
+   "word": "האיר",
+   "count": 13
+  },
+  {
+   "rank": 1529,
+   "word": "ארוכים",
+   "count": 13
+  },
+  {
+   "rank": 1530,
+   "word": "אחריהם",
+   "count": 13
+  },
+  {
+   "rank": 1531,
+   "word": "עובר",
+   "count": 13
+  },
+  {
+   "rank": 1532,
+   "word": "פרווה",
+   "count": 13
+  },
+  {
+   "rank": 1533,
+   "word": "גירדו",
+   "count": 13
+  },
+  {
+   "rank": 1534,
+   "word": "הגגות",
+   "count": 13
+  },
+  {
+   "rank": 1535,
+   "word": "בעיה",
+   "count": 13
+  },
+  {
+   "rank": 1536,
+   "word": "חרק",
+   "count": 13
+  },
+  {
+   "rank": 1537,
+   "word": "בגאווה",
+   "count": 13
+  },
+  {
+   "rank": 1538,
+   "word": "נפתחה",
+   "count": 13
+  },
+  {
+   "rank": 1539,
+   "word": "יגיע",
+   "count": 13
+  },
+  {
+   "rank": 1540,
+   "word": "אופה",
+   "count": 13
+  },
+  {
+   "rank": 1541,
+   "word": "קמה",
+   "count": 13
+  },
+  {
+   "rank": 1542,
+   "word": "במבוק",
+   "count": 13
+  },
+  {
+   "rank": 1543,
+   "word": "פיטר",
+   "count": 13
+  },
+  {
+   "rank": 1544,
+   "word": "מפחדת",
+   "count": 13
+  },
+  {
+   "rank": 1545,
+   "word": "פחדה",
+   "count": 13
+  },
+  {
+   "rank": 1546,
+   "word": "גלעד",
+   "count": 13
+  },
+  {
+   "rank": 1547,
+   "word": "חמוץ",
+   "count": 13
+  },
+  {
+   "rank": 1548,
+   "word": "יונתן",
+   "count": 13
+  },
+  {
+   "rank": 1549,
+   "word": "וידלי",
+   "count": 13
+  },
+  {
+   "rank": 1550,
+   "word": "אפרוח",
+   "count": 13
+  },
+  {
+   "rank": 1551,
+   "word": "גיל",
+   "count": 13
+  },
+  {
+   "rank": 1552,
+   "word": "מטבעות",
+   "count": 13
+  },
+  {
+   "rank": 1553,
+   "word": "צעצועים",
+   "count": 13
+  },
+  {
+   "rank": 1554,
+   "word": "נקרא",
+   "count": 13
+  },
+  {
+   "rank": 1555,
+   "word": "זיתים",
+   "count": 13
+  },
+  {
+   "rank": 1556,
+   "word": "נעלמו",
+   "count": 13
+  },
+  {
+   "rank": 1557,
+   "word": "נותנים",
+   "count": 13
+  },
+  {
+   "rank": 1558,
+   "word": "קשרה",
+   "count": 13
+  },
+  {
+   "rank": 1559,
+   "word": "חיבקתי",
+   "count": 13
+  },
+  {
+   "rank": 1560,
+   "word": "גקו",
+   "count": 13
+  },
+  {
+   "rank": 1561,
+   "word": "שפיריות",
+   "count": 13
+  },
+  {
+   "rank": 1562,
+   "word": "רימי",
+   "count": 13
+  },
+  {
+   "rank": 1563,
+   "word": "טין",
+   "count": 13
+  },
+  {
+   "rank": 1564,
+   "word": "עצמות",
+   "count": 13
+  },
+  {
+   "rank": 1565,
+   "word": "ורו",
+   "count": 13
+  },
+  {
+   "rank": 1566,
+   "word": "דארין",
+   "count": 13
+  },
+  {
+   "rank": 1567,
+   "word": "נדה",
+   "count": 13
+  },
+  {
+   "rank": 1568,
+   "word": "סוני",
+   "count": 13
+  },
+  {
+   "rank": 1569,
+   "word": "מציאות",
+   "count": 13
+  },
+  {
+   "rank": 1570,
+   "word": "סמטת",
+   "count": 13
+  },
+  {
+   "rank": 1571,
+   "word": "למדה",
+   "count": 12
+  },
+  {
+   "rank": 1572,
+   "word": "גדלה",
+   "count": 12
+  },
+  {
+   "rank": 1573,
+   "word": "רעבים",
+   "count": 12
+  },
+  {
+   "rank": 1574,
+   "word": "קמח",
+   "count": 12
+  },
+  {
+   "rank": 1575,
+   "word": "מחאה",
+   "count": 12
+  },
+  {
+   "rank": 1576,
+   "word": "סופר",
+   "count": 12
+  },
+  {
+   "rank": 1577,
+   "word": "אצלי",
+   "count": 12
+  },
+  {
+   "rank": 1578,
+   "word": "עוגות",
+   "count": 12
+  },
+  {
+   "rank": 1579,
+   "word": "יעשה",
+   "count": 12
+  },
+  {
+   "rank": 1580,
+   "word": "עשרים",
+   "count": 12
+  },
+  {
+   "rank": 1581,
+   "word": "זרחה",
+   "count": 12
+  },
+  {
+   "rank": 1582,
+   "word": "הביטה",
+   "count": 12
+  },
+  {
+   "rank": 1583,
+   "word": "עשן",
+   "count": 12
+  },
+  {
+   "rank": 1584,
+   "word": "נער",
+   "count": 12
+  },
+  {
+   "rank": 1585,
+   "word": "שפת",
+   "count": 12
+  },
+  {
+   "rank": 1586,
+   "word": "דרכים",
+   "count": 12
+  },
+  {
+   "rank": 1587,
+   "word": "אברם",
+   "count": 12
+  },
+  {
+   "rank": 1588,
+   "word": "כדים",
+   "count": 12
+  },
+  {
+   "rank": 1589,
+   "word": "אבק",
+   "count": 12
+  },
+  {
+   "rank": 1590,
+   "word": "מתקרב",
+   "count": 12
+  },
+  {
+   "rank": 1591,
+   "word": "נף",
+   "count": 12
+  },
+  {
+   "rank": 1592,
+   "word": "חיבק",
+   "count": 12
+  },
+  {
+   "rank": 1593,
+   "word": "נזכר",
+   "count": 12
+  },
+  {
+   "rank": 1594,
+   "word": "תבוא",
+   "count": 12
+  },
+  {
+   "rank": 1595,
+   "word": "מהרה",
+   "count": 12
+  },
+  {
+   "rank": 1596,
+   "word": "תחנת",
+   "count": 12
+  },
+  {
+   "rank": 1597,
+   "word": "הצביעה",
+   "count": 12
+  },
+  {
+   "rank": 1598,
+   "word": "צורה",
+   "count": 12
+  },
+  {
+   "rank": 1599,
+   "word": "פרנסיס",
+   "count": 12
+  },
+  {
+   "rank": 1600,
+   "word": "מציץ",
+   "count": 12
+  },
+  {
+   "rank": 1601,
+   "word": "שמות",
+   "count": 12
+  },
+  {
+   "rank": 1602,
+   "word": "הסנאים",
+   "count": 12
+  },
+  {
+   "rank": 1603,
+   "word": "נבהלה",
+   "count": 12
+  },
+  {
+   "rank": 1604,
+   "word": "היינו",
+   "count": 12
+  },
+  {
+   "rank": 1605,
+   "word": "האכיל",
+   "count": 12
+  },
+  {
+   "rank": 1606,
+   "word": "חלקה",
+   "count": 12
+  },
+  {
+   "rank": 1607,
+   "word": "עזיזי",
+   "count": 12
+  },
+  {
+   "rank": 1608,
+   "word": "ממתק",
+   "count": 12
+  },
+  {
+   "rank": 1609,
+   "word": "בקבוק",
+   "count": 12
+  },
+  {
+   "rank": 1610,
+   "word": "שיח",
+   "count": 12
+  },
+  {
+   "rank": 1611,
+   "word": "אהה",
+   "count": 12
+  },
+  {
+   "rank": 1612,
+   "word": "סנאי",
+   "count": 12
+  },
+  {
+   "rank": 1613,
+   "word": "מלאים",
+   "count": 12
+  },
+  {
+   "rank": 1614,
+   "word": "אודונגו",
+   "count": 12
+  },
+  {
+   "rank": 1615,
+   "word": "נחה",
+   "count": 12
+  },
+  {
+   "rank": 1616,
+   "word": "סבון",
+   "count": 12
+  },
+  {
+   "rank": 1617,
+   "word": "חמישי",
+   "count": 12
+  },
+  {
+   "rank": 1618,
+   "word": "רחים",
+   "count": 12
+  },
+  {
+   "rank": 1619,
+   "word": "עור",
+   "count": 12
+  },
+  {
+   "rank": 1620,
+   "word": "עומדת",
+   "count": 12
+  },
+  {
+   "rank": 1621,
+   "word": "יוצאת",
+   "count": 12
+  },
+  {
+   "rank": 1622,
+   "word": "עפות",
+   "count": 12
+  },
+  {
+   "rank": 1623,
+   "word": "חג",
+   "count": 12
+  },
+  {
+   "rank": 1624,
+   "word": "חדק",
+   "count": 12
+  },
+  {
+   "rank": 1625,
+   "word": "צוות",
+   "count": 12
+  },
+  {
+   "rank": 1626,
+   "word": "הפסקה",
+   "count": 12
+  },
+  {
+   "rank": 1627,
+   "word": "גילה",
+   "count": 12
+  },
+  {
+   "rank": 1628,
+   "word": "זרוע",
+   "count": 12
+  },
+  {
+   "rank": 1629,
+   "word": "אמיתית",
+   "count": 12
+  },
+  {
+   "rank": 1630,
+   "word": "איתמר",
+   "count": 12
+  },
+  {
+   "rank": 1631,
+   "word": "תפקיד",
+   "count": 12
+  },
+  {
+   "rank": 1632,
+   "word": "כבדות",
+   "count": 12
+  },
+  {
+   "rank": 1633,
+   "word": "נוסע",
+   "count": 12
+  },
+  {
+   "rank": 1634,
+   "word": "שוחים",
+   "count": 12
+  },
+  {
+   "rank": 1635,
+   "word": "בצלאל",
+   "count": 12
+  },
+  {
+   "rank": 1636,
+   "word": "חשבון",
+   "count": 12
+  },
+  {
+   "rank": 1637,
+   "word": "בירך",
+   "count": 12
+  },
+  {
+   "rank": 1638,
+   "word": "חודש",
+   "count": 12
+  },
+  {
+   "rank": 1639,
+   "word": "לבדוק",
+   "count": 12
+  },
+  {
+   "rank": 1640,
+   "word": "נבנה",
+   "count": 12
+  },
+  {
+   "rank": 1641,
+   "word": "מבריק",
+   "count": 12
+  },
+  {
+   "rank": 1642,
+   "word": "קלמן",
+   "count": 12
+  },
+  {
+   "rank": 1643,
+   "word": "תיש",
+   "count": 12
+  },
+  {
+   "rank": 1644,
+   "word": "כלל",
+   "count": 12
+  },
+  {
+   "rank": 1645,
+   "word": "נשארה",
+   "count": 12
+  },
+  {
+   "rank": 1646,
+   "word": "ערמה",
+   "count": 12
+  },
+  {
+   "rank": 1647,
+   "word": "אותיות",
+   "count": 12
+  },
+  {
+   "rank": 1648,
+   "word": "בכיכר",
+   "count": 12
+  },
+  {
+   "rank": 1649,
+   "word": "ירדה",
+   "count": 12
+  },
+  {
+   "rank": 1650,
+   "word": "כוסות",
+   "count": 12
+  },
+  {
+   "rank": 1651,
+   "word": "בתוכו",
+   "count": 12
+  },
+  {
+   "rank": 1652,
+   "word": "טו",
+   "count": 12
+  },
+  {
+   "rank": 1653,
+   "word": "גס",
+   "count": 12
+  },
+  {
+   "rank": 1654,
+   "word": "נס",
+   "count": 12
+  },
+  {
+   "rank": 1655,
+   "word": "משי",
+   "count": 12
+  },
+  {
+   "rank": 1656,
+   "word": "חנה",
+   "count": 12
+  },
+  {
+   "rank": 1657,
+   "word": "בוכים",
+   "count": 12
+  },
+  {
+   "rank": 1658,
+   "word": "חילזון",
+   "count": 12
+  },
+  {
+   "rank": 1659,
+   "word": "השינה",
+   "count": 12
+  },
+  {
+   "rank": 1660,
+   "word": "עוגיות",
+   "count": 12
+  },
+  {
+   "rank": 1661,
+   "word": "כוורת",
+   "count": 12
+  },
+  {
+   "rank": 1662,
+   "word": "קפיצה",
+   "count": 12
+  },
+  {
+   "rank": 1663,
+   "word": "צוף",
+   "count": 12
+  },
+  {
+   "rank": 1664,
+   "word": "מתחילים",
+   "count": 12
+  },
+  {
+   "rank": 1665,
+   "word": "צבעוני",
+   "count": 12
+  },
+  {
+   "rank": 1666,
+   "word": "אלך",
+   "count": 12
+  },
+  {
+   "rank": 1667,
+   "word": "יעזור",
+   "count": 12
+  },
+  {
+   "rank": 1668,
+   "word": "אוצר",
+   "count": 12
+  },
+  {
+   "rank": 1669,
+   "word": "מחזיק",
+   "count": 12
+  },
+  {
+   "rank": 1670,
+   "word": "אספה",
+   "count": 12
+  },
+  {
+   "rank": 1671,
+   "word": "מחפשים",
+   "count": 12
+  },
+  {
+   "rank": 1672,
+   "word": "סב",
+   "count": 12
+  },
+  {
+   "rank": 1673,
+   "word": "פססס",
+   "count": 12
+  },
+  {
+   "rank": 1674,
+   "word": "פיהק",
+   "count": 12
+  },
+  {
+   "rank": 1675,
+   "word": "קליק",
+   "count": 12
+  },
+  {
+   "rank": 1676,
+   "word": "מציירת",
+   "count": 12
+  },
+  {
+   "rank": 1677,
+   "word": "נענע",
+   "count": 12
+  },
+  {
+   "rank": 1678,
+   "word": "אחמד",
+   "count": 12
+  },
+  {
+   "rank": 1679,
+   "word": "שטח",
+   "count": 12
+  },
+  {
+   "rank": 1680,
+   "word": "ללבוש",
+   "count": 12
+  },
+  {
+   "rank": 1681,
+   "word": "עסוקים",
+   "count": 12
+  },
+  {
+   "rank": 1682,
+   "word": "מופלטה",
+   "count": 12
+  },
+  {
+   "rank": 1683,
+   "word": "גיר",
+   "count": 12
+  },
+  {
+   "rank": 1684,
+   "word": "טעית",
+   "count": 12
+  },
+  {
+   "rank": 1685,
+   "word": "פאס",
+   "count": 12
+  },
+  {
+   "rank": 1686,
+   "word": "פינגווין",
+   "count": 12
+  },
+  {
+   "rank": 1687,
+   "word": "שקד",
+   "count": 12
+  },
+  {
+   "rank": 1688,
+   "word": "חלומות",
+   "count": 12
+  },
+  {
+   "rank": 1689,
+   "word": "לשתול",
+   "count": 12
+  },
+  {
+   "rank": 1690,
+   "word": "אנאיה",
+   "count": 12
+  },
+  {
+   "rank": 1691,
+   "word": "מדיי",
+   "count": 12
+  },
+  {
+   "rank": 1692,
+   "word": "תאטו",
+   "count": 12
+  },
+  {
+   "rank": 1693,
+   "word": "לינדי",
+   "count": 12
+  },
+  {
+   "rank": 1694,
+   "word": "יכלה",
+   "count": 11
+  },
+  {
+   "rank": 1695,
+   "word": "גדלים",
+   "count": 11
+  },
+  {
+   "rank": 1696,
+   "word": "שלוק",
+   "count": 11
+  },
+  {
+   "rank": 1697,
+   "word": "ברחו",
+   "count": 11
+  },
+  {
+   "rank": 1698,
+   "word": "הצדדים",
+   "count": 11
+  },
+  {
+   "rank": 1699,
+   "word": "סדום",
+   "count": 11
+  },
+  {
+   "rank": 1700,
+   "word": "לבקש",
+   "count": 11
+  },
+  {
+   "rank": 1701,
+   "word": "אעשה",
+   "count": 11
+  },
+  {
+   "rank": 1702,
+   "word": "היטב",
+   "count": 11
+  },
+  {
+   "rank": 1703,
+   "word": "מלאך",
+   "count": 11
+  },
+  {
+   "rank": 1704,
+   "word": "אומץ",
+   "count": 11
+  },
+  {
+   "rank": 1705,
+   "word": "הקשיבו",
+   "count": 11
+  },
+  {
+   "rank": 1706,
+   "word": "גמור",
+   "count": 11
+  },
+  {
+   "rank": 1707,
+   "word": "דייזי",
+   "count": 11
+  },
+  {
+   "rank": 1708,
+   "word": "יכולות",
+   "count": 11
+  },
+  {
+   "rank": 1709,
+   "word": "נפנף",
+   "count": 11
+  },
+  {
+   "rank": 1710,
+   "word": "עבד",
+   "count": 11
+  },
+  {
+   "rank": 1711,
+   "word": "להישאר",
+   "count": 11
+  },
+  {
+   "rank": 1712,
+   "word": "פרץ",
+   "count": 11
+  },
+  {
+   "rank": 1713,
+   "word": "בבכי",
+   "count": 11
+  },
+  {
+   "rank": 1714,
+   "word": "כולכם",
+   "count": 11
+  },
+  {
+   "rank": 1715,
+   "word": "תגידו",
+   "count": 11
+  },
+  {
+   "rank": 1716,
+   "word": "צלול",
+   "count": 11
+  },
+  {
+   "rank": 1717,
+   "word": "הכיסים",
+   "count": 11
+  },
+  {
+   "rank": 1718,
+   "word": "הסתכלתי",
+   "count": 11
+  },
+  {
+   "rank": 1719,
+   "word": "פרש",
+   "count": 11
+  },
+  {
+   "rank": 1720,
+   "word": "עבדו",
+   "count": 11
+  },
+  {
+   "rank": 1721,
+   "word": "מעניין",
+   "count": 11
+  },
+  {
+   "rank": 1722,
+   "word": "עובדים",
+   "count": 11
+  },
+  {
+   "rank": 1723,
+   "word": "נשבה",
+   "count": 11
+  },
+  {
+   "rank": 1724,
+   "word": "רגוע",
+   "count": 11
+  },
+  {
+   "rank": 1725,
+   "word": "סוסים",
+   "count": 11
+  },
+  {
+   "rank": 1726,
+   "word": "עייפים",
+   "count": 11
+  },
+  {
+   "rank": 1727,
+   "word": "מחברת",
+   "count": 11
+  },
+  {
+   "rank": 1728,
+   "word": "זכר",
+   "count": 11
+  },
+  {
+   "rank": 1729,
+   "word": "אפונה",
+   "count": 11
+  },
+  {
+   "rank": 1730,
+   "word": "רטובה",
+   "count": 11
+  },
+  {
+   "rank": 1731,
+   "word": "קוקוס",
+   "count": 11
+  },
+  {
+   "rank": 1732,
+   "word": "נהנה",
+   "count": 11
+  },
+  {
+   "rank": 1733,
+   "word": "להתראות",
+   "count": 11
+  },
+  {
+   "rank": 1734,
+   "word": "מחבט",
+   "count": 11
+  },
+  {
+   "rank": 1735,
+   "word": "לוקחת",
+   "count": 11
+  },
+  {
+   "rank": 1736,
+   "word": "סופרים",
+   "count": 11
+  },
+  {
+   "rank": 1737,
+   "word": "זוהר",
+   "count": 11
+  },
+  {
+   "rank": 1738,
+   "word": "ורוד",
+   "count": 11
+  },
+  {
+   "rank": 1739,
+   "word": "עציץ",
+   "count": 11
+  },
+  {
+   "rank": 1740,
+   "word": "רותי",
+   "count": 11
+  },
+  {
+   "rank": 1741,
+   "word": "סיפרה",
+   "count": 11
+  },
+  {
+   "rank": 1742,
+   "word": "שפריץ",
+   "count": 11
+  },
+  {
+   "rank": 1743,
+   "word": "דגל",
+   "count": 11
+  },
+  {
+   "rank": 1744,
+   "word": "נפלא",
+   "count": 11
+  },
+  {
+   "rank": 1745,
+   "word": "הירדן",
+   "count": 11
+  },
+  {
+   "rank": 1746,
+   "word": "התגלגל",
+   "count": 11
+  },
+  {
+   "rank": 1747,
+   "word": "הקור",
+   "count": 11
+  },
+  {
+   "rank": 1748,
+   "word": "ארבעת",
+   "count": 11
+  },
+  {
+   "rank": 1749,
+   "word": "מזל",
+   "count": 11
+  },
+  {
+   "rank": 1750,
+   "word": "חתן",
+   "count": 11
+  },
+  {
+   "rank": 1751,
+   "word": "תריס",
+   "count": 11
+  },
+  {
+   "rank": 1752,
+   "word": "חוצפה",
+   "count": 11
+  },
+  {
+   "rank": 1753,
+   "word": "תופף",
+   "count": 11
+  },
+  {
+   "rank": 1754,
+   "word": "הכלה",
+   "count": 11
+  },
+  {
+   "rank": 1755,
+   "word": "בערל",
+   "count": 11
+  },
+  {
+   "rank": 1756,
+   "word": "החליק",
+   "count": 11
+  },
+  {
+   "rank": 1757,
+   "word": "בול",
+   "count": 11
+  },
+  {
+   "rank": 1758,
+   "word": "בטוחה",
+   "count": 11
+  },
+  {
+   "rank": 1759,
+   "word": "סגר",
+   "count": 11
+  },
+  {
+   "rank": 1760,
+   "word": "ינשוף",
+   "count": 11
+  },
+  {
+   "rank": 1761,
+   "word": "אוהלים",
+   "count": 11
+  },
+  {
+   "rank": 1762,
+   "word": "אלעזר",
+   "count": 11
+  },
+  {
+   "rank": 1763,
+   "word": "סבים",
+   "count": 11
+  },
+  {
+   "rank": 1764,
+   "word": "תופים",
+   "count": 11
+  },
+  {
+   "rank": 1765,
+   "word": "שאג",
+   "count": 11
+  },
+  {
+   "rank": 1766,
+   "word": "למדתי",
+   "count": 11
+  },
+  {
+   "rank": 1767,
+   "word": "יענקל",
+   "count": 11
+  },
+  {
+   "rank": 1768,
+   "word": "התגלגלה",
+   "count": 11
+  },
+  {
+   "rank": 1769,
+   "word": "מיס",
+   "count": 11
+  },
+  {
+   "rank": 1770,
+   "word": "מופט",
+   "count": 11
+  },
+  {
+   "rank": 1771,
+   "word": "הקליפה",
+   "count": 11
+  },
+  {
+   "rank": 1772,
+   "word": "נוצצים",
+   "count": 11
+  },
+  {
+   "rank": 1773,
+   "word": "אלעד",
+   "count": 11
+  },
+  {
+   "rank": 1774,
+   "word": "ראובן",
+   "count": 11
+  },
+  {
+   "rank": 1775,
+   "word": "לימון",
+   "count": 11
+  },
+  {
+   "rank": 1776,
+   "word": "שמרל",
+   "count": 11
+  },
+  {
+   "rank": 1777,
+   "word": "שלוליות",
+   "count": 11
+  },
+  {
+   "rank": 1778,
+   "word": "לקום",
+   "count": 11
+  },
+  {
+   "rank": 1779,
+   "word": "לוחות",
+   "count": 11
+  },
+  {
+   "rank": 1780,
+   "word": "בועז",
+   "count": 11
+  },
+  {
+   "rank": 1781,
+   "word": "קופצים",
+   "count": 11
+  },
+  {
+   "rank": 1782,
+   "word": "אילן",
+   "count": 11
+  },
+  {
+   "rank": 1783,
+   "word": "שריון",
+   "count": 11
+  },
+  {
+   "rank": 1784,
+   "word": "אקרא",
+   "count": 11
+  },
+  {
+   "rank": 1785,
+   "word": "המטולא",
+   "count": 11
+  },
+  {
+   "rank": 1786,
+   "word": "חרירה",
+   "count": 11
+  },
+  {
+   "rank": 1787,
+   "word": "עדשים",
+   "count": 11
+  },
+  {
+   "rank": 1788,
+   "word": "מגדלת",
+   "count": 11
+  },
+  {
+   "rank": 1789,
+   "word": "סנפירים",
+   "count": 11
+  },
+  {
+   "rank": 1790,
+   "word": "שפן",
+   "count": 11
+  },
+  {
+   "rank": 1791,
+   "word": "סיזווה",
+   "count": 11
+  },
+  {
+   "rank": 1792,
+   "word": "ניאו",
+   "count": 11
+  },
+  {
+   "rank": 1793,
+   "word": "בוינג",
+   "count": 11
+  },
+  {
+   "rank": 1794,
+   "word": "אלד",
+   "count": 11
+  },
+  {
+   "rank": 1795,
+   "word": "פלנקטון",
+   "count": 11
+  },
+  {
+   "rank": 1796,
+   "word": "טאקה",
+   "count": 11
+  },
+  {
+   "rank": 1797,
+   "word": "לוויתנים",
+   "count": 11
+  },
+  {
+   "rank": 1798,
+   "word": "עטלף",
+   "count": 11
+  },
+  {
+   "rank": 1799,
+   "word": "מהנדסת",
+   "count": 11
+  },
+  {
+   "rank": 1800,
+   "word": "גולי",
+   "count": 11
+  },
+  {
+   "rank": 1801,
+   "word": "פירוז",
+   "count": 11
+  },
+  {
+   "rank": 1802,
+   "word": "הדחלילים",
+   "count": 11
+  },
+  {
+   "rank": 1803,
+   "word": "גובי",
+   "count": 11
+  },
+  {
+   "rank": 1804,
+   "word": "החזאי",
+   "count": 11
+  },
+  {
+   "rank": 1805,
+   "word": "שמחו",
+   "count": 10
+  },
+  {
+   "rank": 1806,
+   "word": "גדלו",
+   "count": 10
+  },
+  {
+   "rank": 1807,
+   "word": "אמרת",
+   "count": 10
+  },
+  {
+   "rank": 1808,
+   "word": "הציצה",
+   "count": 10
+  },
+  {
+   "rank": 1809,
+   "word": "הוסיף",
+   "count": 10
+  },
+  {
+   "rank": 1810,
+   "word": "פנקייק",
+   "count": 10
+  },
+  {
+   "rank": 1811,
+   "word": "מיהרו",
+   "count": 10
+  },
+  {
+   "rank": 1812,
+   "word": "מלאכים",
+   "count": 10
+  },
+  {
+   "rank": 1813,
+   "word": "צודק",
+   "count": 10
+  },
+  {
+   "rank": 1814,
+   "word": "אמצא",
+   "count": 10
+  },
+  {
+   "rank": 1815,
+   "word": "הצליחו",
+   "count": 10
+  },
+  {
+   "rank": 1816,
+   "word": "מלח",
+   "count": 10
+  },
+  {
+   "rank": 1817,
+   "word": "יחזור",
+   "count": 10
+  },
+  {
+   "rank": 1818,
+   "word": "עזרו",
+   "count": 10
+  },
+  {
+   "rank": 1819,
+   "word": "ימי",
+   "count": 10
+  },
+  {
+   "rank": 1820,
+   "word": "ירדו",
+   "count": 10
+  },
+  {
+   "rank": 1821,
+   "word": "נביא",
+   "count": 10
+  },
+  {
+   "rank": 1822,
+   "word": "לזכור",
+   "count": 10
+  },
+  {
+   "rank": 1823,
+   "word": "סיפרו",
+   "count": 10
+  },
+  {
+   "rank": 1824,
+   "word": "בצק",
+   "count": 10
+  },
+  {
+   "rank": 1825,
+   "word": "הסכים",
+   "count": 10
+  },
+  {
+   "rank": 1826,
+   "word": "עכביש",
+   "count": 10
+  },
+  {
+   "rank": 1827,
+   "word": "יאם",
+   "count": 10
+  },
+  {
+   "rank": 1828,
+   "word": "חיפשה",
+   "count": 10
+  },
+  {
+   "rank": 1829,
+   "word": "התחלתי",
+   "count": 10
+  },
+  {
+   "rank": 1830,
+   "word": "לנסוע",
+   "count": 10
+  },
+  {
+   "rank": 1831,
+   "word": "אשכול",
+   "count": 10
+  },
+  {
+   "rank": 1832,
+   "word": "טעימים",
+   "count": 10
+  },
+  {
+   "rank": 1833,
+   "word": "ניגב",
+   "count": 10
+  },
+  {
+   "rank": 1834,
+   "word": "התעוררה",
+   "count": 10
+  },
+  {
+   "rank": 1835,
+   "word": "במהירות",
+   "count": 10
+  },
+  {
+   "rank": 1836,
+   "word": "פגשו",
+   "count": 10
+  },
+  {
+   "rank": 1837,
+   "word": "ש",
+   "count": 10
+  },
+  {
+   "rank": 1838,
+   "word": "נהדרת",
+   "count": 10
+  },
+  {
+   "rank": 1839,
+   "word": "גרים",
+   "count": 10
+  },
+  {
+   "rank": 1840,
+   "word": "מביא",
+   "count": 10
+  },
+  {
+   "rank": 1841,
+   "word": "מכם",
+   "count": 10
+  },
+  {
+   "rank": 1842,
+   "word": "נהרות",
+   "count": 10
+  },
+  {
+   "rank": 1843,
+   "word": "מסתובבת",
+   "count": 10
+  },
+  {
+   "rank": 1844,
+   "word": "רדף",
+   "count": 10
+  },
+  {
+   "rank": 1845,
+   "word": "בועטת",
+   "count": 10
+  },
+  {
+   "rank": 1846,
+   "word": "נתקע",
+   "count": 10
+  },
+  {
+   "rank": 1847,
+   "word": "מטנדה",
+   "count": 10
+  },
+  {
+   "rank": 1848,
+   "word": "פותח",
+   "count": 10
+  },
+  {
+   "rank": 1849,
+   "word": "שומעת",
+   "count": 10
+  },
+  {
+   "rank": 1850,
+   "word": "הממ",
+   "count": 10
+  },
+  {
+   "rank": 1851,
+   "word": "נדמה",
+   "count": 10
+  },
+  {
+   "rank": 1852,
+   "word": "חתלתול",
+   "count": 10
+  },
+  {
+   "rank": 1853,
+   "word": "אליך",
+   "count": 10
+  },
+  {
+   "rank": 1854,
+   "word": "חומים",
+   "count": 10
+  },
+  {
+   "rank": 1855,
+   "word": "תלה",
+   "count": 10
+  },
+  {
+   "rank": 1856,
+   "word": "קניאדה",
+   "count": 10
+  },
+  {
+   "rank": 1857,
+   "word": "אחותו",
+   "count": 10
+  },
+  {
+   "rank": 1858,
+   "word": "הלאה",
+   "count": 10
+  },
+  {
+   "rank": 1859,
+   "word": "קירות",
+   "count": 10
+  },
+  {
+   "rank": 1860,
+   "word": "כתומים",
+   "count": 10
+  },
+  {
+   "rank": 1861,
+   "word": "למכור",
+   "count": 10
+  },
+  {
+   "rank": 1862,
+   "word": "הפסיקו",
+   "count": 10
+  },
+  {
+   "rank": 1863,
+   "word": "צריכות",
+   "count": 10
+  },
+  {
+   "rank": 1864,
+   "word": "מתחילה",
+   "count": 10
+  },
+  {
+   "rank": 1865,
+   "word": "סכנה",
+   "count": 10
+  },
+  {
+   "rank": 1866,
+   "word": "ביטחון",
+   "count": 10
+  },
+  {
+   "rank": 1867,
+   "word": "שתקה",
+   "count": 10
+  },
+  {
+   "rank": 1868,
+   "word": "ליטף",
+   "count": 10
+  },
+  {
+   "rank": 1869,
+   "word": "היפו",
+   "count": 10
+  },
+  {
+   "rank": 1870,
+   "word": "הרימו",
+   "count": 10
+  },
+  {
+   "rank": 1871,
+   "word": "רטן",
+   "count": 10
+  },
+  {
+   "rank": 1872,
+   "word": "נחושת",
+   "count": 10
+  },
+  {
+   "rank": 1873,
+   "word": "מחכים",
+   "count": 10
+  },
+  {
+   "rank": 1874,
+   "word": "פתרון",
+   "count": 10
+  },
+  {
+   "rank": 1875,
+   "word": "נהיו",
+   "count": 10
+  },
+  {
+   "rank": 1876,
+   "word": "באתי",
+   "count": 10
+  },
+  {
+   "rank": 1877,
+   "word": "שלישית",
+   "count": 10
+  },
+  {
+   "rank": 1878,
+   "word": "תפסה",
+   "count": 10
+  },
+  {
+   "rank": 1879,
+   "word": "טרח",
+   "count": 10
+  },
+  {
+   "rank": 1880,
+   "word": "צעיף",
+   "count": 10
+  },
+  {
+   "rank": 1881,
+   "word": "בליל",
+   "count": 10
+  },
+  {
+   "rank": 1882,
+   "word": "כבשה",
+   "count": 10
+  },
+  {
+   "rank": 1883,
+   "word": "רעדה",
+   "count": 10
+  },
+  {
+   "rank": 1884,
+   "word": "האבוס",
+   "count": 10
+  },
+  {
+   "rank": 1885,
+   "word": "חמות",
+   "count": 10
+  },
+  {
+   "rank": 1886,
+   "word": "שלושת",
+   "count": 10
+  },
+  {
+   "rank": 1887,
+   "word": "נעלמה",
+   "count": 10
+  },
+  {
+   "rank": 1888,
+   "word": "סביבון",
+   "count": 10
+  },
+  {
+   "rank": 1889,
+   "word": "כיסאות",
+   "count": 10
+  },
+  {
+   "rank": 1890,
+   "word": "סרט",
+   "count": 10
+  },
+  {
+   "rank": 1891,
+   "word": "מגיעה",
+   "count": 10
+  },
+  {
+   "rank": 1892,
+   "word": "תיפול",
+   "count": 10
+  },
+  {
+   "rank": 1893,
+   "word": "חכמי",
+   "count": 10
+  },
+  {
+   "rank": 1894,
+   "word": "מותר",
+   "count": 10
+  },
+  {
+   "rank": 1895,
+   "word": "מדברת",
+   "count": 10
+  },
+  {
+   "rank": 1896,
+   "word": "חרוב",
+   "count": 10
+  },
+  {
+   "rank": 1897,
+   "word": "מערה",
+   "count": 10
+  },
+  {
+   "rank": 1898,
+   "word": "פקח",
+   "count": 10
+  },
+  {
+   "rank": 1899,
+   "word": "התכווץ",
+   "count": 10
+  },
+  {
+   "rank": 1900,
+   "word": "נכנסו",
+   "count": 10
+  },
+  {
+   "rank": 1901,
+   "word": "ברווז",
+   "count": 10
+  },
+  {
+   "rank": 1902,
+   "word": "יצור",
+   "count": 10
+  },
+  {
+   "rank": 1903,
+   "word": "עוצר",
+   "count": 10
+  },
+  {
+   "rank": 1904,
+   "word": "כמוך",
+   "count": 10
+  },
+  {
+   "rank": 1905,
+   "word": "לאטלאט",
+   "count": 10
+  },
+  {
+   "rank": 1906,
+   "word": "בונה",
+   "count": 10
+  },
+  {
+   "rank": 1907,
+   "word": "הניחה",
+   "count": 10
+  },
+  {
+   "rank": 1908,
+   "word": "טלאים",
+   "count": 10
+  },
+  {
+   "rank": 1909,
+   "word": "לנקות",
+   "count": 10
+  },
+  {
+   "rank": 1910,
+   "word": "שתיהן",
+   "count": 10
+  },
+  {
+   "rank": 1911,
+   "word": "צורות",
+   "count": 10
+  },
+  {
+   "rank": 1912,
+   "word": "מתגלגל",
+   "count": 10
+  },
+  {
+   "rank": 1913,
+   "word": "יונים",
+   "count": 10
+  },
+  {
+   "rank": 1914,
+   "word": "יעל",
+   "count": 10
+  },
+  {
+   "rank": 1915,
+   "word": "החסידים",
+   "count": 10
+  },
+  {
+   "rank": 1916,
+   "word": "מצות",
+   "count": 10
+  },
+  {
+   "rank": 1917,
+   "word": "עקום",
+   "count": 10
+  },
+  {
+   "rank": 1918,
+   "word": "דאגות",
+   "count": 10
+  },
+  {
+   "rank": 1919,
+   "word": "דולק",
+   "count": 10
+  },
+  {
+   "rank": 1920,
+   "word": "הדוכנים",
+   "count": 10
+  },
+  {
+   "rank": 1921,
+   "word": "אחריה",
+   "count": 10
+  },
+  {
+   "rank": 1922,
+   "word": "אריאל",
+   "count": 10
+  },
+  {
+   "rank": 1923,
+   "word": "גפן",
+   "count": 10
+  },
+  {
+   "rank": 1924,
+   "word": "דקל",
+   "count": 10
+  },
+  {
+   "rank": 1925,
+   "word": "הרפתקה",
+   "count": 10
+  },
+  {
+   "rank": 1926,
+   "word": "קומי",
+   "count": 10
+  },
+  {
+   "rank": 1927,
+   "word": "מספריים",
+   "count": 10
+  },
+  {
+   "rank": 1928,
+   "word": "גרייס",
+   "count": 10
+  },
+  {
+   "rank": 1929,
+   "word": "סרטים",
+   "count": 10
+  },
+  {
+   "rank": 1930,
+   "word": "מטקו",
+   "count": 10
+  },
+  {
+   "rank": 1931,
+   "word": "פוטו",
+   "count": 10
+  },
+  {
+   "rank": 1932,
+   "word": "דלעת",
+   "count": 10
+  },
+  {
+   "rank": 1933,
+   "word": "לצוד",
+   "count": 10
+  },
+  {
+   "rank": 1934,
+   "word": "בוםבום",
+   "count": 10
+  },
+  {
+   "rank": 1935,
+   "word": "עיגולים",
+   "count": 10
+  },
+  {
+   "rank": 1936,
+   "word": "ריבוע",
+   "count": 10
+  },
+  {
+   "rank": 1937,
+   "word": "טופ",
+   "count": 10
+  },
+  {
+   "rank": 1938,
+   "word": "נבח",
+   "count": 10
+  },
+  {
+   "rank": 1939,
+   "word": "בערך",
+   "count": 10
+  },
+  {
+   "rank": 1940,
+   "word": "המנהל",
+   "count": 10
+  },
+  {
+   "rank": 1941,
+   "word": "עאישה",
+   "count": 10
+  },
+  {
+   "rank": 1942,
+   "word": "מרגישים",
+   "count": 10
+  },
+  {
+   "rank": 1943,
+   "word": "טווס",
+   "count": 10
+  },
+  {
+   "rank": 1944,
+   "word": "סוג",
+   "count": 10
+  },
+  {
+   "rank": 1945,
+   "word": "אנג",
+   "count": 10
+  },
+  {
+   "rank": 1946,
+   "word": "מוזנה",
+   "count": 10
+  },
+  {
+   "rank": 1947,
+   "word": "אימאן",
+   "count": 10
+  },
+  {
+   "rank": 1948,
+   "word": "ואהר",
+   "count": 10
+  },
+  {
+   "rank": 1949,
+   "word": "מאלו",
+   "count": 10
+  },
+  {
+   "rank": 1950,
+   "word": "טימי",
+   "count": 10
+  },
+  {
+   "rank": 1951,
+   "word": "פפה",
+   "count": 10
+  },
+  {
+   "rank": 1952,
+   "word": "עבדה",
+   "count": 9
+  },
+  {
+   "rank": 1953,
+   "word": "אכלתי",
+   "count": 9
+  },
+  {
+   "rank": 1954,
+   "word": "עוגייה",
+   "count": 9
+  },
+  {
+   "rank": 1955,
+   "word": "הכינה",
+   "count": 9
+  },
+  {
+   "rank": 1956,
+   "word": "קבע",
+   "count": 9
+  },
+  {
+   "rank": 1957,
+   "word": "לוט",
+   "count": 9
+  },
+  {
+   "rank": 1958,
+   "word": "קשות",
+   "count": 9
+  },
+  {
+   "rank": 1959,
+   "word": "שמיכות",
+   "count": 9
+  },
+  {
+   "rank": 1960,
+   "word": "אדוני",
+   "count": 9
+  },
+  {
+   "rank": 1961,
+   "word": "תוכנית",
+   "count": 9
+  },
+  {
+   "rank": 1962,
+   "word": "לשטוף",
+   "count": 9
+  },
+  {
+   "rank": 1963,
+   "word": "קוצים",
+   "count": 9
+  },
+  {
+   "rank": 1964,
+   "word": "לוקחים",
+   "count": 9
+  },
+  {
+   "rank": 1965,
+   "word": "דוכן",
+   "count": 9
+  },
+  {
+   "rank": 1966,
+   "word": "מכר",
+   "count": 9
+  },
+  {
+   "rank": 1967,
+   "word": "מיני",
+   "count": 9
+  },
+  {
+   "rank": 1968,
+   "word": "מנוחה",
+   "count": 9
+  },
+  {
+   "rank": 1969,
+   "word": "שיעורים",
+   "count": 9
+  },
+  {
+   "rank": 1970,
+   "word": "ציורים",
+   "count": 9
+  },
+  {
+   "rank": 1971,
+   "word": "מתקרבת",
+   "count": 9
+  },
+  {
+   "rank": 1972,
+   "word": "תחת",
+   "count": 9
+  },
+  {
+   "rank": 1973,
+   "word": "קריר",
+   "count": 9
+  },
+  {
+   "rank": 1974,
+   "word": "נראים",
+   "count": 9
+  },
+  {
+   "rank": 1975,
+   "word": "עצמך",
+   "count": 9
+  },
+  {
+   "rank": 1976,
+   "word": "ענו",
+   "count": 9
+  },
+  {
+   "rank": 1977,
+   "word": "פניו",
+   "count": 9
+  },
+  {
+   "rank": 1978,
+   "word": "חשובים",
+   "count": 9
+  },
+  {
+   "rank": 1979,
+   "word": "שימו",
+   "count": 9
+  },
+  {
+   "rank": 1980,
+   "word": "מתעוררת",
+   "count": 9
+  },
+  {
+   "rank": 1981,
+   "word": "החליטו",
+   "count": 9
+  },
+  {
+   "rank": 1982,
+   "word": "מחזיקה",
+   "count": 9
+  },
+  {
+   "rank": 1983,
+   "word": "הסביר",
+   "count": 9
+  },
+  {
+   "rank": 1984,
+   "word": "וז",
+   "count": 9
+  },
+  {
+   "rank": 1985,
+   "word": "גבה",
+   "count": 9
+  },
+  {
+   "rank": 1986,
+   "word": "אההה",
+   "count": 9
+  },
+  {
+   "rank": 1987,
+   "word": "הכיוונים",
+   "count": 9
+  },
+  {
+   "rank": 1988,
+   "word": "אנסה",
+   "count": 9
+  },
+  {
+   "rank": 1989,
+   "word": "שותקת",
+   "count": 9
+  },
+  {
+   "rank": 1990,
+   "word": "סגולים",
+   "count": 9
+  },
+  {
+   "rank": 1991,
+   "word": "התקרר",
+   "count": 9
+  },
+  {
+   "rank": 1992,
+   "word": "הלוואי",
+   "count": 9
+  },
+  {
+   "rank": 1993,
+   "word": "ספרו",
+   "count": 9
+  },
+  {
+   "rank": 1994,
+   "word": "ניאר",
+   "count": 9
+  },
+  {
+   "rank": 1995,
+   "word": "ארז",
+   "count": 9
+  },
+  {
+   "rank": 1996,
+   "word": "נגמרה",
+   "count": 9
+  },
+  {
+   "rank": 1997,
+   "word": "תפוז",
+   "count": 9
+  },
+  {
+   "rank": 1998,
+   "word": "שביעי",
+   "count": 9
+  },
+  {
+   "rank": 1999,
+   "word": "עוגת",
+   "count": 9
+  },
+  {
+   "rank": 2000,
+   "word": "שואלים",
+   "count": 9
+  }
+ ]
+}

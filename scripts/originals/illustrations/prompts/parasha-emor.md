@@ -157,7 +157,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 Illustration for page 8 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, bright friendly palette, rounded friendly faces with expressive eyes, present-day Israel: apartments with balconies, kindergartens, moshav fields, Jerusalem stone, a warm Jewish family home (Shabbat candles, mezuzah, bookshelf with holy books). Calm, warm, safe mood.
 Format: 4:3 landscape.
 
-Scene: A rhythmic picture of several evenings: on the left Omer jumps eagerly toward the chart with a sticker in his hand, bright-eyed; on the right, on a later evening, Omer in striped pajamas yawns widely but still presses a sticker on, rubbing one eye. The chart has more wheat stickers each time. Warm lamplight, sweet and funny mood.
+Scene: One single evening scene (no panels, no split): Omer in striped pajamas stands at the wall chart, yawning widely and rubbing one eye, but still pressing a yellow wheat sticker onto the next square. About a third of the squares already have wheat stickers; the rest are still empty. Warm lamplight, sweet and funny mood.
 
 Characters in this picture (keep exactly this look):
 - Omer: Boy of about 6, round face, light olive skin, big curious brown eyes, short wavy chestnut hair, a white knitted kippah with a blue rim. Wears a green T-shirt with a small wheat-ear print, blue jeans shorts and red sneakers; on Shabbat a white shirt and navy trousers; at bedtime striped blue pajamas.
@@ -218,7 +218,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 12
 
-> בשבועות הבית מלא ירוק ופרחים, ועוגת גבינה לבנה מחכה על השולחן. עומר נוגס ואומר: ״זה היה שווה את כל הספירה!״ כשמחכים בסבלנות, יום אחרי יום, החג מרגיש מתוק עוד יותר.
+> בשבועות, חג מתן תורה, הבית מלא ירוק ופרחים, ועוגת גבינה לבנה מחכה על השולחן. עומר נוגס ואומר: ״זה היה שווה את כל הספירה!״ כי סופרים יום אחרי יום, עד היום שבו ה' נתן לנו את התורה.
 
 ```text
 Illustration for page 12 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, bright friendly palette, rounded friendly faces with expressive eyes, present-day Israel: apartments with balconies, kindergartens, moshav fields, Jerusalem stone, a warm Jewish family home (Shabbat candles, mezuzah, bookshelf with holy books). Calm, warm, safe mood.

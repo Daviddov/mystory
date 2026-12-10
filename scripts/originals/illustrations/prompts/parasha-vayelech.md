@@ -47,7 +47,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 2
 
-> יום אחד משה קרא לו. ״יהושע, אני כבר זקן. עוד מעט אתה תוביל את העם לארץ ישראל.״ יהושע בלע רוק. ״אני?״
+> יום אחד משה קרא לו. ״יהושע, ה' אמר לי שאני לא אעבור את הירדן. אתה תוביל את העם לארץ ישראל.״ יהושע בלע רוק. ״אני?״
 
 ```text
 Illustration for page 2 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
@@ -113,7 +113,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 6
 
-> משה חייך. ״גם אני פחדתי, כשה' שלח אותי למצרים. אמרתי שאני לא יודע לדבר. אבל ה' היה איתי.״
+> משה חייך. ״גם אני הרגשתי קטן, כשה' שלח אותי למצרים. אמרתי: ׳מי אנכי?׳ וה' ענה לי: ׳כי אהיה עמך׳. והוא באמת היה איתי.״
 
 ```text
 Illustration for page 6 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.

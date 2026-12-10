@@ -38,50 +38,65 @@
   "origin": "manual",
   "viewCount": 1,
   "createdAt": "2026-09-02T07:00:00.000Z",
-  "updatedAt": "2026-10-25T18:17:36.792Z",
+  "updatedAt": "2026-12-09T08:53:36.485Z",
   "publishedAt": "2026-09-02T07:00:00.000Z",
+  "language": "he",
   "pages": [
     {
       "index": 0,
       "text": "בוקר טוב, גינה! מי מתחבא פה?",
       "textNikud": "בֹּקֶר טוֹב, גִּנָּה! מִי מִתְחַבֵּא פֹּה?",
-      "image": "books/seed-garden/page-01.svg"
+      "image": "books/seed-garden/page-01.svg",
+      "audio": "books/seed-garden/narration-01-697c671ac9.mp3",
+      "audioSource": "recorded"
     },
     {
       "index": 1,
       "text": "מי מתחבא מתחת לעלה? שבלול קטן! שלום, שבלול.",
       "textNikud": "מִי מִתְחַבֵּא מִתַּחַת לֶעָלֶה? שַׁבְּלוּל קָטָן! שָׁלוֹם, שַׁבְּלוּל.",
-      "image": "books/seed-garden/page-02.svg"
+      "image": "books/seed-garden/page-02.svg",
+      "audio": "books/seed-garden/narration-02-dc0a48f7e9.mp3",
+      "audioSource": "recorded"
     },
     {
       "index": 2,
       "text": "מי מתחבא על הפרח? חיפושית אדומה! שלום, חיפושית.",
       "textNikud": "מִי מִתְחַבֵּא עַל הַפֶּרַח? חִפּוּשִׁית אֲדֻמָּה! שָׁלוֹם, חִפּוּשִׁית.",
-      "image": "books/seed-garden/page-03.svg"
+      "image": "books/seed-garden/page-03.svg",
+      "audio": "books/seed-garden/narration-03-2ab7449a03.mp3",
+      "audioSource": "recorded"
     },
     {
       "index": 3,
       "text": "מי מתחבא ליד השלולית? צפרדע ירוקה! קווה, קווה.",
       "textNikud": "מִי מִתְחַבֵּא לְיַד הַשְּׁלוּלִית? צְפַרְדֵּעַ יְרֻקָּה! קְוָה, קְוָה.",
-      "image": "books/seed-garden/page-04.svg"
+      "image": "books/seed-garden/page-04.svg",
+      "audio": "books/seed-garden/narration-04-78dac999c5.mp3",
+      "audioSource": "recorded"
     },
     {
       "index": 4,
       "text": "מי מתחבא על הענף? ציפור כחולה! ציף, ציף.",
       "textNikud": "מִי מִתְחַבֵּא עַל הֶעָנָף? צִפּוֹר כְּחֻלָּה! צִיף, צִיף.",
-      "image": "books/seed-garden/page-05.svg"
+      "image": "books/seed-garden/page-05.svg",
+      "audio": "books/seed-garden/narration-05-ce1ee5da6b.mp3",
+      "audioSource": "recorded"
     },
     {
       "index": 5,
       "text": "מי מתחבא בתוך העשב? חתלתול רך! מיאו.",
       "textNikud": "מִי מִתְחַבֵּא בְּתוֹךְ הָעֵשֶׂב? חֲתַלְתּוּל רַךְ! מְיָאוּ.",
-      "image": "books/seed-garden/page-06.svg"
+      "image": "books/seed-garden/page-06.svg",
+      "audio": "books/seed-garden/narration-06-2c94efed0a.mp3",
+      "audioSource": "recorded"
     },
     {
       "index": 6,
       "text": "ומי מתחבא מאחורי העץ? זה אני! קוקו!",
       "textNikud": "וּמִי מִתְחַבֵּא מֵאֲחוֹרֵי הָעֵץ? זֶה אֲנִי! קוּקוּ!",
-      "image": "books/seed-garden/page-07.svg"
+      "image": "books/seed-garden/page-07.svg",
+      "audio": "books/seed-garden/narration-07-de4949c24f.mp3",
+      "audioSource": "recorded"
     }
   ]
 }

@@ -201,6 +201,21 @@ Results so far (2026-10-15, `kacha-ogeret-omeret`): clips are 1280×720, 24 fps,
 no visible watermark on the free account (SynthID stays); loops are smooth; with the margin framing the picture
 lines up exactly. Quota: page 13 + pages 1–5 used the day's 50 credits (one failed attempt may also have cost credits).
 
+### Film-style clips (Omni 1.2 Flash, 8 s, directed shots) — tested 2026-11-23 on `ai-chelm-the-hole`
+
+When the user wants it to look like a film, not a moving picture: write a shot list per page (2–3 shots with
+camera moves and CUTs, timed 0–3 s / 3–6 s / 6–8 s) and ask the model to extend the scene into the cream margins
+(a moving camera can't keep plain margins). Example: `scripts/sources/ai-specs/chelm-the-hole/film/shots.json`.
+- AI Studio (aistudio.google.com) video models are all Paid on the user's account; Flow (flow.google.com, its title
+  says "סטודיו AI לסרטונים") has **Omni 1.2 Flash** free: settings (gear in the chat panel) → ברירות המחדל של הסרטונים.
+  8 s at 720p costs **24 credits**, so ~2 clips a day.
+- The cuts really happen and look good. But the model invents backgrounds: in a shtetl it drew golden onion domes
+  (an Orthodox church). Always add "no churches, no onion domes, no crosses" and check the last shot.
+- Saving: `fetch(video.currentSrc)` fails from Flow (redirects to `*.googlevideo.com`). Navigate a second tab to the
+  `asb` URL; there the clip is same-origin: add the OPEN RX button, real-click it, `fetch(location.href)` → blob →
+  `rx.postMessage`. receiver.py accepts `*.googlevideo.com` since 2026-11-23.
+- After approving, Flow may jump into the clip editor (`/edit/...`); the arrow top-right goes back to the grid.
+
 ### Backup when Flow's daily quota runs out: Kling (free, web UI)
 
 Tested 2026-10-17 on page 13 of `kacha-ogeret-omeret`; Flow stays the first choice. `kling.ai/app` (Chrome, user signs in):

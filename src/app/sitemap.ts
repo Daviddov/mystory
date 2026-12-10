@@ -10,8 +10,12 @@ import { absoluteUrl } from "@/lib/seo";
 import { AGE_GROUP_INFO, CATEGORIES, READING_TIME_BUCKETS, THEMES, listingIndexable, readingTimeBucket, tagIndexable, tagSlug } from "@/lib/taxonomy";
 import { bookAgeGroups, type Book, type Collection } from "@/lib/types";
 
-// Books are published at any time, so the sitemap is built on request.
-export const dynamic = "force-dynamic";
+// Rebuilt in the background at most once a day. A published book, a collection
+// or a settings change calls revalidateLibrary(), which marks this stale at
+// once (src/lib/library-cache.ts), so a new book still appears right away.
+// Built on request, every crawler hit of /sitemap.xml re-listed all published
+// books and their image URLs: pure Active CPU, and the file changes rarely.
+export const revalidate = 86400;
 
 type Entry = MetadataRoute.Sitemap[number];
 

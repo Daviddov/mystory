@@ -60,7 +60,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 3
 
-> “אנחנו צריכים משהו שנוכל לראות,” צעקו. “משהו שילך לפנינו!” הם הלכו אל אהרן, והורידו את עגילי הזהב מהאוזניים. מהזהב נעשה עגל מבריק. וכולם רקדו סביבו ושכחו את מה ששמעו רק לפני כמה שבועות: “לא יהיה לך אלוהים אחרים.”
+> “אנחנו צריכים משהו שנוכל לראות,” צעקו אנשי הערב רב, שיצאו עם ישראל ממצרים. “משהו שילך לפנינו!” הם הלכו אל אהרן, והורידו את עגילי הזהב מהאוזניים. מהזהב נעשה עגל מבריק. ורבים רקדו סביבו ושכחו את מה ששמעו רק לפני כמה שבועות: “לא יהיה לך אלוהים אחרים.”
 
 ```text
 Illustration for page 3 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
@@ -125,7 +125,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 7
 
-> וה' שמע את התפילה של משה. “פסל לך שני לוחות אבן, כמו הראשונים,” אמר לו, “ועלה שוב אל ההר.” משה לקח אזמל ופטיש, וחצב בעצמו שני לוחות חדשים. הפעם הוא עבד לאט, בסבלנות.
+> וה' שמע את התפילה של משה. “פסל לך שני לוחות אבן, כמו הראשונים,” אמר לו, “ועלה שוב אל ההר.” את הלוחות הראשונים עשה ה' בעצמו. את הלוחות החדשים חצב משה בעצמו, באזמל ובפטיש, לאט ובסבלנות.
 
 ```text
 Illustration for page 7 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
@@ -180,7 +180,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 Illustration for page 10 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
 Format: 4:3 landscape.
 
-Scene: Moses stands at the foot of the mountain holding the whole tablets; his face itself glows with a soft warm inner light, like gentle sunlight on his skin, no rays and no ring around his head. He looks puzzled at the people's amazed expressions. Aaron and the people gaze at him with wonder and joy, children pointing. Medium-wide shot.
+Scene: Moses stands at the foot of the mountain holding the whole tablets; his face itself glows with a soft warm inner light, like gentle sunlight on his skin, no rays and no ring around his head. He looks puzzled at the people's amazed expressions. Aaron and the people gaze at him with wonder and joy, children pointing. Every man and boy has his head covered (head-cloth, hood or kippah). Medium-wide shot.
 
 Characters in this picture (keep exactly this look):
 - Moses: tall slender man about 80 but strong, long beard brown turning grey, kind deep-set brown eyes, olive skin, undyed cream wool robe with a brown striped mantle, brown head cloth, plain wooden shepherd's staff
@@ -192,7 +192,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 11
 
-> ומה עשו עם הלוחות השבורים? זרקו אותם? לא! חכמינו מספרים ששמו אותם בארון הקודש, ממש ליד הלוחות החדשים. גם השבורים יקרים, כי הם מזכירים לנו מאיפה באנו, ואיך למדנו לתקן.
+> ומה עשו עם הלוחות השבורים? זרקו אותם? לא! חכמינו מספרים ששמו אותם בארון הברית, ממש ליד הלוחות החדשים. גם השבורים יקרים, כי הם מזכירים לנו מאיפה באנו, ואיך למדנו לתקן.
 
 ```text
 Illustration for page 11 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
@@ -208,7 +208,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 12
 
-> גם לנו קורה לטעות. לפעמים אנחנו לא מצליחים לחכות, או עושים משהו שאחר כך אנחנו מצטערים עליו. אבל תמיד אפשר להגיד סליחה, לנסות שוב, ולהתחיל לוח חדש. והטעויות? הן לא נעלמות. הן הופכות לחלק ממה שלמדנו.
+> גם לנו קורה לטעות. לפעמים אנחנו לא מצליחים לחכות, או עושים משהו שאחר כך אנחנו מצטערים עליו. אבל תמיד אפשר להגיד סליחה, לנסות שוב, ולהתחיל לוח חדש. וה', שהוא רחום וחנון, מחכה שנחזור אליו. והטעויות? הן לא נעלמות. הן הופכות לחלק ממה שלמדנו.
 
 ```text
 Illustration for page 12 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, bright friendly palette, rounded friendly faces with expressive eyes, present-day Israel: apartments with balconies, kindergartens, moshav fields, Jerusalem stone, a warm Jewish family home (Shabbat candles, mezuzah, bookshelf with holy books). Calm, warm, safe mood.

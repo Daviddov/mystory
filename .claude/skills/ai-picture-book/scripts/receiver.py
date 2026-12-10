@@ -18,8 +18,9 @@ os.makedirs(OUT, exist_ok=True)
 
 RX = """<!doctype html><title>rx</title><body>receiver<script>
 addEventListener('message', function (e) {
-  var ok = ['https://gemini.google.com', 'https://aistudio.google.com', 'https://chatgpt.com', 'https://grok.com', 'https://elevenlabs.io', 'https://flow.google.com', 'https://labs.google'];
-  if (ok.indexOf(e.origin) < 0) return;
+  var ok = ['https://gemini.google.com', 'https://aistudio.google.com', 'https://chatgpt.com', 'https://grok.com', 'https://elevenlabs.io', 'https://flow.google.com', 'https://labs.google', 'https://kling.ai', 'https://app.klingai.com', 'https://firefly.adobe.com', 'https://dreamina.capcut.com', 'https://hailuoai.video'];
+  // Flow clips redirect to https://*.googlevideo.com; the clip is only same-origin there.
+  if (ok.indexOf(e.origin) < 0 && !/^https:\/\/[a-z0-9-]+\.googlevideo\.com$/.test(e.origin)) return;
   var src = e.source, from = e.origin;
   if (e.data.get) {  // the page asks for a text file from the output folder (prompts), e.g. {get: 'grids.json'}
     fetch('/' + e.data.get).then(function (r) { return r.text(); }).then(function (t) {

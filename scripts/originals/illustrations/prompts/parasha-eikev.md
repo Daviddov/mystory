@@ -185,13 +185,13 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 10
 
-> בערב כל המשפחה ישבה לאכול. בועז חילק לכל אחד משהו מהסל: לאמא ענבים, לאחות רימון, ולסבא תמר.
+> בערב כל המשפחה ישבה לאכול. על השולחן היה לחם מחיטה, ובועז חילק לכל אחד משהו מהסל: לאמא ענבים, לאחות רימון, ולסבא תמר.
 
 ```text
 Illustration for page 10 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, bright friendly palette, rounded friendly faces with expressive eyes, present-day Israel: apartments with balconies, kindergartens, moshav fields, Jerusalem stone, a warm Jewish family home (Shabbat candles, mezuzah, bookshelf with holy books). Calm, warm, safe mood.
 Format: 4:3 landscape.
 
-Scene: Evening family dinner around a wooden table on the porch, warm hanging lights. Boaz proudly walks around the table sharing from his basket: grapes to Ima, a pomegranate to Noga, a date to Saba. Plates with bread and salads, smiles all around. Medium-wide shot, golden evening light.
+Scene: Evening family dinner around a wooden table on the porch, warm hanging lights. Boaz proudly walks around the table sharing from his basket: grapes to Ima, a pomegranate to Noga, a date to Saba. A loaf of wheat bread in the middle of the table, plates with salads, smiles all around. Medium-wide shot, golden evening light.
 
 Characters in this picture (keep exactly this look):
 - Boaz: Boy about 6 years old, sturdy and energetic, sun-tanned olive skin, short curly light-brown hair, freckles, bright green-brown eyes, small navy knitted kippah, orange T-shirt, khaki shorts, blue sneakers; signature item: a round wicker basket with a handle that he carries everywhere.
@@ -229,7 +229,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 Illustration for page 12 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, bright friendly palette, rounded friendly faces with expressive eyes, present-day Israel: apartments with balconies, kindergartens, moshav fields, Jerusalem stone, a warm Jewish family home (Shabbat candles, mezuzah, bookshelf with holy books). Calm, warm, safe mood.
 Format: 4:3 landscape.
 
-Scene: The whole family sits around the table saying the grace after meals together, each holding a small closed booklet with a plain decorated cover. Boaz sits up straight with a huge proud smile, his empty basket beside him. Saba leads, eyes gently closed. Warm light, feeling of gratitude and togetherness.
+Scene: The whole family sits around the table saying the grace after meals together, each holding a small closed booklet with a plain decorated cover. Boaz sits up straight with a huge proud smile, his empty basket beside him. Saba leads, eyes gently closed. The whole family is fully inside the frame, every head and face complete, nothing cut off at the top or sides; Noga in her purple shirt. Warm light, feeling of gratitude and togetherness.
 
 Characters in this picture (keep exactly this look):
 - Boaz: Boy about 6 years old, sturdy and energetic, sun-tanned olive skin, short curly light-brown hair, freckles, bright green-brown eyes, small navy knitted kippah, orange T-shirt, khaki shorts, blue sneakers; signature item: a round wicker basket with a handle that he carries everywhere.

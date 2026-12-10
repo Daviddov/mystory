@@ -217,7 +217,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 12
 
-> גם את, גם אתה, יכולים להגיד הלילה ״שמע ישראל״ לפני שנרדמים. לכסות את העיניים, לנשום לאט, ולהרגיש כמה אוהבים אתכם. לילה טוב.
+> גם את, גם אתה, יכולים להגיד הלילה ״שמע ישראל״ לפני שנרדמים. לכסות את העיניים, לנשום לאט, ולהרגיש כמה ה' אוהב אתכם. לילה טוב.
 
 ```text
 Illustration for page 12 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, bright friendly palette, rounded friendly faces with expressive eyes, present-day Israel: apartments with balconies, kindergartens, moshav fields, Jerusalem stone, a warm Jewish family home (Shabbat candles, mezuzah, bookshelf with holy books). Calm, warm, safe mood.

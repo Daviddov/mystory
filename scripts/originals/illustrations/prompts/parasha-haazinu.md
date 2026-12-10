@@ -115,7 +115,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 6
 
-> ״למה אתה נושא אותי על הגב,״ שאל הגוזל, ״ולא ברגליים?״ ״כי ככה אני תמיד ביניך לבין כל מה שבא מלמטה,״ אמר אבא נשר. ״אני השומר שלך.״
+> ״למה אתה נושא אותי על הכנפיים,״ שאל הגוזל, ״ולא ברגליים?״ ״כי ככה אני תמיד ביניך לבין כל מה שבא מלמטה,״ אמר אבא נשר. ״אני השומר שלך.״
 
 ```text
 Illustration for page 6 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
@@ -217,7 +217,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 12
 
-> גם אתם לומדים כל יום משהו חדש: לטפס, לרכוב, לכתוב, לישון לבד. ולפעמים זה מפחיד. אבל יש מי שמרחף לידכם ושומר עליכם, עד שתעופו בעצמכם.
+> גם אתם לומדים כל יום משהו חדש: לטפס, לרכוב, לכתוב, לישון לבד. ולפעמים זה מפחיד. אבל ה' שומר עליכם, כמו נשר שפורש כנפיים על הגוזלים שלו. וגם אבא ואמא מרחפים לידכם, עד שתעופו בעצמכם.
 
 ```text
 Illustration for page 12 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.

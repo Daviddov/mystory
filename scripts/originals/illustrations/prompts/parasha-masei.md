@@ -98,7 +98,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 5
 
-> “מרה,” קורא סבא. “שם היו מים מרים, ומשה המתיק אותם בעזרת עץ.” אלון מצייר עץ קטן. “ואחרי מרה, אילים. שם היו שתים עשרה עיינות מים ושבעים עצי תמר.” אלון מצייר עצים, עד שהיד שלו כואבת. “אולי רק עשרה,” הוא מתפשר.
+> “מרה,” קורא סבא. “שם היו מים מרים, ומשה המתיק אותם בעזרת עץ.” אלון מצייר עץ קטן. “ואחרי מרה, אילים. שם היו שתים עשרה עינות מים ושבעים עצי תמר.” אלון מצייר עצים, עד שהיד שלו כואבת. “אולי רק עשרה,” הוא מתפשר.
 
 ```text
 Illustration for page 5 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, bright friendly palette, rounded friendly faces with expressive eyes, present-day Israel: apartments with balconies, kindergartens, moshav fields, Jerusalem stone, a warm Jewish family home (Shabbat candles, mezuzah, bookshelf with holy books). Calm, warm, safe mood.
@@ -115,7 +115,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 6
 
-> “ומדבר סיני,” אומר סבא, והקול שלו נעשה חגיגי. “כאן קיבלנו את התורה.” אלון מצייר הר גדול, ועליו ענן. אחר כך הוא מוסיף עוד ועוד נקודות. יש תחנות עם שמות מצחיקים, כמו בני יעקן. “ומה קרה בחשמונה?” “את זה,” צוחק סבא, “גם אני לא יודע. אולי סתם נחו שם.”
+> “ומדבר סיני,” אומר סבא, והקול שלו נעשה חגיגי. “כאן קיבלנו את התורה.” אלון מצייר הר גדול, ועליו ענן. אחר כך הוא מוסיף עוד ועוד נקודות. יש תחנות עם שמות מצחיקים, כמו בני יעקן. “ומה קרה בחשמונה?” “את זה,” אומר סבא, “התורה לא מספרת. אבל ה' זכר גם את התחנה הזאת.”
 
 ```text
 Illustration for page 6 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, bright friendly palette, rounded friendly faces with expressive eyes, present-day Israel: apartments with balconies, kindergartens, moshav fields, Jerusalem stone, a warm Jewish family home (Shabbat candles, mezuzah, bookshelf with holy books). Calm, warm, safe mood.
@@ -155,7 +155,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 Illustration for page 8 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, bright friendly palette, rounded friendly faces with expressive eyes, present-day Israel: apartments with balconies, kindergartens, moshav fields, Jerusalem stone, a warm Jewish family home (Shabbat candles, mezuzah, bookshelf with holy books). Calm, warm, safe mood.
 Format: 4:3 landscape.
 
-Scene: Alon jumps up excitedly, waving his arms and acting out family trip memories; above him small playful vignettes show a family picnic, a boy splashing in a stream, and a dad scratching his head beside a car at a crossroads. Grandpa laughs with his head thrown back. Bright, joyful kitchen scene, medium shot.
+Scene: Alon jumps up excitedly, waving his arms and acting out family trip memories; above him small playful vignettes show a family picnic (the mother's hair covered by a head scarf, the father and boys in kippot), a boy in a kippah splashing in a stream, and a dad in a kippah scratching his head beside a car at a crossroads. Grandpa laughs with his head thrown back. Bright, joyful kitchen scene, medium shot.
 
 Characters in this picture (keep exactly this look):
 - Alon: Alon, boy about 8, skinny, light olive skin, messy light-brown hair, big curious green eyes, a gap-toothed grin, striped orange-and-white T-shirt, navy shorts, white sneakers, a small blue knitted kippah; often wears a floppy khaki hiking hat.

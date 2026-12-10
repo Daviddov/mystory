@@ -54,7 +54,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 Illustration for page 2 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
 Format: 4:3 landscape.
 
-Scene: Moses and Aaron sit together on a low stone outside a tent. Moses touches his own lips with a worried, shy look; Aaron puts a big warm hand on his brother's shoulder and smiles encouragingly. A soft warm light from above falls gently on both of them, no figure in the sky. Intimate two-shot, evening glow.
+Scene: Moses and Aaron, two grown brothers, sit together on a low stone outside a tent. Moses, a tall man of 80 with a long brown beard streaked with grey and a brown head cloth, touches his own lips with a worried, shy look; Aaron, in his white head cloth, puts a big warm hand on his brother's shoulder and smiles encouragingly. A soft warm light from above falls gently on both of them, no figure in the sky. Intimate two-shot, evening glow. Moses is NOT a boy.
 
 Characters in this picture (keep exactly this look):
 - Moses: tall slender man about 80 but strong, long brown beard with first streaks of grey, kind deep-set brown eyes, a little shy expression, olive skin, undyed cream wool robe with a brown striped mantle, brown head cloth, plain wooden shepherd's staff
@@ -65,13 +65,13 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 3
 
-> הם הלכו יחד אל הארמון של פרעה, ארמון ענק עם עמודים גבוהים. אהרן נשם עמוק ואמר בנימוס: “כך אמר ה': שלח את עמי.”
+> הם הלכו יחד אל הארמון של פרעה, ארמון ענק עם עמודים גבוהים. אהרן נשם עמוק ואמר בנימוס: “כך אמר ה': שלח את עמי, ויעבדוני.”
 
 ```text
 Illustration for page 3 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
 Format: 4:3 landscape.
 
-Scene: Moses and Aaron, looking small, walk toward Pharaoh's enormous palace with towering painted columns and giant stone statues. Aaron takes a deep breath, chest raised, staff in hand; Moses walks close beside him. Low camera angle making the palace huge and the brothers brave. Bright midday sun, long shadows.
+Scene: Moses and Aaron, two bearded old men of about 80 in their head cloths, small against Pharaoh's enormous palace with towering painted columns and giant stone statues, walk toward it side by side. Aaron takes a deep breath, chest raised, staff in hand; Moses, as tall as Aaron, walks close beside him. Low camera angle making the palace huge and the brothers brave. Bright midday sun, long shadows. Moses is NOT a child.
 
 Characters in this picture (keep exactly this look):
 - Moses: tall slender man about 80 but strong, long brown beard with first streaks of grey, kind deep-set brown eyes, a little shy expression, olive skin, undyed cream wool robe with a brown striped mantle, brown head cloth, plain wooden shepherd's staff
@@ -100,7 +100,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 5
 
-> אז אהרן הרים את המטה מעל היאור, והמים נהיו אדומים, כמו מיץ פטל. למה אהרן ולא משה? כי פעם, כשמשה היה תינוק בתיבה, היאור שמר עליו. ומשה לא רצה להכות את מי ששמר עליו.
+> אז אהרן הרים את המטה מעל היאור, והמים נהפכו לדם, אדומים־אדומים, ואף מצרי לא יכול היה לשתות מהם. למה אהרן ולא משה? כי פעם, כשמשה היה תינוק בתיבה, היאור שמר עליו. ומשה לא רצה להכות את מי ששמר עליו.
 
 ```text
 Illustration for page 5 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
@@ -184,7 +184,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 10
 
-> ואחר כך ירד ברד: אבנים קטנות של קרח, ובתוכן ברקים של אש. רק בארץ גושן, שם גרו בני ישראל, היה שקט.
+> ואחרי עוד מכות, ירד ברד: אבנים קטנות של קרח, ובתוכן ברקים של אש. רק בארץ גושן, שם גרו בני ישראל, היה שקט.
 
 ```text
 Illustration for page 10 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
@@ -197,7 +197,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 11
 
-> משה ואהרן לא צעקו ולא נעלבו. הם חזרו שוב, ושוב, ושוב, ואמרו כל פעם באומץ ובנימוס את אותו הדבר: “שלח את עמי.”
+> משה ואהרן לא צעקו ולא נעלבו. הם חזרו שוב, ושוב, ושוב, ואמרו כל פעם באומץ ובנימוס את אותו הדבר: “שלח את עמי, ויעבדוני.”
 
 ```text
 Illustration for page 11 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
@@ -214,13 +214,13 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 12
 
-> פרעה עוד לא הסכים. אבל אהרן ידע: מי שממשיך לבקש את מה שנכון, בסוף מקשיבים לו. והיום ההוא כבר מתקרב.
+> פרעה עוד לא הסכים. אבל משה ואהרן ידעו: ה' הבטיח ׳והוצאתי אתכם... וגאלתי אתכם׳, ומה שה' מבטיח – קורה. והיום ההוא כבר מתקרב.
 
 ```text
 Illustration for page 12 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.
 Format: 4:3 landscape.
 
-Scene: Evening on a hill above the Hebrew houses of Goshen. Aaron stands with his staff, looking toward the far-off palace with a quiet, hopeful smile; Moses stands beside him. The sky is turning from orange to soft blue, and a first bright star shines. Families light lamps below. Peaceful, hopeful wide shot.
+Scene: Evening on a hill above the Hebrew houses of Goshen. Aaron, in his white head cloth, and Moses, in his brown head cloth, stand side by side with their staffs, both fully inside the picture, looking toward the far-off palace with quiet, hopeful faces. The sky is turning from orange to soft blue, and a first bright star shines. Families light lamps below. Peaceful, hopeful wide shot, clean picture edges with no border lines.
 
 Characters in this picture (keep exactly this look):
 - Aaron: Moses' older brother, man in his eighties but sturdy, a bit shorter and broader than Moses, long full grey beard, bushy grey eyebrows, warm smiling brown eyes, olive skin, sand-colored wool robe with a dark-red sash, white head cloth, holds a smooth almond-wood staff
@@ -231,7 +231,7 @@ Rules: No text, letters, words or numbers anywhere in the picture (no signs, no 
 
 ## Page 13
 
-> גם לך קרה שביקשת משהו חשוב, ולא הקשיבו לך? אפשר לנסות שוב. בלי לצעוק, בלי לוותר, בקול ברור, כמו אהרן.
+> גם לך קרה שביקשת משהו חשוב, ולא הקשיבו לך? אפשר לנסות שוב. בלי לצעוק, בלי לוותר, בקול ברור, כמו אהרן – ולבקש גם מה'.
 
 ```text
 Illustration for page 13 of a children's picture book. Children's picture-book illustration, soft watercolor and gouache with gentle pencil lines, warm golden light, earthy Middle-Eastern palette (sand, olive green, terracotta, sky blue), rounded friendly faces with expressive eyes, ancient Near-East setting of the Torah era: tents, desert hills, stone villages, simple wool and linen robes, head coverings, sandals. Calm, warm, safe mood.

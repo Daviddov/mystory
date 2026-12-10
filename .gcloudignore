@@ -1,0 +1,37 @@
+# What `gcloud builds submit` uploads to Cloud Build (docs/deploy-cloud-run.md).
+# Same as .dockerignore, but keeps Dockerfile and .dockerignore, which the
+# build needs. Without this file gcloud uploads data/ and scripts/ (~10 GB).
+
+node_modules
+.next
+out
+build
+*.tsbuildinfo
+next-env.d.ts
+
+.env*
+*.pem
+
+data
+
+.git
+.gitignore
+.cc10x
+.claude
+.vercel
+.vscode
+.idea
+coverage
+
+scripts
+exports
+supabase
+
+docs
+*.md
+!README.md
+
+src/**/*.test.ts
+src/**/*.test.tsx
+src/test
+vitest.config.mts

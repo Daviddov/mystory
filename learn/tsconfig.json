@@ -1,0 +1,13 @@
+{
+  // For the learn scripts only (`cd learn && tsx scripts/...`, see the
+  // learn:* scripts in ../package.json): tsx reads the tsconfig in the working
+  // directory, and the scripts import the learn modules through @learn.
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "paths": {
+      "@/*": ["../src/*"],
+      "@learn/*": ["./src/*"]
+    }
+  },
+  "include": []
+}

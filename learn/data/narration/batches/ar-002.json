@@ -1,0 +1,127 @@
+{
+  "id": "ar-002",
+  "language": "ar",
+  "words": [
+    {
+      "word": "نظرت",
+      "say": "نَظَرَتْ",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "يحب",
+      "say": "يُحِبّ",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "وجدت",
+      "say": "وَجَدَتْ",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "رأى",
+      "say": "رَأَى",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "ضحكت",
+      "say": "ضَحِكَتْ",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "جلس",
+      "say": "جَلَسْ",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "تلعب",
+      "say": "تَلْعَبْ",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "سمعت",
+      "say": "سَمِعَتْ",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "جلست",
+      "say": "جَلَسَتْ",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "وجد",
+      "say": "وَجَدْ",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "جاءت",
+      "say": "جَاءَتْ",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "عاد",
+      "say": "عَادْ",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "يسأل",
+      "say": "يَسْأَلْ",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "كنا",
+      "say": "كُنَّا",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "وقف",
+      "say": "وَقَفْ",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "ماذا",
+      "say": "مَاذَا",
+      "theme": "question-words"
+    },
+    {
+      "word": "كيف",
+      "say": "كَيْفْ",
+      "theme": "question-words"
+    },
+    {
+      "word": "أين",
+      "say": "أَيْنْ",
+      "theme": "question-words"
+    },
+    {
+      "word": "كم",
+      "say": "كَمْ",
+      "theme": "question-words"
+    },
+    {
+      "word": "متى",
+      "say": "مَتَى",
+      "theme": "question-words"
+    },
+    {
+      "word": "صباح",
+      "say": "صَبَاحْ",
+      "theme": "social"
+    },
+    {
+      "word": "نعم",
+      "say": "نَعَمْ",
+      "theme": "social"
+    },
+    {
+      "word": "مرحبا",
+      "say": "مَرْحَبَا",
+      "theme": "social"
+    },
+    {
+      "word": "شكرا",
+      "say": "شُكْرًا",
+      "theme": "social"
+    }
+  ],
+  "text": "نَظَرَتْ. يُحِبّ. وَجَدَتْ. رَأَى. ضَحِكَتْ. جَلَسْ. تَلْعَبْ. سَمِعَتْ. جَلَسَتْ. وَجَدْ. جَاءَتْ. عَادْ. يَسْأَلْ. كُنَّا. وَقَفْ. مَاذَا. كَيْفْ. أَيْنْ. كَمْ. مَتَى. صَبَاحْ. نَعَمْ. مَرْحَبَا. شُكْرًا."
+}

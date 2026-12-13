@@ -1,0 +1,127 @@
+{
+  "id": "en-028",
+  "language": "en",
+  "words": [
+    {
+      "word": "nose",
+      "say": "nose",
+      "theme": "body"
+    },
+    {
+      "word": "leg",
+      "say": "leg",
+      "theme": "body"
+    },
+    {
+      "word": "legs",
+      "say": "legs",
+      "theme": "body"
+    },
+    {
+      "word": "tail",
+      "say": "tail",
+      "theme": "body"
+    },
+    {
+      "word": "foot",
+      "say": "foot",
+      "theme": "body"
+    },
+    {
+      "word": "tummy",
+      "say": "tummy",
+      "theme": "body"
+    },
+    {
+      "word": "finger",
+      "say": "finger",
+      "theme": "body"
+    },
+    {
+      "word": "ear",
+      "say": "ear",
+      "theme": "body"
+    },
+    {
+      "word": "body",
+      "say": "body",
+      "theme": "body"
+    },
+    {
+      "word": "eye",
+      "say": "eye",
+      "theme": "body"
+    },
+    {
+      "word": "teeth",
+      "say": "teeth",
+      "theme": "body"
+    },
+    {
+      "word": "shoulder",
+      "say": "shoulder",
+      "theme": "body"
+    },
+    {
+      "word": "shoulders",
+      "say": "shoulders",
+      "theme": "body"
+    },
+    {
+      "word": "knees",
+      "say": "knees",
+      "theme": "body"
+    },
+    {
+      "word": "neck",
+      "say": "neck",
+      "theme": "body"
+    },
+    {
+      "word": "stomach",
+      "say": "stomach",
+      "theme": "body"
+    },
+    {
+      "word": "fingers",
+      "say": "fingers",
+      "theme": "body"
+    },
+    {
+      "word": "skin",
+      "say": "skin",
+      "theme": "body"
+    },
+    {
+      "word": "blood",
+      "say": "blood",
+      "theme": "body"
+    },
+    {
+      "word": "bone",
+      "say": "bone",
+      "theme": "body"
+    },
+    {
+      "word": "wing",
+      "say": "wing",
+      "theme": "body"
+    },
+    {
+      "word": "knee",
+      "say": "knee",
+      "theme": "body"
+    },
+    {
+      "word": "home",
+      "say": "home",
+      "theme": "home"
+    },
+    {
+      "word": "house",
+      "say": "house",
+      "theme": "home"
+    }
+  ],
+  "text": "nose. leg. legs. tail. foot. tummy. finger. ear. body. eye. teeth. shoulder. shoulders. knees. neck. stomach. fingers. skin. blood. bone. wing. knee. home. house."
+}

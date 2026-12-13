@@ -1,0 +1,127 @@
+{
+  "id": "en-014",
+  "language": "en",
+  "words": [
+    {
+      "word": "tomorrow",
+      "say": "tomorrow",
+      "theme": "time"
+    },
+    {
+      "word": "sometimes",
+      "say": "sometimes",
+      "theme": "time"
+    },
+    {
+      "word": "early",
+      "say": "early",
+      "theme": "time"
+    },
+    {
+      "word": "noon",
+      "say": "noon",
+      "theme": "time"
+    },
+    {
+      "word": "afternoon",
+      "say": "afternoon",
+      "theme": "time"
+    },
+    {
+      "word": "late",
+      "say": "late",
+      "theme": "time"
+    },
+    {
+      "word": "hour",
+      "say": "hour",
+      "theme": "time"
+    },
+    {
+      "word": "yesterday",
+      "say": "yesterday",
+      "theme": "time"
+    },
+    {
+      "word": "tree",
+      "say": "tree",
+      "theme": "nature"
+    },
+    {
+      "word": "sky",
+      "say": "sky",
+      "theme": "nature"
+    },
+    {
+      "word": "sun",
+      "say": "sun",
+      "theme": "nature"
+    },
+    {
+      "word": "rain",
+      "say": "rain",
+      "theme": "nature"
+    },
+    {
+      "word": "leaves",
+      "say": "leaves",
+      "theme": "nature"
+    },
+    {
+      "word": "river",
+      "say": "river",
+      "theme": "nature"
+    },
+    {
+      "word": "wind",
+      "say": "wind",
+      "theme": "nature"
+    },
+    {
+      "word": "trees",
+      "say": "trees",
+      "theme": "nature"
+    },
+    {
+      "word": "ground",
+      "say": "ground",
+      "theme": "nature"
+    },
+    {
+      "word": "forest",
+      "say": "forest",
+      "theme": "nature"
+    },
+    {
+      "word": "moon",
+      "say": "moon",
+      "theme": "nature"
+    },
+    {
+      "word": "stones",
+      "say": "stones",
+      "theme": "nature"
+    },
+    {
+      "word": "branch",
+      "say": "branch",
+      "theme": "nature"
+    },
+    {
+      "word": "stars",
+      "say": "stars",
+      "theme": "nature"
+    },
+    {
+      "word": "field",
+      "say": "field",
+      "theme": "nature"
+    },
+    {
+      "word": "sea",
+      "say": "sea",
+      "theme": "nature"
+    }
+  ],
+  "text": "tomorrow. sometimes. early. noon. afternoon. late. hour. yesterday. tree. sky. sun. rain. leaves. river. wind. trees. ground. forest. moon. stones. branch. stars. field. sea."
+}

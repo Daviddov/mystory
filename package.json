@@ -25,7 +25,22 @@
     "illustration-prompts": "tsx scripts/illustration-prompts.ts",
     "translate:file": "tsx scripts/translate-file.ts",
     "import:ein-yaakov": "tsx scripts/import-ein-yaakov.ts",
-    "export:media": "tsx scripts/export-media.ts"
+    "export:media": "tsx scripts/export-media.ts",
+    "learn:vocab:build": "cd learn && tsx scripts/build-vocab.ts",
+    "learn:groups:build": "cd learn && tsx scripts/build-groups.ts",
+    "learn:gloss:build": "cd learn && tsx scripts/build-gloss.ts",
+    "learn:pronounce:build": "cd learn && tsx scripts/build-pronunciations.ts",
+    "learn:spoken:estimate": "cd learn && tsx scripts/rewrite-spoken.ts --estimate",
+    "learn:spoken:dry": "cd learn && tsx scripts/rewrite-spoken.ts --dry-run",
+    "learn:spoken:rewrite": "cd learn && tsx scripts/rewrite-spoken.ts",
+    "learn:meanings:build": "cd learn && tsx scripts/build-meanings.ts",
+    "learn:stories:build": "cd learn && tsx scripts/build-stories.ts",
+    "learn:narration:plan": "cd learn && tsx scripts/narration/plan.ts",
+    "learn:narration:split": "cd learn && tsx scripts/narration/split.ts",
+    "learn:spoken:merge": "cd learn && tsx scripts/merge-spoken.ts",
+    "learn:spoken:promote": "cd learn && tsx scripts/promote-spoken.ts",
+    "learn:spoken:status": "cd learn && tsx scripts/promote-spoken.ts --status",
+    "learn:narration:receive": "cd learn && node scripts/narration/receive.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.133.0",

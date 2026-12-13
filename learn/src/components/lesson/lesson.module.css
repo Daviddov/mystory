@@ -1,0 +1,830 @@
+/* Lesson shell styling.
+ *
+ * Plain CSS modules: no UI library, no framework. Logical properties only
+ * (inline-start/end, block-start/end, margin-inline), so the same stylesheet
+ * lays out correctly whether the chrome runs right-to-left or left-to-right —
+ * nothing here is mirrored and nothing asks which direction it is in.
+ *
+ * REUSE. The shared primitives — the page wrapper, its colour variables, the
+ * buttons, the focus ring, the badges, the big marked word, the skip link —
+ * come from ../learn/learn.module.css, which is applied in the TSX. This file
+ * holds only what the lesson screens added: the mode grid, the resume block,
+ * the two-sided word row, the stage list, the quiz options and the learning
+ * tally. Every colour below is one of the variables that wrapper defines, so
+ * dark mode and the focus ring come along for free.
+ *
+ * TOUCH TARGETS. Every interactive thing in this file is at least `--touch`,
+ * which is mystory's 3rem — his number, sized for a child's finger, and larger
+ * than the 2.75rem this project had been using.
+ */
+
+/* --- the lesson's own heading ------------------------------------------- */
+.lessonHead {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin-block-end: 1.5rem;
+}
+.lessonNumber {
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+/* The exercise screens' heading: one small line, so the card starts high. */
+.lessonHeadCompact {
+  margin-block-end: 0.75rem;
+}
+.lessonHeadCompact .crumbs {
+  margin-block-end: 0.35rem;
+}
+.compactTitle {
+  margin: 0;
+  font-size: 1.1rem;
+  line-height: 1.3;
+}
+.stageSection {
+  margin-block: 0 0.5rem;
+}
+
+/* Where the learner is inside a stage: a bar plus "3/6". */
+.run {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-block: 0.25rem 0.9rem;
+}
+.runBar {
+  flex: 1 1 auto;
+  block-size: 0.5rem;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--line) 70%, transparent);
+  overflow: hidden;
+}
+.runFill {
+  display: block;
+  block-size: 100%;
+  border-radius: inherit;
+  background: var(--accent);
+  transition: inline-size 0.3s ease;
+}
+.runText {
+  flex: 0 0 auto;
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+}
+@media (prefers-reduced-motion: reduce) {
+  .runFill {
+    transition: none;
+  }
+}
+
+/* --- "ממשיכים מאיפה שעצרת" + המשך -------------------------------------- */
+.resume {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.6rem;
+  padding: 1rem 1.1rem;
+  margin-block-end: 1.75rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: color-mix(in srgb, var(--accent) 6%, transparent);
+}
+.resumeLead {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+.resumeWhere {
+  margin: 0;
+  font-weight: 600;
+}
+.resumeAction {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-block-start: 0.25rem;
+}
+
+/* --- the five modes ----------------------------------------------------- */
+.modeGrid {
+  display: grid;
+  gap: 0.75rem;
+  /* auto-FIT, not auto-fill: five tiles in a four-track row used to leave a
+     whole empty column beside the fifth, which reads as the content column
+     being off-centre. auto-fit collapses the empty track and the tiles
+     stretch across the row instead. */
+  grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
+  list-style: none;
+  padding: 0;
+  margin: 0 0 2rem;
+}
+.modeTile {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  min-block-size: var(--touch);
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper);
+  color: inherit;
+  text-decoration: none;
+}
+.modeTile:hover {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 6%, transparent);
+}
+.modeTileCurrent {
+  border-color: var(--accent);
+  border-inline-start-width: 4px;
+}
+.modeTop {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.6rem;
+}
+.modeName {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+.modeCount {
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  color: var(--accent);
+  /* done/total is read as one token in both directions. */
+  unicode-bidi: isolate;
+}
+.modeCountDone {
+  color: var(--ready);
+}
+.modeLede {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 0.85rem;
+}
+
+/* --- a bar, drawn from a count. Never a goal, never a day. -------------- */
+.meter {
+  block-size: 0.4rem;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--ink-soft) 25%, transparent);
+  overflow: hidden;
+}
+.meterFill {
+  display: block;
+  block-size: 100%;
+  border-radius: 999px;
+  background: var(--accent);
+}
+.meterFillDone {
+  background: var(--ready);
+}
+
+/* --- stage list --------------------------------------------------------- */
+.groupBlock {
+  margin-block-end: 1.75rem;
+}
+.groupHead {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0 0 0.6rem;
+  font-size: 1.1rem;
+}
+.groupMeta {
+  font-size: 0.85rem;
+  font-weight: 400;
+  color: var(--ink-soft);
+}
+.stageList {
+  display: grid;
+  gap: 0.6rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.stageRow {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.9rem;
+  min-block-size: var(--touch);
+  padding: 0.75rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper);
+  color: inherit;
+  text-decoration: none;
+}
+.stageRow:hover {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 6%, transparent);
+}
+.stagePosition {
+  flex: none;
+  padding: 0.15rem 0.6rem;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--ink-soft);
+  unicode-bidi: isolate;
+}
+.stageTitle {
+  flex: 1 1 10rem;
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+}
+.stagePreview {
+  flex: 1 1 100%;
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+  unicode-bidi: isolate;
+}
+.stageCount {
+  flex: none;
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  color: var(--accent);
+  unicode-bidi: isolate;
+}
+
+/* --- the word row ------------------------------------------------------- */
+.wordRows {
+  display: grid;
+  gap: 0.5rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.wordRow {
+  padding: 0.75rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper);
+}
+.wordRowKnown {
+  border-inline-start: 4px solid var(--ready);
+}
+/* meaning | word | audio, on one line; the meaning gives way first. */
+.wordRowMain {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.wordRowMeaning {
+  flex: 1 1 6rem;
+  min-inline-size: 0;
+  margin: 0;
+  font-size: 1rem;
+  unicode-bidi: isolate;
+}
+.wordRowTarget {
+  flex: 0 1 auto;
+  min-inline-size: 0;
+  margin: 0;
+  text-align: end;
+  font-size: 1.6rem;
+  line-height: 1.5;
+  font-weight: 700;
+  /* The word is in the target language, the meaning in the learner's own.
+     Isolating each stops one from reordering the other on a mixed line. */
+  unicode-bidi: isolate;
+}
+.wordRowTranslit {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+  text-align: end;
+  unicode-bidi: isolate;
+}
+.wordRowSide {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.1rem;
+  min-inline-size: 0;
+}
+/* The one-line note. Under the word it is about, and nowhere else. */
+.wordNote {
+  margin: 0.45rem 0 0;
+  padding-inline-start: 0.6rem;
+  border-inline-start: 3px solid color-mix(in srgb, var(--accent) 45%, transparent);
+  color: var(--ink-soft);
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+.wordFlag {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--ready);
+  font-weight: 600;
+}
+
+/* --- audio button ------------------------------------------------------- */
+.audioButton {
+  flex: none;
+  inline-size: var(--touch);
+  block-size: var(--touch);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font: inherit;
+  padding: 0;
+  border: 1px solid var(--accent);
+  border-radius: 50%;
+  background: var(--paper);
+  color: var(--accent);
+  cursor: pointer;
+}
+.audioButton:hover {
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+}
+.audioButton[disabled] {
+  opacity: 0.5;
+  cursor: progress;
+}
+.audioButtonPlaying {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+.audioGlyph {
+  font-size: 1.1rem;
+  line-height: 1;
+}
+
+/* --- one word, large: the learn walk-through and the quiz prompt --------- */
+.teachCard {
+  padding: 1.5rem 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  text-align: center;
+}
+.teachWord {
+  margin: 0;
+  font-size: 2.6rem;
+  line-height: 1.45;
+  font-weight: 700;
+  unicode-bidi: isolate;
+}
+.teachMeaning {
+  margin: 0.5rem 0 0;
+  font-size: 1.2rem;
+  unicode-bidi: isolate;
+}
+.teachTranslit {
+  margin: 0.25rem 0 0;
+  color: var(--ink-soft);
+  unicode-bidi: isolate;
+}
+.teachAudio {
+  display: flex;
+  justify-content: center;
+  margin-block-start: 1rem;
+}
+.teachNote {
+  margin: 1rem auto 0;
+  max-inline-size: 28rem;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+  text-align: start;
+}
+
+/* --- practice and test -------------------------------------------------- */
+/* THE QUESTION, and it reads first. The meaning used to be printed small
+   between the picture and the options, under a quiet grey line — so the one
+   thing being asked about was the least prominent element on the screen.
+   `quizPrompt` is now the small label above it and `quizAsk` is the question
+   itself. */
+/* The card an answering screen lives in.
+   A practice question was a small box at the top of a 900px viewport with the
+   whole lower half empty. The card now takes a share of the screen and centres
+   its question in it, so the thing being asked sits where the eye lands. It is
+   a minimum, not a fixed height: a question with a picture and four long
+   options still grows. */
+.quizCard {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  /* Tall enough that the card does not jump between questions, short enough
+     that the options and the verdict fit on a phone screen. */
+  min-block-size: min(42vh, 24rem);
+  padding: 1.25rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+.quizPrompt {
+  margin: 0 0 0.4rem;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+.quizAsk {
+  margin: 0 0 1rem;
+  font-size: 2rem;
+  line-height: 1.25;
+  font-weight: 700;
+  text-align: center;
+  unicode-bidi: isolate;
+}
+/* The meaning side inside the question: the words first, the picture under
+   them as support, not the other way round. */
+.quizMeaning {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  margin-block-end: 1.25rem;
+}
+/* The picture under a question that already has words: support, not the
+   headline. Where the word has NO gloss the picture IS the meaning and the
+   bigger `.meaningPictureCard` is used instead. */
+.quizSupportPicture {
+  inline-size: min(14rem, 60vw);
+  block-size: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: color-mix(in srgb, var(--line) 25%, transparent);
+}
+.quizOptions {
+  display: grid;
+  gap: 0.6rem;
+  /* Two columns even on a phone: four short options in a 2x2 block fit above
+     the fold, where one tall column pushed the last option off screen. */
+  grid-template-columns: repeat(auto-fit, minmax(min(9rem, 42%), 1fr));
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.quizOption {
+  font: inherit;
+  inline-size: 100%;
+  min-block-size: 3.25rem;
+  padding: 0.7rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper);
+  color: inherit;
+  cursor: pointer;
+  text-align: center;
+  font-size: 1.25rem;
+  unicode-bidi: isolate;
+}
+.quizOption:hover:not([disabled]) {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 8%, transparent);
+}
+.quizOption[disabled] {
+  cursor: default;
+}
+.quizOptionRight {
+  border-color: var(--ready);
+  border-inline-start-width: 4px;
+  background: color-mix(in srgb, var(--ready) 14%, transparent);
+  font-weight: 700;
+}
+.quizOptionWrong {
+  border-color: var(--soon);
+  border-inline-start-width: 4px;
+  background: color-mix(in srgb, var(--soon) 14%, transparent);
+}
+.verdict {
+  margin: 1rem 0 0;
+  font-weight: 600;
+}
+
+/* --- speaking ----------------------------------------------------------- */
+.speakRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  margin-block-start: 1rem;
+}
+
+/* --- record, compare, retake -------------------------------------------
+ * The model clip and the learner's own take, the same size, side by side.
+ * EQUAL WEIGHT IS THE POINT: this screen has no verdict in it, so neither
+ * clip is drawn as the right answer and the learner is the one who judges.
+ * Nothing in here is a meter, a score or a waveform.
+ */
+.recordRow {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  margin-block-start: 1rem;
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper);
+}
+.recordHint {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+}
+.clipPair {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 1.5rem;
+}
+.clip {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+  min-inline-size: 7.5rem;
+}
+.clipLabel {
+  color: var(--ink-soft);
+  font-size: 0.85rem;
+  text-align: center;
+}
+.recordActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+/* The same circle, the same touch target and the same focus ring as the
+   listen button: one control vocabulary, not two. */
+.recordButton {
+  composes: audioButton;
+}
+/* RECORDING IS NEVER SIGNALLED BY COLOUR ALONE. Three things change together:
+   the glyph becomes a stop square, the border thickens, and `.recordLive`
+   prints the word "recording" beside the button — so the state survives a
+   greyscale screen, a colour-blind reader and a screen reader alike. */
+.recordButtonLive {
+  border-width: 3px;
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+.recordLive {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-weight: 600;
+}
+/* Decoration beside the words, never the only sign of the state. */
+.recordDot {
+  flex: none;
+  inline-size: 0.65rem;
+  block-size: 0.65rem;
+  border-radius: 50%;
+  background: var(--soon);
+  animation: recordPulse 1.4s ease-in-out infinite;
+}
+@keyframes recordPulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.25;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .recordDot {
+    animation: none;
+  }
+}
+
+/* --- the learning tally. Learning, not logins. -------------------------- */
+.tally {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 0.6rem;
+}
+.tallyItem {
+  flex: 1 1 8rem;
+  padding: 0.75rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+.tallyNumber {
+  display: block;
+  font-size: 1.75rem;
+  line-height: 1.15;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.tallyLabel {
+  color: var(--ink-soft);
+  font-size: 0.85rem;
+}
+
+/* --- lesson index ------------------------------------------------------- */
+.lessonList {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.lessonCard {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  min-block-size: var(--touch);
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper);
+  color: inherit;
+  text-decoration: none;
+}
+.lessonCard:hover {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 6%, transparent);
+}
+.lessonCardTitle {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+/* The card the one primary button on the screen points at. Marked so the
+   learner can see where "continue" is taking them before they press it. */
+.lessonCardCurrent {
+  composes: lessonCard;
+  border-color: var(--accent);
+  border-inline-start-width: 4px;
+  background: color-mix(in srgb, var(--accent) 6%, transparent);
+}
+/* "5 of 18 words known". Shown only where the count could be computed. */
+.lessonProgressText {
+  margin-block-start: 0.15rem;
+  color: var(--ink-soft);
+  font-size: 0.85rem;
+  font-variant-numeric: tabular-nums;
+}
+
+/* --- small shared bits -------------------------------------------------- */
+.crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.75rem;
+  margin: 0 0 1rem;
+  padding: 0;
+  list-style: none;
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-block-start: 1.5rem;
+}
+.spacer {
+  flex: 1 1 auto;
+}
+
+/* --- the meaning side: a picture first, a gloss second -------------------
+   `MeaningSide` owns the order and the reason for it. These rules only have to
+   keep a picture from pushing the word off the row, so the thumbnail is a
+   fixed logical size and the card version is bounded by the viewport.
+   Logical properties only, like the rest of this file: nothing to mirror. */
+.meaningRow {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex: 1 1 8rem;
+  min-inline-size: 0;
+}
+.meaningCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+}
+/* THE PICTURE IS THE MEANING, so it is sized like a meaning and not like an
+   icon. It used to be 3.5rem at the far edge of the row — on a row whose gloss
+   is "there is no translation, the picture is the meaning", the entire content
+   of the row was a 56px thumbnail. */
+.meaningPicture {
+  flex: 0 0 auto;
+  inline-size: 7.5rem;
+  block-size: 6rem;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: color-mix(in srgb, var(--line) 25%, transparent);
+}
+@media (max-width: 30rem) {
+  .meaningPicture {
+    inline-size: 5.5rem;
+    block-size: 4.5rem;
+  }
+}
+.meaningPictureCard {
+  inline-size: min(16rem, 70vw);
+  block-size: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: color-mix(in srgb, var(--line) 25%, transparent);
+}
+
+/* An option in the test mode, where the answer can be a picture, a gloss or
+   both. The button itself stays a real <button> with its own focus ring; this
+   only lays out what is inside it. */
+.quizOptionBody {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  min-inline-size: 0;
+}
+.quizOptionPicture {
+  flex: 0 0 auto;
+  inline-size: 3.25rem;
+  block-size: 3.25rem;
+  object-fit: cover;
+  border-radius: calc(var(--radius) - 3px);
+  background: color-mix(in srgb, var(--line) 25%, transparent);
+}
+.quizOptionText {
+  min-inline-size: 0;
+  unicode-bidi: isolate;
+}
+
+/* --- where a lesson leads: the books section and the end of a mode -------
+ * NO NEW VISUAL LANGUAGE. Every rule below either `composes` a class this
+ * file already defines or sets a token this file already uses: a book row is
+ * the stage row, a book's picture is the meaning picture, and the "what next"
+ * block is the resume block — which is the right shape for it, because it is
+ * the same thing (one line saying where you are being sent, one primary
+ * action) at the other end of the lesson.
+ */
+.bookList {
+  composes: stageList;
+}
+.bookRow {
+  composes: stageRow;
+  /* The picture is tall; the text starts at the top of it rather than beside
+     its middle. */
+  align-items: flex-start;
+}
+.bookPicture {
+  composes: meaningPicture;
+}
+.bookBody {
+  display: flex;
+  flex: 1 1 12rem;
+  flex-direction: column;
+  gap: 0.25rem;
+  min-inline-size: 0;
+}
+/* The title is the BOOK's own, in whatever language the book is written in,
+   next to chrome that may run the other way: isolated like every other mixed
+   line in this file. */
+.bookTitle {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  unicode-bidi: isolate;
+}
+/* The sentence is in the language being learned and the row's chrome is not,
+   so it is isolated like every other mixed line in this file. */
+.bookSentence {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  unicode-bidi: isolate;
+}
+.bookMeta {
+  composes: groupMeta;
+}
+.nextBlock {
+  composes: resume;
+}
+.nextLead {
+  composes: resumeLead;
+}
+.nextWhere {
+  composes: resumeWhere;
+}
+.nextActions {
+  composes: resumeAction;
+}

@@ -1,0 +1,127 @@
+{
+  "id": "en-004",
+  "language": "en",
+  "words": [
+    {
+      "word": "father",
+      "say": "father",
+      "theme": "family"
+    },
+    {
+      "word": "uncle",
+      "say": "uncle",
+      "theme": "family"
+    },
+    {
+      "word": "mom",
+      "say": "mom",
+      "theme": "family"
+    },
+    {
+      "word": "boy",
+      "say": "boy",
+      "theme": "family"
+    },
+    {
+      "word": "family",
+      "say": "family",
+      "theme": "family"
+    },
+    {
+      "word": "sister",
+      "say": "sister",
+      "theme": "family"
+    },
+    {
+      "word": "son",
+      "say": "son",
+      "theme": "family"
+    },
+    {
+      "word": "girl",
+      "say": "girl",
+      "theme": "family"
+    },
+    {
+      "word": "women",
+      "say": "women",
+      "theme": "family"
+    },
+    {
+      "word": "child",
+      "say": "child",
+      "theme": "family"
+    },
+    {
+      "word": "grandmother",
+      "say": "grandmother",
+      "theme": "family"
+    },
+    {
+      "word": "babies",
+      "say": "babies",
+      "theme": "family"
+    },
+    {
+      "word": "girls",
+      "say": "girls",
+      "theme": "family"
+    },
+    {
+      "word": "woman",
+      "say": "woman",
+      "theme": "family"
+    },
+    {
+      "word": "daddy",
+      "say": "daddy",
+      "theme": "family"
+    },
+    {
+      "word": "parents",
+      "say": "parents",
+      "theme": "family"
+    },
+    {
+      "word": "boys",
+      "say": "boys",
+      "theme": "family"
+    },
+    {
+      "word": "daughter",
+      "say": "daughter",
+      "theme": "family"
+    },
+    {
+      "word": "wife",
+      "say": "wife",
+      "theme": "family"
+    },
+    {
+      "word": "mum",
+      "say": "mum",
+      "theme": "family"
+    },
+    {
+      "word": "grandfather",
+      "say": "grandfather",
+      "theme": "family"
+    },
+    {
+      "word": "granny",
+      "say": "granny",
+      "theme": "family"
+    },
+    {
+      "word": "water",
+      "say": "water",
+      "theme": "food"
+    },
+    {
+      "word": "fish",
+      "say": "fish",
+      "theme": "food"
+    }
+  ],
+  "text": "father. uncle. mom. boy. family. sister. son. girl. women. child. grandmother. babies. girls. woman. daddy. parents. boys. daughter. wife. mum. grandfather. granny. water. fish."
+}

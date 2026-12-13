@@ -10,6 +10,8 @@ export default defineConfig({
   resolve: {
     alias: {
       "@": path.resolve(root, "src"),
+      // The learn section's modules (learn/src), see tsconfig.json.
+      "@learn": path.resolve(root, "learn/src"),
       // "server-only" throws outside the Next.js server bundle; tests use an empty module.
       "server-only": path.resolve(root, "src/test/server-only.ts"),
     },
@@ -17,7 +19,7 @@ export default defineConfig({
   test: {
     // Default: Node. For component tests put `// @vitest-environment jsdom` at the top of the file.
     environment: "node",
-    include: ["src/**/*.test.{ts,tsx}"],
+    include: ["src/**/*.test.{ts,tsx}", "learn/src/**/*.test.{ts,tsx}"],
     setupFiles: ["src/test/setup.ts"],
     globals: false,
     restoreMocks: true,

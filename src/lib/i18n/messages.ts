@@ -28,6 +28,9 @@ const he = {
     dayMode: "חזרה למצב יום",
     switchLanguage: "Switch to English",
     switchLanguageShort: "EN",
+    products: "בחירת אזור",
+    library: "ספרייה",
+    learning: "לומדים לקרוא",
   },
   nav: {
     books: "כל הספרים",
@@ -211,6 +214,9 @@ const en: Messages = {
     dayMode: "Back to day mode",
     switchLanguage: "עברית",
     switchLanguageShort: "עב",
+    products: "Choose a section",
+    library: "Library",
+    learning: "Learn to read",
   },
   nav: {
     books: "All books",

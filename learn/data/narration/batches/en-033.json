@@ -1,0 +1,127 @@
+{
+  "id": "en-033",
+  "language": "en",
+  "words": [
+    {
+      "word": "owl",
+      "say": "owl",
+      "theme": "animals"
+    },
+    {
+      "word": "cock",
+      "say": "cock",
+      "theme": "animals"
+    },
+    {
+      "word": "giraffe",
+      "say": "giraffe",
+      "theme": "animals"
+    },
+    {
+      "word": "parrot",
+      "say": "parrot",
+      "theme": "animals"
+    },
+    {
+      "word": "cats",
+      "say": "cats",
+      "theme": "animals"
+    },
+    {
+      "word": "dove",
+      "say": "dove",
+      "theme": "animals"
+    },
+    {
+      "word": "bat",
+      "say": "bat",
+      "theme": "animals"
+    },
+    {
+      "word": "wolf",
+      "say": "wolf",
+      "theme": "animals"
+    },
+    {
+      "word": "camel",
+      "say": "camel",
+      "theme": "animals"
+    },
+    {
+      "word": "dogs",
+      "say": "dogs",
+      "theme": "animals"
+    },
+    {
+      "word": "ants",
+      "say": "ants",
+      "theme": "animals"
+    },
+    {
+      "word": "red",
+      "say": "red",
+      "theme": "colours"
+    },
+    {
+      "word": "green",
+      "say": "green",
+      "theme": "colours"
+    },
+    {
+      "word": "white",
+      "say": "white",
+      "theme": "colours"
+    },
+    {
+      "word": "yellow",
+      "say": "yellow",
+      "theme": "colours"
+    },
+    {
+      "word": "blue",
+      "say": "blue",
+      "theme": "colours"
+    },
+    {
+      "word": "black",
+      "say": "black",
+      "theme": "colours"
+    },
+    {
+      "word": "colour",
+      "say": "colour",
+      "theme": "colours"
+    },
+    {
+      "word": "purple",
+      "say": "purple",
+      "theme": "colours"
+    },
+    {
+      "word": "brown",
+      "say": "brown",
+      "theme": "colours"
+    },
+    {
+      "word": "orange",
+      "say": "orange",
+      "theme": "colours"
+    },
+    {
+      "word": "pink",
+      "say": "pink",
+      "theme": "colours"
+    },
+    {
+      "word": "gray",
+      "say": "gray",
+      "theme": "colours"
+    },
+    {
+      "word": "colors",
+      "say": "colors",
+      "theme": "colours"
+    }
+  ],
+  "text": "owl. cock. giraffe. parrot. cats. dove. bat. wolf. camel. dogs. ants. red. green. white. yellow. blue. black. colour. purple. brown. orange. pink. gray. colors."
+}

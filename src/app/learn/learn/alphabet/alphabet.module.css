@@ -1,0 +1,208 @@
+/* The alphabet screens' own styling, and only what the lesson stylesheet does
+ * not already have.
+ *
+ * REUSE FIRST. The page wrapper, the colour variables, the buttons, the focus
+ * ring, the headings and the empty states come from
+ * ../../../components/learn/learn.module.css; the cards, the quiz card, the
+ * option buttons, the verdict line and the one-line note come from
+ * ../../../components/lesson/lesson.module.css. Both are applied in the TSX.
+ * What is left — and the only reason this file exists — is the letter card and
+ * the strip of four positional forms, which no existing screen has because no
+ * existing screen shows one letter four times.
+ *
+ * Logical properties only, as everywhere else in this project: nothing here is
+ * mirrored and nothing asks which direction it is in. Every colour is one of
+ * the variables the page wrapper defines, so the night theme and the focus
+ * ring come along for free.
+ *
+ * NO FONT FAMILY IS NAMED HERE. globals.css sets the Naskh face from
+ * `:lang(ar)`, and every element below that holds Arabic carries `lang` from
+ * the language registry, so the letters are in an Arabic face without this
+ * file knowing which face that is.
+ */
+
+/* --- the letters of a stage -------------------------------------------- */
+.letterList {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.letterCard {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper);
+}
+
+/* The letter, then the Hebrew letter it is written with, on one line. The two
+   are in two different scripts, so each side is isolated and carries its own
+   dir and lang: neither can reorder the other. */
+.letterTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.letterGlyph {
+  margin: 0;
+  font-size: 3.25rem;
+  line-height: 1.3;
+  unicode-bidi: isolate;
+}
+
+.letterHebrew {
+  margin: 0;
+  font-size: 2rem;
+  line-height: 1.3;
+  font-weight: 700;
+  color: var(--accent);
+  unicode-bidi: isolate;
+}
+
+.letterName {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--ink-soft);
+  /* A romanized name beside right-to-left chrome: isolated so the Latin text
+     cannot drag the line's punctuation around with it. */
+  unicode-bidi: isolate;
+}
+
+.letterMeta {
+  display: grid;
+  gap: 0.2rem;
+  margin: 0;
+  font-size: 0.9rem;
+}
+.metaRow {
+  display: flex;
+  gap: 0.5rem;
+}
+.metaLabel {
+  flex: none;
+  color: var(--ink-soft);
+}
+.metaValue {
+  margin: 0;
+  unicode-bidi: isolate;
+}
+
+/* --- the four positional forms ----------------------------------------- */
+/* One letter, four times, each with the position named under it. A fixed four
+   tracks on a wide card and two on a narrow one, so the forms stay in reading
+   order rather than reflowing into a ragged row. */
+.formsStrip {
+  display: grid;
+  gap: 0.4rem;
+  grid-template-columns: repeat(4, 1fr);
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+@media (max-width: 30rem) {
+  .formsStrip {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.formCell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.15rem;
+  padding: 0.5rem 0.25rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: color-mix(in srgb, var(--accent) 4%, transparent);
+  text-align: center;
+}
+
+/* The two cells a non-joining letter REPEATS rather than has: it has two
+   shapes, not four, and the cell says so instead of implying a shape that
+   does not exist. */
+.formCellRepeat {
+  background: none;
+  border-style: dashed;
+}
+
+.formGlyph {
+  font-size: 2.25rem;
+  line-height: 1.35;
+  unicode-bidi: isolate;
+}
+
+.formCaption {
+  font-size: 0.75rem;
+  color: var(--ink-soft);
+  line-height: 1.3;
+}
+
+/* --- a stage's letters, as a preview on the index ----------------------- */
+.letterStrip {
+  margin: 0;
+  font-size: 1.75rem;
+  line-height: 1.5;
+  letter-spacing: 0.1em;
+  unicode-bidi: isolate;
+}
+
+/* --- the check --------------------------------------------------------- */
+/* The letter being asked about, larger than anything else on the screen. The
+   quiz card around it, the prompt above it and the options under it are the
+   lesson stylesheet's. */
+.checkGlyph {
+  margin: 0 0 1rem;
+  font-size: 4.5rem;
+  line-height: 1.3;
+  text-align: center;
+  unicode-bidi: isolate;
+}
+
+/* An option button holding a bare letter rather than a word. */
+.optionGlyph {
+  font-size: 2rem;
+  line-height: 1.4;
+  unicode-bidi: isolate;
+}
+
+/* --- the spellings that are not letters -------------------------------- */
+.extrasList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+  padding: 0;
+  margin: 0.75rem 0 0;
+}
+.extrasItem {
+  display: flex;
+  align-items: baseline;
+  gap: 0.4rem;
+  padding: 0.35rem 0.7rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 1.1rem;
+  unicode-bidi: isolate;
+}
+.extrasHebrew {
+  font-size: 0.95rem;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+/* --- the orientation block on the index -------------------------------- */
+.howList {
+  display: grid;
+  gap: 0.5rem;
+  margin: 0.75rem 0 0;
+  padding: 0;
+  padding-inline-start: 1.1rem;
+}

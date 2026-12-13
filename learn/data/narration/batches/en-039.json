@@ -1,0 +1,127 @@
+{
+  "id": "en-039",
+  "language": "en",
+  "words": [
+    {
+      "word": "pencil",
+      "say": "pencil",
+      "theme": "objects"
+    },
+    {
+      "word": "scissors",
+      "say": "scissors",
+      "theme": "objects"
+    },
+    {
+      "word": "clock",
+      "say": "clock",
+      "theme": "objects"
+    },
+    {
+      "word": "train",
+      "say": "train",
+      "theme": "objects"
+    },
+    {
+      "word": "car",
+      "say": "car",
+      "theme": "objects"
+    },
+    {
+      "word": "cart",
+      "say": "cart",
+      "theme": "objects"
+    },
+    {
+      "word": "guitar",
+      "say": "guitar",
+      "theme": "objects"
+    },
+    {
+      "word": "flag",
+      "say": "flag",
+      "theme": "objects"
+    },
+    {
+      "word": "rabbi",
+      "say": "rabbi",
+      "theme": "core"
+    },
+    {
+      "word": "called",
+      "say": "called",
+      "theme": "core"
+    },
+    {
+      "word": "laughed",
+      "say": "laughed",
+      "theme": "core"
+    },
+    {
+      "word": "smiled",
+      "say": "smiled",
+      "theme": "core"
+    },
+    {
+      "word": "school",
+      "say": "school",
+      "theme": "core"
+    },
+    {
+      "word": "shabbat",
+      "say": "shabbat",
+      "theme": "core"
+    },
+    {
+      "word": "together",
+      "say": "together",
+      "theme": "core"
+    },
+    {
+      "word": "things",
+      "say": "things",
+      "theme": "core"
+    },
+    {
+      "word": "climbed",
+      "say": "climbed",
+      "theme": "core"
+    },
+    {
+      "word": "fly",
+      "say": "fly",
+      "theme": "core"
+    },
+    {
+      "word": "step",
+      "say": "step",
+      "theme": "core"
+    },
+    {
+      "word": "teacher",
+      "say": "teacher",
+      "theme": "core"
+    },
+    {
+      "word": "jumped",
+      "say": "jumped",
+      "theme": "core"
+    },
+    {
+      "word": "challah",
+      "say": "challah",
+      "theme": "core"
+    },
+    {
+      "word": "opened",
+      "say": "opened",
+      "theme": "core"
+    },
+    {
+      "word": "shouted",
+      "say": "shouted",
+      "theme": "core"
+    }
+  ],
+  "text": "pencil. scissors. clock. train. car. cart. guitar. flag. rabbi. called. laughed. smiled. school. shabbat. together. things. climbed. fly. step. teacher. jumped. challah. opened. shouted."
+}

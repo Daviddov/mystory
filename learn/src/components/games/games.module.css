@@ -1,0 +1,283 @@
+/* Games styling. Plain CSS modules — no UI library, no framework.
+   Logical properties throughout, so nothing is mirrored per language: the
+   direction comes from <html dir> and, for a sentence in a language other than
+   the interface, from the `dir` the component reads out of src/lib/lang.
+
+   DELIBERATELY SMALL. The shared chrome — page frame, headings, cards,
+   buttons, counters, the cloze blank — is reused from
+   src/components/learn/learn.module.css rather than restyled here, as the
+   brief asks. What follows is only what the games add to it: the picture
+   board, answer feedback, the round clock and the matching board.
+
+   The palette is redeclared on .games instead of borrowing learn's custom
+   properties, so a rename inside another module's stylesheet cannot silently
+   flatten the colours in this one. */
+
+.games {
+  /* The same names as before, now pointing at mystory's tokens
+     (src/app/globals.css) so this module cannot drift from the rest of the
+     product's colour. The `prefers-color-scheme` block that used to redefine
+     them is gone: the theme comes from `<html data-theme>`, and the night
+     theme's values are mystory's own. */
+  --g-ink: var(--foreground);
+  --g-ink-soft: var(--muted);
+  --g-paper: var(--surface);
+  --g-line: var(--border);
+  --g-accent: var(--primary);
+  --g-accent-ink: var(--primary-foreground);
+  --g-right: var(--success);
+  --g-wrong: var(--danger);
+  --g-radius: var(--radius-md);
+}
+
+/* --- the list of games -------------------------------------------------- */
+
+.cardIcon {
+  display: block;
+  inline-size: 2rem;
+  block-size: 2rem;
+  color: var(--g-accent);
+}
+
+/* A card with no action: the reason is the content, so it is not dressed up
+   as something clickable. */
+.cardWaiting {
+  border-style: dashed;
+}
+
+.waitingReason {
+  margin: 0;
+  color: var(--g-ink-soft);
+  font-size: 0.95rem;
+}
+
+/* --- answer options ----------------------------------------------------- */
+
+.optionList {
+  display: grid;
+  gap: 0.6rem;
+  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+  list-style: none;
+  padding: 0;
+  margin: 1.25rem 0 0;
+}
+
+.option {
+  font: inherit;
+  inline-size: 100%;
+  min-block-size: var(--touch);
+  padding: 0.65rem 0.9rem;
+  border: 1px solid var(--g-line);
+  border-radius: var(--g-radius);
+  background: var(--g-paper);
+  color: var(--g-ink);
+  cursor: pointer;
+  text-align: start;
+  font-size: 1.15rem;
+  line-height: 1.5;
+}
+
+.option:hover:enabled {
+  background: color-mix(in srgb, var(--g-accent) 8%, transparent);
+}
+
+.option[disabled] {
+  cursor: default;
+}
+
+/* Right and wrong are never colour alone: the button also carries a word, and
+   the live region below it says the same thing. */
+.optionRight {
+  border-color: var(--g-right);
+  border-inline-start-width: 5px;
+  background: color-mix(in srgb, var(--g-right) 12%, transparent);
+  font-weight: 700;
+}
+
+.optionWrong {
+  border-color: var(--g-wrong);
+  border-inline-start-width: 5px;
+  background: color-mix(in srgb, var(--g-wrong) 12%, transparent);
+  text-decoration: line-through;
+}
+
+.optionMark {
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-inline-start: 0.4rem;
+}
+
+/* --- picture board ------------------------------------------------------ */
+
+.pictureGrid {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+  list-style: none;
+  padding: 0;
+  margin: 1.25rem 0 0;
+}
+
+.pictureOption {
+  font: inherit;
+  display: block;
+  inline-size: 100%;
+  min-block-size: var(--touch);
+  padding: 0.35rem;
+  border: 2px solid var(--g-line);
+  border-radius: var(--g-radius);
+  background: var(--g-paper);
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.pictureOption:hover:enabled {
+  border-color: var(--g-accent);
+}
+
+.pictureOption[disabled] {
+  cursor: default;
+}
+
+.pictureImage {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: calc(var(--g-radius) - 3px);
+  background: color-mix(in srgb, var(--g-ink) 6%, transparent);
+}
+
+.pictureLabel {
+  display: block;
+  padding: 0.3rem 0.2rem 0.1rem;
+  font-size: 0.85rem;
+  color: var(--g-ink-soft);
+  text-align: start;
+}
+
+.pictureRight {
+  border-color: var(--g-right);
+  box-shadow: inset 0 0 0 2px var(--g-right);
+}
+
+.pictureWrong {
+  border-color: var(--g-wrong);
+  box-shadow: inset 0 0 0 2px var(--g-wrong);
+}
+
+/* The picture being asked about, when the question runs picture -> sentence. */
+.prompt {
+  margin: 0 auto;
+  max-inline-size: 22rem;
+}
+
+.promptImage {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+  border: 1px solid var(--g-line);
+  border-radius: var(--g-radius);
+}
+
+/* --- feedback and the round clock -------------------------------------- */
+
+.feedback {
+  margin: 1rem 0 0;
+  font-weight: 600;
+}
+
+.feedbackRight {
+  color: var(--g-right);
+}
+
+.feedbackWrong {
+  color: var(--g-wrong);
+}
+
+.clock {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 0 0 1rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--g-ink-soft);
+}
+
+.clockTrack {
+  flex: 1;
+  block-size: 0.5rem;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--g-ink) 10%, transparent);
+  overflow: hidden;
+}
+
+.clockFill {
+  display: block;
+  block-size: 100%;
+  background: var(--g-accent);
+  /* Inline width comes from the component; no transition, so a paused tab
+     cannot animate a clock that is not running. */
+}
+
+/* --- word matching board ----------------------------------------------- */
+
+.matchBoard {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  margin-block-start: 1.25rem;
+}
+
+.matchColumn {
+  display: grid;
+  gap: 0.5rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.matchHead {
+  margin: 0 0 0.25rem;
+  font-size: 0.9rem;
+  color: var(--g-ink-soft);
+}
+
+.matchItem {
+  composes: option;
+  font-size: 1.1rem;
+}
+
+.matchSelected {
+  border-color: var(--g-accent);
+  background: color-mix(in srgb, var(--g-accent) 14%, transparent);
+  font-weight: 700;
+}
+
+.matchDone {
+  border-color: var(--g-right);
+  background: color-mix(in srgb, var(--g-right) 12%, transparent);
+  opacity: 0.75;
+}
+
+/* --- notes that admit something is missing ----------------------------- */
+
+.missing {
+  margin: 0.75rem 0 0;
+  padding: 0.6rem 0.8rem;
+  border: 1px dashed var(--g-line);
+  border-radius: var(--g-radius);
+  color: var(--g-ink-soft);
+  font-size: 0.9rem;
+}
+
+/* A second line under an answer: only ever a transliteration the corpus
+   already carries for that same text. Smaller and quieter than the text, so
+   it reads as scaffolding rather than as the answer. */
+.hint {
+  display: block;
+  margin-block-start: 0.15rem;
+  font-size: 0.85rem;
+  color: var(--g-ink-soft);
+}

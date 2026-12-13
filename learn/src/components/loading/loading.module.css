@@ -1,0 +1,40 @@
+/* Placeholder blocks while a route loads. Colours come from globals.css, so
+   the bedtime theme gets dark blocks, not white flashes. */
+.wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  max-inline-size: 48rem;
+  margin-inline: auto;
+  padding: 1.5rem 1rem;
+}
+.line,
+.title,
+.card {
+  border-radius: 0.75rem;
+  background: color-mix(in srgb, var(--foreground, #3b2f2a) 8%, transparent);
+  animation: pulse 1.2s ease-in-out infinite;
+}
+.line {
+  block-size: 0.9rem;
+}
+.title {
+  inline-size: 60%;
+  block-size: 1.8rem;
+  margin-block-end: 0.5rem;
+}
+.card {
+  block-size: 5.5rem;
+}
+@keyframes pulse {
+  50% {
+    opacity: 0.45;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .line,
+  .title,
+  .card {
+    animation: none;
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "_": "Hand corrections to the gloss the alignment produced, and the ONLY place a meaning in this product is asserted rather than measured. A word mapped to null is withheld from the lessons entirely. Each entry carries the reason it exists, because an override is a claim with a person behind it and the next reader deserves to see whose and why. Consumed by scripts/build-meanings.ts.",
+  "ar": {
+    "كرة": { "he": "כדור", "why": "the alignment produced 'רעיון' (idea) at 0.61. كرة is a ball." },
+    "قدم": { "he": "רגל", "why": "produced 'כדורגל' (football) at 0.58 — that is كرة القدم, not قدم." },
+    "المدرسة": { "he": "בית ספר", "why": "produced 'הספר' — the Hebrew for school is two words and the alignment kept only the second, which alone means 'the book'." },
+    "حوت": { "he": "לווייתן", "why": "produced 'הלוויתן' with the Hebrew article attached." },
+    "عام": { "he": "שנה", "why": "produced 'בשנת', a construct form with a preposition on it." },
+    "صباح": { "he": "בוקר", "why": "produced 'בבוקר' (in the morning); صباح is the noun." },
+    "مساء": { "he": "ערב", "why": "produced 'בערב' (in the evening); مساء is the noun." },
+    "نافذة": { "he": "חלון", "why": "produced 'החלון' with the article." },
+    "غابة": { "he": "יער", "why": "produced 'ביער' (in the forest)." },
+    "بدا": { "he": "נראה", "why": "produced 'התחיל' (began) — that is بدأ. بدا is 'seemed'. One hamza apart and a different word." },
+    "كتب": null
+  },
+  "en": {
+    "nose": { "he": "אף", "why": "produced 'האף' with the article." },
+    "forest": { "he": "יער", "why": "produced 'ביער' (in the forest)." },
+    "desert": { "he": "מדבר", "why": "produced 'במדבר' (in the desert)." },
+    "school": { "he": "בית ספר", "why": "produced 'הספר', which alone means 'the book'." }
+  },
+  "why_kutub_is_withheld": "كتب is glossed 'ספרים' (books) but filed under the verbs. Vowelled kataba it is 'he wrote'; vowelled kutub it is 'books'. The corpus asserts both and they cannot both be right, so until someone settles it the word is not taught, not narrated and not transliterated. Every reading of it teaches something, and one of them is wrong."
+}

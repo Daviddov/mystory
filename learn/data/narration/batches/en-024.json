@@ -1,0 +1,127 @@
+{
+  "id": "en-024",
+  "language": "en",
+  "words": [
+    {
+      "word": "what",
+      "say": "what",
+      "theme": "question-words"
+    },
+    {
+      "word": "who",
+      "say": "who",
+      "theme": "question-words"
+    },
+    {
+      "word": "how",
+      "say": "how",
+      "theme": "question-words"
+    },
+    {
+      "word": "where",
+      "say": "where",
+      "theme": "question-words"
+    },
+    {
+      "word": "why",
+      "say": "why",
+      "theme": "question-words"
+    },
+    {
+      "word": "oh",
+      "say": "oh",
+      "theme": "social"
+    },
+    {
+      "word": "thank",
+      "say": "thank",
+      "theme": "social"
+    },
+    {
+      "word": "please",
+      "say": "please",
+      "theme": "social"
+    },
+    {
+      "word": "yes",
+      "say": "yes",
+      "theme": "social"
+    },
+    {
+      "word": "sorry",
+      "say": "sorry",
+      "theme": "social"
+    },
+    {
+      "word": "hello",
+      "say": "hello",
+      "theme": "social"
+    },
+    {
+      "word": "bye",
+      "say": "bye",
+      "theme": "social"
+    },
+    {
+      "word": "mother",
+      "say": "mother",
+      "theme": "family"
+    },
+    {
+      "word": "man",
+      "say": "man",
+      "theme": "family"
+    },
+    {
+      "word": "grandma",
+      "say": "grandma",
+      "theme": "family"
+    },
+    {
+      "word": "children",
+      "say": "children",
+      "theme": "family"
+    },
+    {
+      "word": "friends",
+      "say": "friends",
+      "theme": "family"
+    },
+    {
+      "word": "men",
+      "say": "men",
+      "theme": "family"
+    },
+    {
+      "word": "dad",
+      "say": "dad",
+      "theme": "family"
+    },
+    {
+      "word": "grandpa",
+      "say": "grandpa",
+      "theme": "family"
+    },
+    {
+      "word": "baby",
+      "say": "baby",
+      "theme": "family"
+    },
+    {
+      "word": "mama",
+      "say": "mama",
+      "theme": "family"
+    },
+    {
+      "word": "friend",
+      "say": "friend",
+      "theme": "family"
+    },
+    {
+      "word": "brother",
+      "say": "brother",
+      "theme": "family"
+    }
+  ],
+  "text": "what. who. how. where. why. oh. thank. please. yes. sorry. hello. bye. mother. man. grandma. children. friends. men. dad. grandpa. baby. mama. friend. brother."
+}

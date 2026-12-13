@@ -1,0 +1,127 @@
+{
+  "id": "ar-007",
+  "language": "ar",
+  "words": [
+    {
+      "word": "حقيقي",
+      "say": "حَقِيقِي",
+      "theme": "describe"
+    },
+    {
+      "word": "غريب",
+      "say": "غَرِيبْ",
+      "theme": "describe"
+    },
+    {
+      "word": "فيل",
+      "say": "فِيلْ",
+      "theme": "animals"
+    },
+    {
+      "word": "طائر",
+      "say": "طَائِرْ",
+      "theme": "animals"
+    },
+    {
+      "word": "طيور",
+      "say": "طُيُورْ",
+      "theme": "animals"
+    },
+    {
+      "word": "كلب",
+      "say": "كَلْبْ",
+      "theme": "animals"
+    },
+    {
+      "word": "قطة",
+      "say": "قِطَّة",
+      "theme": "animals"
+    },
+    {
+      "word": "سمكة",
+      "say": "سَمَكَة",
+      "theme": "animals"
+    },
+    {
+      "word": "فأر",
+      "say": "فَأْرْ",
+      "theme": "animals"
+    },
+    {
+      "word": "نمر",
+      "say": "نَمِرْ",
+      "theme": "animals"
+    },
+    {
+      "word": "قرد",
+      "say": "قِرْدْ",
+      "theme": "animals"
+    },
+    {
+      "word": "ثعلب",
+      "say": "ثَعْلَبْ",
+      "theme": "animals"
+    },
+    {
+      "word": "سلحفاة",
+      "say": "سُلَحْفَاة",
+      "theme": "animals"
+    },
+    {
+      "word": "حوت",
+      "say": "حُوتْ",
+      "theme": "animals"
+    },
+    {
+      "word": "ضفدع",
+      "say": "ضِفْدَعْ",
+      "theme": "animals"
+    },
+    {
+      "word": "نملة",
+      "say": "نَمْلَة",
+      "theme": "animals"
+    },
+    {
+      "word": "خفاش",
+      "say": "خُفَّاشْ",
+      "theme": "animals"
+    },
+    {
+      "word": "حمار",
+      "say": "حِمَارْ",
+      "theme": "animals"
+    },
+    {
+      "word": "دجاجة",
+      "say": "دَجَاجَة",
+      "theme": "animals"
+    },
+    {
+      "word": "زرافة",
+      "say": "زَرَافَة",
+      "theme": "animals"
+    },
+    {
+      "word": "لون",
+      "say": "لَوِّنْ",
+      "theme": "colours"
+    },
+    {
+      "word": "حمراء",
+      "say": "حَمْرَاءْ",
+      "theme": "colours"
+    },
+    {
+      "word": "أخضر",
+      "say": "أَخْضَرْ",
+      "theme": "colours"
+    },
+    {
+      "word": "أحمر",
+      "say": "أَحْمَرْ",
+      "theme": "colours"
+    }
+  ],
+  "text": "حَقِيقِي. غَرِيبْ. فِيلْ. طَائِرْ. طُيُورْ. كَلْبْ. قِطَّة. سَمَكَة. فَأْرْ. نَمِرْ. قِرْدْ. ثَعْلَبْ. سُلَحْفَاة. حُوتْ. ضِفْدَعْ. نَمْلَة. خُفَّاشْ. حِمَارْ. دَجَاجَة. زَرَافَة. لَوِّنْ. حَمْرَاءْ. أَخْضَرْ. أَحْمَرْ."
+}

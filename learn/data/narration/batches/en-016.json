@@ -1,0 +1,127 @@
+{
+  "id": "en-016",
+  "language": "en",
+  "words": [
+    {
+      "word": "mountains",
+      "say": "mountains",
+      "theme": "nature"
+    },
+    {
+      "word": "shadow",
+      "say": "shadow",
+      "theme": "nature"
+    },
+    {
+      "word": "wave",
+      "say": "wave",
+      "theme": "nature"
+    },
+    {
+      "word": "waves",
+      "say": "waves",
+      "theme": "nature"
+    },
+    {
+      "word": "happy",
+      "say": "happy",
+      "theme": "feelings"
+    },
+    {
+      "word": "hungry",
+      "say": "hungry",
+      "theme": "feelings"
+    },
+    {
+      "word": "sad",
+      "say": "sad",
+      "theme": "feelings"
+    },
+    {
+      "word": "proud",
+      "say": "proud",
+      "theme": "feelings"
+    },
+    {
+      "word": "surprised",
+      "say": "surprised",
+      "theme": "feelings"
+    },
+    {
+      "word": "hat",
+      "say": "hat",
+      "theme": "clothes"
+    },
+    {
+      "word": "cap",
+      "say": "cap",
+      "theme": "clothes"
+    },
+    {
+      "word": "shoe",
+      "say": "shoe",
+      "theme": "clothes"
+    },
+    {
+      "word": "umbrella",
+      "say": "umbrella",
+      "theme": "clothes"
+    },
+    {
+      "word": "coat",
+      "say": "coat",
+      "theme": "clothes"
+    },
+    {
+      "word": "pocket",
+      "say": "pocket",
+      "theme": "clothes"
+    },
+    {
+      "word": "clothes",
+      "say": "clothes",
+      "theme": "clothes"
+    },
+    {
+      "word": "shoes",
+      "say": "shoes",
+      "theme": "clothes"
+    },
+    {
+      "word": "dress",
+      "say": "dress",
+      "theme": "clothes"
+    },
+    {
+      "word": "shirt",
+      "say": "shirt",
+      "theme": "clothes"
+    },
+    {
+      "word": "button",
+      "say": "button",
+      "theme": "clothes"
+    },
+    {
+      "word": "scarf",
+      "say": "scarf",
+      "theme": "clothes"
+    },
+    {
+      "word": "socks",
+      "say": "socks",
+      "theme": "clothes"
+    },
+    {
+      "word": "pants",
+      "say": "pants",
+      "theme": "clothes"
+    },
+    {
+      "word": "trousers",
+      "say": "trousers",
+      "theme": "clothes"
+    }
+  ],
+  "text": "mountains. shadow. wave. waves. happy. hungry. sad. proud. surprised. hat. cap. shoe. umbrella. coat. pocket. clothes. shoes. dress. shirt. button. scarf. socks. pants. trousers."
+}

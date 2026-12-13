@@ -1,0 +1,127 @@
+{
+  "id": "en-002",
+  "language": "en",
+  "words": [
+    {
+      "word": "play",
+      "say": "play",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "thought",
+      "say": "thought",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "ran",
+      "say": "ran",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "saw",
+      "say": "saw",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "eat",
+      "say": "eat",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "asks",
+      "say": "asks",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "read",
+      "say": "read",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "answered",
+      "say": "answered",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "ate",
+      "say": "ate",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "close",
+      "say": "close",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "sleep",
+      "say": "sleep",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "drink",
+      "say": "drink",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "hear",
+      "say": "hear",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "worked",
+      "say": "worked",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "thinks",
+      "say": "thinks",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "felt",
+      "say": "felt",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "sits",
+      "say": "sits",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "helps",
+      "say": "helps",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "learn",
+      "say": "learn",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "feels",
+      "say": "feels",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "stands",
+      "say": "stands",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "laughs",
+      "say": "laughs",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "cries",
+      "say": "cries",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "write",
+      "say": "write",
+      "theme": "core-verbs"
+    }
+  ],
+  "text": "play. thought. ran. saw. eat. asks. read. answered. ate. close. sleep. drink. hear. worked. thinks. felt. sits. helps. learn. feels. stands. laughs. cries. write."
+}

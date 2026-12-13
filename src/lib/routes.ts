@@ -12,6 +12,8 @@ function withQuery(path: string, params: Record<string, string | number | undefi
 
 export const routes = {
   home: () => "/",
+  /** The learn-to-read section (src/app/learn). */
+  learn: () => "/learn",
   books: (params: Record<string, string | number | undefined> = {}) => withQuery("/books", params),
   age: (group: string) => `/age/${group}`,
   category: (slug: string) => `/category/${slug}`,

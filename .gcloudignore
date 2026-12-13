@@ -12,7 +12,8 @@ next-env.d.ts
 .env*
 *.pem
 
-data
+# Anchored: unanchored, "data" would also drop learn/src/lib/data (code).
+/data
 
 .git
 .gitignore
@@ -23,11 +24,11 @@ data
 .idea
 coverage
 
-scripts
+/scripts
 exports
-supabase
+/supabase
 
-docs
+/docs
 *.md
 !README.md
 
@@ -35,3 +36,14 @@ src/**/*.test.ts
 src/**/*.test.tsx
 src/test
 vitest.config.mts
+
+# The learn section: its code and prebuilt JSON in learn/src ship; its
+# workstation scripts, notes, narration batches and drafts do not. The one data
+# file the server reads is the reviewed spoken overlay.
+learn/scripts
+learn/docs
+learn/supabase
+learn/data/*
+!learn/data/spoken-overlay.json
+learn/**/*.test.ts
+learn/**/*.test.tsx

@@ -1,0 +1,127 @@
+{
+  "id": "ar-020",
+  "language": "ar",
+  "words": [
+    {
+      "word": "غضب",
+      "say": "غَضَبْ",
+      "theme": "feelings"
+    },
+    {
+      "word": "خوف",
+      "say": "خَوْفْ",
+      "theme": "feelings"
+    },
+    {
+      "word": "سعيدة",
+      "say": "سَعِيدَة",
+      "theme": "feelings"
+    },
+    {
+      "word": "خائفة",
+      "say": "خَائِفَة",
+      "theme": "feelings"
+    },
+    {
+      "word": "أحذية",
+      "say": "أَحْذِيَة",
+      "theme": "clothes"
+    },
+    {
+      "word": "قبعة",
+      "say": "قُبَّعَة",
+      "theme": "clothes"
+    },
+    {
+      "word": "مظلة",
+      "say": "مِظَلَّة",
+      "theme": "clothes"
+    },
+    {
+      "word": "معطف",
+      "say": "مِعْطَفْ",
+      "theme": "clothes"
+    },
+    {
+      "word": "كرة",
+      "say": "كُرَة",
+      "theme": "objects"
+    },
+    {
+      "word": "كتاب",
+      "say": "كِتَابْ",
+      "theme": "objects"
+    },
+    {
+      "word": "دراجة",
+      "say": "دَرَّاجَة",
+      "theme": "objects"
+    },
+    {
+      "word": "صندوق",
+      "say": "صُنْدُوقْ",
+      "theme": "objects"
+    },
+    {
+      "word": "قلم",
+      "say": "قَلَمْ",
+      "theme": "objects"
+    },
+    {
+      "word": "رسم",
+      "say": "رَسَمْ",
+      "theme": "objects"
+    },
+    {
+      "word": "سلة",
+      "say": "سَلَّة",
+      "theme": "objects"
+    },
+    {
+      "word": "قطار",
+      "say": "قِطَارْ",
+      "theme": "objects"
+    },
+    {
+      "word": "صورة",
+      "say": "صُورَة",
+      "theme": "objects"
+    },
+    {
+      "word": "قارب",
+      "say": "قَارِبْ",
+      "theme": "objects"
+    },
+    {
+      "word": "حبل",
+      "say": "حَبْلْ",
+      "theme": "objects"
+    },
+    {
+      "word": "مقص",
+      "say": "مِقَصّ",
+      "theme": "objects"
+    },
+    {
+      "word": "هدية",
+      "say": "هَدِيَّة",
+      "theme": "objects"
+    },
+    {
+      "word": "حقيبة",
+      "say": "حَقِيبَة",
+      "theme": "objects"
+    },
+    {
+      "word": "سيارة",
+      "say": "سَيَّارَة",
+      "theme": "objects"
+    },
+    {
+      "word": "باص",
+      "say": "بَاصْ",
+      "theme": "objects"
+    }
+  ],
+  "text": "غَضَبْ. خَوْفْ. سَعِيدَة. خَائِفَة. أَحْذِيَة. قُبَّعَة. مِظَلَّة. مِعْطَفْ. كُرَة. كِتَابْ. دَرَّاجَة. صُنْدُوقْ. قَلَمْ. رَسَمْ. سَلَّة. قِطَارْ. صُورَة. قَارِبْ. حَبْلْ. مِقَصّ. هَدِيَّة. حَقِيبَة. سَيَّارَة. بَاصْ."
+}

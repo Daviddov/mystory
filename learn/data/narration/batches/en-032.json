@@ -1,0 +1,127 @@
+{
+  "id": "en-032",
+  "language": "en",
+  "words": [
+    {
+      "word": "crocodile",
+      "say": "crocodile",
+      "theme": "animals"
+    },
+    {
+      "word": "bird",
+      "say": "bird",
+      "theme": "animals"
+    },
+    {
+      "word": "crow",
+      "say": "crow",
+      "theme": "animals"
+    },
+    {
+      "word": "bear",
+      "say": "bear",
+      "theme": "animals"
+    },
+    {
+      "word": "donkey",
+      "say": "donkey",
+      "theme": "animals"
+    },
+    {
+      "word": "horse",
+      "say": "horse",
+      "theme": "animals"
+    },
+    {
+      "word": "chicken",
+      "say": "chicken",
+      "theme": "animals"
+    },
+    {
+      "word": "sheep",
+      "say": "sheep",
+      "theme": "animals"
+    },
+    {
+      "word": "ant",
+      "say": "ant",
+      "theme": "animals"
+    },
+    {
+      "word": "rhino",
+      "say": "rhino",
+      "theme": "animals"
+    },
+    {
+      "word": "cows",
+      "say": "cows",
+      "theme": "animals"
+    },
+    {
+      "word": "frog",
+      "say": "frog",
+      "theme": "animals"
+    },
+    {
+      "word": "snake",
+      "say": "snake",
+      "theme": "animals"
+    },
+    {
+      "word": "goats",
+      "say": "goats",
+      "theme": "animals"
+    },
+    {
+      "word": "chickens",
+      "say": "chickens",
+      "theme": "animals"
+    },
+    {
+      "word": "puppy",
+      "say": "puppy",
+      "theme": "animals"
+    },
+    {
+      "word": "squirrel",
+      "say": "squirrel",
+      "theme": "animals"
+    },
+    {
+      "word": "butterfly",
+      "say": "butterfly",
+      "theme": "animals"
+    },
+    {
+      "word": "duck",
+      "say": "duck",
+      "theme": "animals"
+    },
+    {
+      "word": "spider",
+      "say": "spider",
+      "theme": "animals"
+    },
+    {
+      "word": "bee",
+      "say": "bee",
+      "theme": "animals"
+    },
+    {
+      "word": "tiger",
+      "say": "tiger",
+      "theme": "animals"
+    },
+    {
+      "word": "hippo",
+      "say": "hippo",
+      "theme": "animals"
+    },
+    {
+      "word": "animal",
+      "say": "animal",
+      "theme": "animals"
+    }
+  ],
+  "text": "crocodile. bird. crow. bear. donkey. horse. chicken. sheep. ant. rhino. cows. frog. snake. goats. chickens. puppy. squirrel. butterfly. duck. spider. bee. tiger. hippo. animal."
+}

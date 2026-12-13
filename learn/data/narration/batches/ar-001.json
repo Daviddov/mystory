@@ -1,0 +1,127 @@
+{
+  "id": "ar-001",
+  "language": "ar",
+  "words": [
+    {
+      "word": "هذا",
+      "say": "هَذَا",
+      "theme": "pronouns"
+    },
+    {
+      "word": "أنا",
+      "say": "أَنَا",
+      "theme": "pronouns"
+    },
+    {
+      "word": "نفسها",
+      "say": "نَفْسِهَا",
+      "theme": "pronouns"
+    },
+    {
+      "word": "نحن",
+      "say": "نَحْنْ",
+      "theme": "pronouns"
+    },
+    {
+      "word": "نفسي",
+      "say": "نَفْسِي",
+      "theme": "pronouns"
+    },
+    {
+      "word": "قالت",
+      "say": "قَالَتْ",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "قال",
+      "say": "قَالْ",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "هناك",
+      "say": "هُنَاكْ",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "بدأت",
+      "say": "بَدَأَتْ",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "كنت",
+      "say": "كُنْتْ",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "أريد",
+      "say": "أُرِيدْ",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "تقول",
+      "say": "تَقُولْ",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "يقول",
+      "say": "يَقُولْ",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "أخذت",
+      "say": "أَخَذَتْ",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "بدأ",
+      "say": "بَدَأْ",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "سألت",
+      "say": "سَأَلَتْ",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "تحب",
+      "say": "تُحِبّ",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "لعب",
+      "say": "لَعِبْ",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "سأل",
+      "say": "سَأَلْ",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "كتب",
+      "say": "كتب",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "ضحك",
+      "say": "ضَحِكْ",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "نظر",
+      "say": "نَظَرْ",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "رأت",
+      "say": "رَأَتْ",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "ذهبت",
+      "say": "ذَهَبَتْ",
+      "theme": "core-verbs"
+    }
+  ],
+  "text": "هَذَا. أَنَا. نَفْسِهَا. نَحْنْ. نَفْسِي. قَالَتْ. قَالْ. هُنَاكْ. بَدَأَتْ. كُنْتْ. أُرِيدْ. تَقُولْ. يَقُولْ. أَخَذَتْ. بَدَأْ. سَأَلَتْ. تُحِبّ. لَعِبْ. سَأَلْ. كتب. ضَحِكْ. نَظَرْ. رَأَتْ. ذَهَبَتْ."
+}

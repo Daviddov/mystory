@@ -1,0 +1,127 @@
+{
+  "id": "en-006",
+  "language": "en",
+  "words": [
+    {
+      "word": "breakfast",
+      "say": "breakfast",
+      "theme": "food"
+    },
+    {
+      "word": "salt",
+      "say": "salt",
+      "theme": "food"
+    },
+    {
+      "word": "chocolate",
+      "say": "chocolate",
+      "theme": "food"
+    },
+    {
+      "word": "carrots",
+      "say": "carrots",
+      "theme": "food"
+    },
+    {
+      "word": "flour",
+      "say": "flour",
+      "theme": "food"
+    },
+    {
+      "word": "fruits",
+      "say": "fruits",
+      "theme": "food"
+    },
+    {
+      "word": "potatoes",
+      "say": "potatoes",
+      "theme": "food"
+    },
+    {
+      "word": "vegetables",
+      "say": "vegetables",
+      "theme": "food"
+    },
+    {
+      "word": "rice",
+      "say": "rice",
+      "theme": "food"
+    },
+    {
+      "word": "sweets",
+      "say": "sweets",
+      "theme": "food"
+    },
+    {
+      "word": "yam",
+      "say": "yam",
+      "theme": "food"
+    },
+    {
+      "word": "lemon",
+      "say": "lemon",
+      "theme": "food"
+    },
+    {
+      "word": "back",
+      "say": "back",
+      "theme": "body"
+    },
+    {
+      "word": "eyes",
+      "say": "eyes",
+      "theme": "body"
+    },
+    {
+      "word": "head",
+      "say": "head",
+      "theme": "body"
+    },
+    {
+      "word": "hand",
+      "say": "hand",
+      "theme": "body"
+    },
+    {
+      "word": "wings",
+      "say": "wings",
+      "theme": "body"
+    },
+    {
+      "word": "hands",
+      "say": "hands",
+      "theme": "body"
+    },
+    {
+      "word": "face",
+      "say": "face",
+      "theme": "body"
+    },
+    {
+      "word": "heart",
+      "say": "heart",
+      "theme": "body"
+    },
+    {
+      "word": "feet",
+      "say": "feet",
+      "theme": "body"
+    },
+    {
+      "word": "mouth",
+      "say": "mouth",
+      "theme": "body"
+    },
+    {
+      "word": "hair",
+      "say": "hair",
+      "theme": "body"
+    },
+    {
+      "word": "ears",
+      "say": "ears",
+      "theme": "body"
+    }
+  ],
+  "text": "breakfast. salt. chocolate. carrots. flour. fruits. potatoes. vegetables. rice. sweets. yam. lemon. back. eyes. head. hand. wings. hands. face. heart. feet. mouth. hair. ears."
+}

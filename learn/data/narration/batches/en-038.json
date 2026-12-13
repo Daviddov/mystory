@@ -1,0 +1,127 @@
+{
+  "id": "en-038",
+  "language": "en",
+  "words": [
+    {
+      "word": "sandals",
+      "say": "sandals",
+      "theme": "clothes"
+    },
+    {
+      "word": "ball",
+      "say": "ball",
+      "theme": "objects"
+    },
+    {
+      "word": "book",
+      "say": "book",
+      "theme": "objects"
+    },
+    {
+      "word": "gift",
+      "say": "gift",
+      "theme": "objects"
+    },
+    {
+      "word": "bus",
+      "say": "bus",
+      "theme": "objects"
+    },
+    {
+      "word": "money",
+      "say": "money",
+      "theme": "objects"
+    },
+    {
+      "word": "stick",
+      "say": "stick",
+      "theme": "objects"
+    },
+    {
+      "word": "basket",
+      "say": "basket",
+      "theme": "objects"
+    },
+    {
+      "word": "candle",
+      "say": "candle",
+      "theme": "objects"
+    },
+    {
+      "word": "bag",
+      "say": "bag",
+      "theme": "objects"
+    },
+    {
+      "word": "picture",
+      "say": "picture",
+      "theme": "objects"
+    },
+    {
+      "word": "balloon",
+      "say": "balloon",
+      "theme": "objects"
+    },
+    {
+      "word": "doll",
+      "say": "doll",
+      "theme": "objects"
+    },
+    {
+      "word": "box",
+      "say": "box",
+      "theme": "objects"
+    },
+    {
+      "word": "books",
+      "say": "books",
+      "theme": "objects"
+    },
+    {
+      "word": "sack",
+      "say": "sack",
+      "theme": "objects"
+    },
+    {
+      "word": "bicycle",
+      "say": "bicycle",
+      "theme": "objects"
+    },
+    {
+      "word": "drum",
+      "say": "drum",
+      "theme": "objects"
+    },
+    {
+      "word": "present",
+      "say": "present",
+      "theme": "objects"
+    },
+    {
+      "word": "paper",
+      "say": "paper",
+      "theme": "objects"
+    },
+    {
+      "word": "boat",
+      "say": "boat",
+      "theme": "objects"
+    },
+    {
+      "word": "drawing",
+      "say": "drawing",
+      "theme": "objects"
+    },
+    {
+      "word": "rope",
+      "say": "rope",
+      "theme": "objects"
+    },
+    {
+      "word": "toy",
+      "say": "toy",
+      "theme": "objects"
+    }
+  ],
+  "text": "sandals. ball. book. gift. bus. money. stick. basket. candle. bag. picture. balloon. doll. box. books. sack. bicycle. drum. present. paper. boat. drawing. rope. toy."
+}

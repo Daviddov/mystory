@@ -1,0 +1,127 @@
+{
+  "id": "en-001",
+  "language": "en",
+  "words": [
+    {
+      "word": "he",
+      "say": "he",
+      "theme": "pronouns"
+    },
+    {
+      "word": "she",
+      "say": "she",
+      "theme": "pronouns"
+    },
+    {
+      "word": "his",
+      "say": "his",
+      "theme": "pronouns"
+    },
+    {
+      "word": "they",
+      "say": "they",
+      "theme": "pronouns"
+    },
+    {
+      "word": "her",
+      "say": "her",
+      "theme": "pronouns"
+    },
+    {
+      "word": "my",
+      "say": "my",
+      "theme": "pronouns"
+    },
+    {
+      "word": "we",
+      "say": "we",
+      "theme": "pronouns"
+    },
+    {
+      "word": "them",
+      "say": "them",
+      "theme": "pronouns"
+    },
+    {
+      "word": "their",
+      "say": "their",
+      "theme": "pronouns"
+    },
+    {
+      "word": "your",
+      "say": "your",
+      "theme": "pronouns"
+    },
+    {
+      "word": "our",
+      "say": "our",
+      "theme": "pronouns"
+    },
+    {
+      "word": "was",
+      "say": "was",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "said",
+      "say": "said",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "there",
+      "say": "there",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "like",
+      "say": "like",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "were",
+      "say": "were",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "asked",
+      "say": "asked",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "see",
+      "say": "see",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "look",
+      "say": "look",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "says",
+      "say": "says",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "want",
+      "say": "want",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "know",
+      "say": "know",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "help",
+      "say": "help",
+      "theme": "core-verbs"
+    },
+    {
+      "word": "sat",
+      "say": "sat",
+      "theme": "core-verbs"
+    }
+  ],
+  "text": "he. she. his. they. her. my. we. them. their. your. our. was. said. there. like. were. asked. see. look. says. want. know. help. sat."
+}

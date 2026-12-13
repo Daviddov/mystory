@@ -1,0 +1,57 @@
+/* The learn section's few global rules, scoped to its wrapper.
+ *
+ * The colours, borders, shadows, touch sizes and fonts come from mystory's
+ * own src/app/globals.css: the section's CSS modules were written against the
+ * same token names. Only what mystory does not state as a plain variable is
+ * added here, and nothing reaches outside `.learn-root`. */
+
+.learn-root {
+  --font-arabic: var(--font-arabic-face), "Noto Naskh Arabic", "Arial", sans-serif;
+  --radius-sm: 0.625rem;
+  --radius-md: 1rem;
+  --radius-lg: 1.5rem;
+  --radius-xl: 2rem;
+  --radius-2xl: 2.5rem;
+  line-height: 1.7;
+}
+
+/* Arabic, wherever it appears in the section, in a Naskh face. */
+.learn-root :lang(ar) {
+  font-family: var(--font-arabic);
+}
+
+/* The browser defaults the section's screens were designed on. mystory's
+   Tailwind reset (in @layer base) zeroes heading sizes and paragraph and list
+   margins; these unlayered `:where()` rules put the defaults back with zero
+   specificity, so every class in the section's CSS modules still wins. */
+:where(.learn-root) :where(h1) {
+  font-size: 2em;
+  font-weight: 700;
+  margin-block: 0.67em;
+}
+:where(.learn-root) :where(h2) {
+  font-size: 1.5em;
+  font-weight: 700;
+  margin-block: 0.83em;
+}
+:where(.learn-root) :where(h3) {
+  font-size: 1.17em;
+  font-weight: 700;
+  margin-block: 1em;
+}
+:where(.learn-root) :where(p, ul, ol, dl, blockquote, figure) {
+  margin-block: 1em;
+}
+:where(.learn-root) :where(ul, ol) {
+  padding-inline-start: 2.5em;
+}
+:where(.learn-root) :where(ul) {
+  list-style: disc;
+}
+:where(.learn-root) :where(ol) {
+  list-style: decimal;
+}
+:where(.learn-root) :where(a) {
+  color: var(--primary);
+  text-decoration: underline;
+}

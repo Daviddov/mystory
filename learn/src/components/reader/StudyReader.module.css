@@ -1,0 +1,235 @@
+/* StudyReader: the story in the language being learned. Builds on
+   Reader.module.css for the page frame, header and navigation. */
+
+.tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-block: 0.75rem;
+}
+
+.tool {
+  min-block-size: var(--touch, 44px);
+  padding: 0.4rem 0.9rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--foreground);
+  font: inherit;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.tool:hover {
+  background: var(--primary-soft);
+}
+
+.tool:focus-visible,
+.word:focus-visible {
+  outline: 3px solid var(--ring);
+  outline-offset: 2px;
+}
+
+.tool[aria-pressed="true"],
+.tool[data-on] {
+  border-color: var(--primary);
+  background: var(--primary-soft);
+}
+
+.text {
+  font-size: clamp(1.45rem, 1.2rem + 1.2vw, 2rem);
+  line-height: 1.5;
+}
+
+.line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 0.25rem 0.3rem;
+  margin-block: 0 0.9rem;
+}
+
+.word {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0.1rem 0.3rem;
+  border: 0;
+  border-radius: 0.4rem;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.word:hover,
+.word[data-selected] {
+  background: var(--primary-soft);
+}
+
+.word[data-playing] {
+  background: var(--highlight);
+  color: var(--highlight-foreground);
+}
+
+.wordText {
+  line-height: 1.35;
+}
+
+.translit {
+  font-size: 0.55em;
+  line-height: 1.3;
+  color: var(--secondary);
+  font-family: var(--font-sans);
+}
+
+.card {
+  position: sticky;
+  inset-block-end: 0.75rem;
+  z-index: 2;
+  margin-block: 0.75rem;
+  padding: 1rem;
+  border: 2px solid var(--primary);
+  border-radius: 1rem;
+  background: var(--surface);
+  box-shadow: var(--elev-card);
+  text-align: center;
+}
+
+.cardWord {
+  margin: 0;
+  font-size: 2rem;
+  line-height: 1.3;
+}
+
+.cardTranslit {
+  margin: 0.15rem 0 0;
+  font-size: 1.3rem;
+  color: var(--secondary);
+}
+
+.cardMeaning {
+  margin: 0.5rem 0 0.75rem;
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.cardActions {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.original {
+  margin-block: 1rem;
+  padding: 0.75rem 1rem;
+  border-inline-start: 4px solid var(--secondary);
+  border-radius: 0.5rem;
+  background: var(--secondary-soft);
+  font-size: 1.1rem;
+  line-height: 1.7;
+}
+
+.originalTitle {
+  margin: 0 0 0.25rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.originalLine {
+  margin: 0 0 0.4rem;
+}
+
+.missing {
+  margin-block: 1rem 0;
+  padding: 0.6rem 0.9rem;
+  border-radius: 0.5rem;
+  background: var(--warning-soft);
+}
+
+.next {
+  border-color: var(--primary);
+  background: var(--primary);
+  color: var(--primary-foreground);
+}
+
+.next:disabled {
+  opacity: 0.5;
+}
+
+.translit[data-approximate] {
+  color: var(--muted);
+}
+
+.approx {
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+/* The picture supports the text; it must not push the text off the screen. */
+.figure img {
+  max-block-size: min(45vh, 26rem);
+  inline-size: auto;
+  max-inline-size: 100%;
+  margin-inline: auto;
+  display: block;
+  object-fit: contain;
+}
+
+.subtitle {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.segment {
+  margin-block-end: 1rem;
+}
+
+.segment .line {
+  margin-block-end: 0.15rem;
+}
+
+/* The Hebrew under the sentence it translates: smaller, set apart by colour. */
+.between {
+  margin: 0;
+  padding-inline-start: 2.4rem;
+  font-size: 1.15rem;
+  line-height: 1.6;
+  color: var(--secondary);
+}
+
+.sayLine {
+  align-self: center;
+  inline-size: 2rem;
+  block-size: 2rem;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  background: var(--surface);
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.sayLine[data-on] {
+  border-color: var(--primary);
+  background: var(--highlight);
+}
+
+/* The Hebrew word under the word it translates. */
+.gloss {
+  margin-block-start: 0.1rem;
+  padding-block-start: 0.1rem;
+  border-block-start: 1px dotted var(--border-strong);
+  font-size: 0.55em;
+  line-height: 1.3;
+  font-weight: 600;
+  color: var(--primary);
+  font-family: var(--font-sans);
+}
+
+.gloss[data-guess] {
+  font-weight: 400;
+  opacity: 0.75;
+}

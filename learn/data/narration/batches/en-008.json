@@ -1,0 +1,127 @@
+{
+  "id": "en-008",
+  "language": "en",
+  "words": [
+    {
+      "word": "window",
+      "say": "window",
+      "theme": "home"
+    },
+    {
+      "word": "door",
+      "say": "door",
+      "theme": "home"
+    },
+    {
+      "word": "garden",
+      "say": "garden",
+      "theme": "home"
+    },
+    {
+      "word": "room",
+      "say": "room",
+      "theme": "home"
+    },
+    {
+      "word": "bed",
+      "say": "bed",
+      "theme": "home"
+    },
+    {
+      "word": "table",
+      "say": "table",
+      "theme": "home"
+    },
+    {
+      "word": "gate",
+      "say": "gate",
+      "theme": "home"
+    },
+    {
+      "word": "tap",
+      "say": "tap",
+      "theme": "home"
+    },
+    {
+      "word": "roof",
+      "say": "roof",
+      "theme": "home"
+    },
+    {
+      "word": "spoon",
+      "say": "spoon",
+      "theme": "home"
+    },
+    {
+      "word": "wall",
+      "say": "wall",
+      "theme": "home"
+    },
+    {
+      "word": "chair",
+      "say": "chair",
+      "theme": "home"
+    },
+    {
+      "word": "yard",
+      "say": "yard",
+      "theme": "home"
+    },
+    {
+      "word": "floor",
+      "say": "floor",
+      "theme": "home"
+    },
+    {
+      "word": "pot",
+      "say": "pot",
+      "theme": "home"
+    },
+    {
+      "word": "ladder",
+      "say": "ladder",
+      "theme": "home"
+    },
+    {
+      "word": "fence",
+      "say": "fence",
+      "theme": "home"
+    },
+    {
+      "word": "blanket",
+      "say": "blanket",
+      "theme": "home"
+    },
+    {
+      "word": "pillow",
+      "say": "pillow",
+      "theme": "home"
+    },
+    {
+      "word": "bucket",
+      "say": "bucket",
+      "theme": "home"
+    },
+    {
+      "word": "plate",
+      "say": "plate",
+      "theme": "home"
+    },
+    {
+      "word": "cup",
+      "say": "cup",
+      "theme": "home"
+    },
+    {
+      "word": "cupboard",
+      "say": "cupboard",
+      "theme": "home"
+    },
+    {
+      "word": "kitchen",
+      "say": "kitchen",
+      "theme": "home"
+    }
+  ],
+  "text": "window. door. garden. room. bed. table. gate. tap. roof. spoon. wall. chair. yard. floor. pot. ladder. fence. blanket. pillow. bucket. plate. cup. cupboard. kitchen."
+}

@@ -1,6 +1,7 @@
 import Link from "@/components/i18n/LocaleLink";
 import { LogIn, LogOut, Menu, Search, Shield, UserRound } from "lucide-react";
 import { getCurrentUser, hasRole } from "@/lib/auth";
+import { localizedPath } from "@/lib/i18n/paths";
 import { logoutAction } from "@/lib/auth/actions";
 import { getT } from "@/lib/i18n/server";
 import { navFor } from "@/lib/nav";
@@ -8,19 +9,32 @@ import { routes } from "@/lib/routes";
 import { ThemeToggle } from "../ThemeToggle";
 import { HeaderMenu } from "./HeaderMenu";
 import { LanguageSwitcher } from "./LanguageSwitcher";
+import { ProductSwitch } from "./ProductSwitch";
 
 const ICON_LINK =
   "inline-flex size-touch shrink-0 items-center justify-center rounded-full text-foreground hover:bg-surface-2";
 const MENU_LINK = "flex min-h-touch items-center gap-2 rounded-md px-3 text-lg font-medium hover:bg-surface-2";
 
-/** Sticky site header: logo, main navigation, search, language and theme toggles and the account menu. */
+/** The product switch strip, then the sticky site header: logo, main navigation, search, language and theme toggles and the account menu. */
 export async function SiteHeader() {
   const user = await getCurrentUser();
   const isEditor = hasRole(user, "editor");
   const { locale, t } = await getT();
   const { main: MAIN_NAV, age: AGE_NAV, account: ACCOUNT_NAV } = navFor(locale);
+  const homeHref = localizedPath(routes.home(), locale);
 
   return (
+    <>
+      {/* The two sections of the site: the library and learning to read
+          (src/app/learn). Not sticky: the header below is. */}
+      <div className="site-chrome border-b border-border bg-surface-2 print:hidden">
+        <div className="container-page flex min-h-11 items-center">
+          <ProductSwitch
+            labels={{ products: t.header.products, library: t.header.library, learning: t.header.learning }}
+            homeHref={homeHref}
+          />
+        </div>
+      </div>
     <header className="site-chrome sticky top-0 z-40 border-b border-border bg-background/95 backdrop-blur print:hidden">
       <div className="container-page flex min-h-16 items-center gap-1 sm:gap-2">
         <Link
@@ -166,5 +180,6 @@ export async function SiteHeader() {
         </div>
       </div>
     </header>
+    </>
   );
 }

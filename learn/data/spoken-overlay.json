@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "updatedAt": "1970-01-01T00:00:00.000Z",
+  "note": "PROMOTED. Reviewed spoken-Levantine rewrites, served as Page.translations['ar-spoken'] by src/lib/data/spoken-overlay.ts. Written only by `npm run spoken:promote -- --write`, and only from data/spoken-draft.json rows a person set reviewed: true. mystory's corpus is not touched. translit is derived from text by src/lib/translit and is absent where the converter needs vowels. Edit the draft and re-promote; editing this file by hand loses the next time it is written.",
+  "entries": []
+}

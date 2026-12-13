@@ -1,0 +1,127 @@
+{
+  "id": "en-009",
+  "language": "en",
+  "words": [
+    {
+      "word": "soap",
+      "say": "soap",
+      "theme": "home"
+    },
+    {
+      "word": "fork",
+      "say": "fork",
+      "theme": "home"
+    },
+    {
+      "word": "lamp",
+      "say": "lamp",
+      "theme": "home"
+    },
+    {
+      "word": "stairs",
+      "say": "stairs",
+      "theme": "home"
+    },
+    {
+      "word": "knife",
+      "say": "knife",
+      "theme": "home"
+    },
+    {
+      "word": "on",
+      "say": "on",
+      "theme": "place"
+    },
+    {
+      "word": "here",
+      "say": "here",
+      "theme": "place"
+    },
+    {
+      "word": "after",
+      "say": "after",
+      "theme": "place"
+    },
+    {
+      "word": "next",
+      "say": "next",
+      "theme": "place"
+    },
+    {
+      "word": "around",
+      "say": "around",
+      "theme": "place"
+    },
+    {
+      "word": "outside",
+      "say": "outside",
+      "theme": "place"
+    },
+    {
+      "word": "under",
+      "say": "under",
+      "theme": "place"
+    },
+    {
+      "word": "behind",
+      "say": "behind",
+      "theme": "place"
+    },
+    {
+      "word": "big",
+      "say": "big",
+      "theme": "describe"
+    },
+    {
+      "word": "high",
+      "say": "high",
+      "theme": "describe"
+    },
+    {
+      "word": "new",
+      "say": "new",
+      "theme": "describe"
+    },
+    {
+      "word": "light",
+      "say": "light",
+      "theme": "describe"
+    },
+    {
+      "word": "cold",
+      "say": "cold",
+      "theme": "describe"
+    },
+    {
+      "word": "hard",
+      "say": "hard",
+      "theme": "describe"
+    },
+    {
+      "word": "sweet",
+      "say": "sweet",
+      "theme": "describe"
+    },
+    {
+      "word": "full",
+      "say": "full",
+      "theme": "describe"
+    },
+    {
+      "word": "hot",
+      "say": "hot",
+      "theme": "describe"
+    },
+    {
+      "word": "tired",
+      "say": "tired",
+      "theme": "describe"
+    },
+    {
+      "word": "quiet",
+      "say": "quiet",
+      "theme": "describe"
+    }
+  ],
+  "text": "soap. fork. lamp. stairs. knife. on. here. after. next. around. outside. under. behind. big. high. new. light. cold. hard. sweet. full. hot. tired. quiet."
+}

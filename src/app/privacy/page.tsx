@@ -44,7 +44,7 @@ export default async function PrivacyPage() {
 
       <InfoSection id="who" title="מי אחראי למידע">
         <p>
-          האתר ״הסיפור שלי״ (mystory-alpha.vercel.app) מופעל על ידי צוות הסיפור שלי. פניות בנושא פרטיות, בקשות לעיון
+          האתר ״הסיפור שלי״ (my1story.top) מופעל על ידי צוות הסיפור שלי. פניות בנושא פרטיות, בקשות לעיון
           במידע ובקשות למחיקה אפשר לשלוח אל{" "}
           <a href={`mailto:${CONTACT_EMAIL}`} dir="ltr">
             {CONTACT_EMAIL}

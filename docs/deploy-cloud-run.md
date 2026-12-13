@@ -283,18 +283,16 @@ Next.js יוצר מפתח הצפנה חדש בכל בנייה. כל המופעי
 
 ## 7. דומיין משלכם
 
-1. לאמת בעלות על הדומיין ב-Google (Search Console), עם אותו חשבון.
-2. למפות את הדומיין לשירות:
+הדומיין של האתר הוא `my1story.top` (נקנה ב-Spaceship). מיפוי דומיין ישיר של Cloud Run לא זמין באזור me-west1, ו-Firebase Hosting מעביר לשירות רק את העוגייה `__session`, מה שהיה שובר את ההתחברות ואת ההתקדמות בשיעורים. לכן הדומיין עובר דרך Cloudflare (חינם), ו-Worker מעביר כל בקשה לשירות ב-Cloud Run כמו שהיא.
 
-   ```bash
-   gcloud beta run domain-mappings create --service mystory --domain mystory.example.co.il --region me-west1
-   ```
+1. ב-Cloudflare: להוסיף את האתר `my1story.top` בתוכנית Free ולהעתיק את שני ה-nameservers שהוא נותן.
+2. ב-Spaceship: בניהול הדומיין, להחליף את ה-Nameservers לשני אלה של Cloudflare (העדכון לוקח מדקות עד כמה שעות).
+3. ב-Cloudflare, Workers & Pages: ליצור Worker ולהדביק בו את [deploy/cloudflare-worker.js](../deploy/cloudflare-worker.js). אם כתובת ה-run.app של השירות משתנה, לעדכן בו את `ORIGIN`.
+4. בהגדרות ה-Worker, Settings ← Domains & Routes ← Add Custom Domain: להוסיף `my1story.top` ו-`www.my1story.top`. Cloudflare יוצר את רשומות ה-DNS ואת תעודת ה-HTTPS לבד. `www` מופנה לכתובת בלי `www`.
+5. ב-Supabase, Authentication ← URL Configuration: לשנות את Site URL ל-`https://my1story.top` ולהוסיף `https://my1story.top/**` ל-Redirect URLs (להשאיר גם את כתובת ה-run.app).
+6. לבנות מחדש (סעיף 4) ולהעלות (סעיף 5). ב-`cloudbuild.yaml` הערך `_SITE_URL` כבר `https://my1story.top`, כך שהקישורים הקנוניים, מפת האתר, השיתופים והקישור במייל ההתחברות יצביעו על הדומיין. לפני שהדומיין עובד אפשר לבנות עם כתובת ה-run.app: `--substitutions=_SITE_URL=https://mystory-PROJECT_NUMBER.me-west1.run.app`.
 
-3. להוסיף אצל ספק ה-DNS את הרשומות שהפקודה מציגה (או `gcloud beta run domain-mappings describe ...`). תעודת ה-HTTPS מונפקת אוטומטית, לפעמים אחרי עד כמה שעות.
-
-שימו לב: מיפוי דומיין ישיר לא זמין בכל האזורים. אם הפקודה נכשלת באזור שבחרתם, החלופה היא Load Balancer חיצוני עם Serverless NEG, או Firebase Hosting שמפנה לשירות.
-
-אחרי שהדומיין עובד, לבנות מחדש עם `_SITE_URL` של הדומיין האמיתי במקום כתובת ה-run.app (סעיף 4) ולהעלות שוב, כדי שהקישורים הקנוניים, מפת האתר והקישור במייל ההתחברות יצביעו עליו. להוסיף גם את הדומיין לרשימת כתובות ההפניה ב-Supabase (כמו שנעשה עם כתובת ה-run.app), ולעדכן שם את ה-Site URL.
+בתוכנית החינמית של Cloudflare, ה-Workers מוגבלים ל-100 אלף בקשות ביום (כל טעינת עמוד היא כמה בקשות). כשהתנועה תגדל, התוכנית בתשלום עולה כ-5 דולר לחודש.
 
 ## 8. עלות ושכבת חינם
 

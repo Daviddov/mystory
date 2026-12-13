@@ -76,7 +76,7 @@ const want = {
   podcast: !anyKind || flags.has("--podcast") || !!publishShow,
 };
 /** Public site the exports link to. A local run has no production URL, so it falls back to the live site. */
-const PRODUCTION_SITE = "https://mystory-alpha.vercel.app";
+const PRODUCTION_SITE = "https://my1story.top";
 const localSite = /localhost|127\.0\.0\.1/.test(siteUrl()) ? PRODUCTION_SITE : siteUrl();
 const SITE = (option("--site") ?? localSite).replace(/\/+$/, "");
 /**

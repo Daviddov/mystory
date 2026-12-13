@@ -23,9 +23,11 @@ availableSecrets:
       env: SUPABASE_SERVICE_ROLE_KEY
 substitutions:
   _IMAGE: me-west1-docker.pkg.dev/${PROJECT_ID}/mystory/web:latest
-  # The service's fixed run.app address (service mystory, region me-west1).
-  # Replace with the real domain once it is mapped (section 7).
-  _SITE_URL: https://mystory-${PROJECT_NUMBER}.me-west1.run.app
+  # The site's public domain, served through a Cloudflare Worker in front of
+  # the service (docs/deploy-cloud-run.md, section 7; deploy/cloudflare-worker.js).
+  # Before the domain works, build with
+  # --substitutions=_SITE_URL=https://mystory-${PROJECT_NUMBER}.me-west1.run.app
+  _SITE_URL: https://my1story.top
   _SUPABASE_URL: https://kgrzyskvxyylbifzanie.supabase.co
   _SUPABASE_ANON_KEY: sb_publishable_LSDAuCVOYFZ1A07ytuiS6g_RepCGCip
 options:

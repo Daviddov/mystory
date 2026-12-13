@@ -35,7 +35,7 @@ export function PrivacyPageEn({ updated, email }: { updated: string; email: stri
 
       <InfoSection id="who" title="Who is responsible for the information">
         <p>
-          The site &quot;My Story&quot; (mystory-alpha.vercel.app) is run by the My Story team. Privacy questions,
+          The site &quot;My Story&quot; (my1story.top) is run by the My Story team. Privacy questions,
           requests to see your information and deletion requests can be sent to{" "}
           <a href={`mailto:${email}`}>{email}</a>. We try to answer within 14 days.
         </p>

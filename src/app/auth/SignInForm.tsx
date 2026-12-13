@@ -16,11 +16,11 @@ import {
 const INITIAL: SignInState = {};
 
 /**
- * Google sign-in is off until the site has its own verified domain (Google
- * will not publish the consent screen on a vercel.app address). Set to true
- * after the domain is verified and Google is enabled in Supabase.
+ * Google sign-in, on since the site moved to its own domain my1story.top.
+ * Needs the Google provider enabled in Supabase with an OAuth client whose
+ * redirect URI is the Supabase callback. Set to false to hide the button.
  */
-const GOOGLE_SIGN_IN_ENABLED = false;
+const GOOGLE_SIGN_IN_ENABLED = true;
 
 type Mode = "signin" | "signup" | "link";
 

@@ -13,6 +13,7 @@ const LEARN_ARTIFACTS = [
   "./learn/src/lib/meaning/data/*.json",
   "./learn/src/lib/pronounce/data/*.json",
   "./learn/src/lib/stories/data/*.json",
+  "./learn/src/lib/word-gloss/data/*.json",
   // The reviewed spoken-Levantine overlay; its absence would be silent.
   "./learn/data/spoken-overlay.json",
 ];

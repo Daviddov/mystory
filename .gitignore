@@ -67,3 +67,8 @@ __pycache__/
 
 # Videos, podcast episodes and covers made by scripts/export-media.ts.
 /exports/
+
+# Working files of learn/scripts/export-gloss-gaps.ts and merge-gloss-gaps.ts
+/learn/data/gloss-gaps/
+/learn/data/gloss-out/
+/learn/data/gloss-check/

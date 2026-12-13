@@ -13,6 +13,7 @@ import { CONSONANT_BY_CHAR, transliterateWord } from "@learn/lib/translit";
 import { FINAL_FORMS, GERESH } from "@learn/lib/translit/convention";
 import type { Book, Page, PageText } from "@learn/lib/types";
 import { alignSentence } from "./align";
+import { wordGlosses } from "@learn/lib/word-gloss";
 import { isWord } from "@learn/components/reader/study-types";
 
 /** Arabic word (with its marks) or English word, as src/lib/lang defines them. */
@@ -185,6 +186,18 @@ export function studyPages(book: Book, language: StudyLanguage, help: LanguageCo
           if (!match) return;
           word.gloss = match.hebrew;
           if (match.guess) word.glossGuess = true;
+        });
+      }
+      // The written glosses (learn/src/lib/word-gloss) were checked word by
+      // word against the sentence, the aligner's pairings included, so they
+      // win; a blank entry leaves the aligner's answer.
+      const words = segment.tokens.filter(isWord);
+      const written = wordGlosses(words.map((w) => w.plain));
+      if (written) {
+        words.forEach((word, k) => {
+          if (!written[k]) return;
+          word.gloss = written[k];
+          delete word.glossGuess;
         });
       }
       return segment;

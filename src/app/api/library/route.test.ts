@@ -81,9 +81,12 @@ describe("GET /api/library", () => {
   });
 
   it("honours the age filter on browse pages", async () => {
-    const body = (await (await get("scope=category%3Aanimals&age=6-8")).json()) as ListingPageResponse;
+    const body = (await (await get("scope=category%3Aanimals&age=3-5")).json()) as ListingPageResponse;
     expect(body.total).toBe(15);
-    expect(body.items.every((item) => item.book.ageGroup === "6-8")).toBe(true);
+    expect(body.items.every((item) => item.book.ageGroup === "3-5")).toBe(true);
+    // A 3-5 book suits older children too, so it is listed under 6-8 as well.
+    const older = (await (await get("scope=category%3Aanimals&age=6-8")).json()) as ListingPageResponse;
+    expect(older.total).toBe(30);
   });
 
   it("gives no items past the last page instead of repeating it", async () => {

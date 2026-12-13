@@ -53,6 +53,9 @@ export interface AgeGroupInfo {
   shortLabel: string;
   emoji: string;
   description: string;
+  /** Youngest and oldest age the group covers (the slug stays fixed for URLs). */
+  minAge: number;
+  maxAge: number;
   /** Guidance for authoring: rough words per page. */
   wordsPerPage: number;
 }
@@ -63,6 +66,8 @@ export const AGE_GROUP_INFO: readonly AgeGroupInfo[] = [
     label: "גילאי 0 עד 2",
     shortLabel: "0-2",
     emoji: "🍼",
+    minAge: 0,
+    maxAge: 2,
     description: "משפטים קצרים, חזרות וצלילים",
     wordsPerPage: 10,
   },
@@ -71,14 +76,18 @@ export const AGE_GROUP_INFO: readonly AgeGroupInfo[] = [
     label: "גילאי 3 עד 5",
     shortLabel: "3-5",
     emoji: "🧸",
+    minAge: 3,
+    maxAge: 5,
     description: "סיפורים פשוטים עם התחלה, אמצע וסוף",
     wordsPerPage: 30,
   },
   {
     slug: "6-8",
-    label: "גילאי 6 עד 8",
-    shortLabel: "6-8",
+    label: "גילאי 6 עד 10",
+    shortLabel: "6-10",
     emoji: "🚀",
+    minAge: 6,
+    maxAge: 10,
     description: "עלילה עשירה יותר לקוראים מתחילים",
     wordsPerPage: 60,
   },
@@ -92,10 +101,10 @@ export function ageGroupLabel(slug: string): string {
   return getAgeGroup(slug)?.label ?? slug;
 }
 
-/** Ages covered by several age groups, e.g. ["0-2", "3-5"] -> [0, 5]. */
+/** Ages covered by several age groups, e.g. ["0-2", "3-5"] -> [0, 5], ["3-5", "6-8"] -> [3, 10]. */
 export function ageSpan(groups: readonly string[]): [number, number] {
-  const bounds = groups.flatMap((group) => group.split("-").map(Number)).filter(Number.isFinite);
-  return [Math.min(...bounds), Math.max(...bounds)];
+  const infos = groups.flatMap((group) => getAgeGroup(group) ?? []);
+  return [Math.min(...infos.map((a) => a.minAge)), Math.max(...infos.map((a) => a.maxAge))];
 }
 
 /** "גילאי 0 עד 5" for a book in several age groups; one group keeps its own label. */

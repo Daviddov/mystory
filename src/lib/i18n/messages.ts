@@ -413,7 +413,7 @@ const TAXONOMY_EN = {
   age: {
     "0-2": { label: "Ages 0 to 2", description: "Short sentences, repetition and sounds" },
     "3-5": { label: "Ages 3 to 5", description: "Simple stories with a beginning, middle and end" },
-    "6-8": { label: "Ages 6 to 8", description: "Richer plots for beginning readers" },
+    "6-8": { label: "Ages 6 to 10", description: "Richer plots for young readers" },
   },
   time: {
     "5": { label: "Up to 5 minutes" },

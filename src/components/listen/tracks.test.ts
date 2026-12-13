@@ -79,7 +79,8 @@ describe("queue navigation", () => {
 
   it("filters by age", () => {
     expect(filterTracks(queue, "all")).toHaveLength(2);
-    expect(filterTracks(queue, "6-8").map((track) => track.id)).toEqual(["b"]);
+    expect(filterTracks(queue, "6-8").map((track) => track.id)).toEqual(["a", "b"]);
+    expect(filterTracks(queue, "3-5").map((track) => track.id)).toEqual(["a"]);
     expect(filterTracks(queue, "0-2")).toEqual([]);
     expect(parseAgeFilter("3-5")).toBe("3-5");
     expect(parseAgeFilter("99")).toBe("all");

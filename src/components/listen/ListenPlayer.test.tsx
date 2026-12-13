@@ -104,10 +104,10 @@ describe("ListenPlayer", () => {
   it("filters the queue by age and stops playback when the filter changes", () => {
     render(<ListenPlayer tracks={tracks} />);
     fireEvent.click(screen.getByRole("button", { name: "הפעלה" }));
-    fireEvent.click(ageChip(/גילאי 6 עד 8/));
+    fireEvent.click(ageChip(/גילאי 3 עד 5/));
     expect(pause).toHaveBeenCalled();
-    expect(screen.queryByRole("button", { name: /סיפור a/ })).not.toBeInTheDocument();
-    expect(screen.getByRole("button", { name: /סיפור b/ })).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: /סיפור a/ })).toBeInTheDocument();
+    expect(screen.queryByRole("button", { name: /סיפור b/ })).not.toBeInTheDocument();
 
     fireEvent.click(ageChip(/גילאי 0 עד 2/));
     expect(screen.getByText("אין עדיין סיפורים מוקלטים לגיל הזה")).toBeInTheDocument();

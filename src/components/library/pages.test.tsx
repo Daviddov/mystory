@@ -179,7 +179,7 @@ describe("library pages", () => {
   });
 
   it("applies the second age filter on a category page", async () => {
-    const out = await html(await CategoryPage({ params: params({ slug: "animals" }), searchParams: params({ age: "6-8" }) }));
+    const out = await html(await CategoryPage({ params: params({ slug: "animals" }), searchParams: params({ age: "0-2" }) }));
     expect(out).toContain("אין ספרים לגיל שבחרתם");
     expect(out).not.toContain("החתולה");
   });

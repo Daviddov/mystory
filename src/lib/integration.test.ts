@@ -82,7 +82,7 @@ describe("LocalRepository: status visibility, filters and search", () => {
     expect(await total("סגול פיל")).toBe(1);
     expect(await total("ג'ירפה")).toBe(0);
     expect((await data.repo.listBooks({ query: "פיל", excludeIds: [published.id] })).total).toBe(0);
-    expect((await data.repo.listBooks({ ids: [published.id], ageGroup: "6-8" })).total).toBe(0);
+    expect((await data.repo.listBooks({ ids: [published.id], ageGroup: "0-2" })).total).toBe(0);
   });
 
   it("finds a book by share token only while the token is set", async () => {

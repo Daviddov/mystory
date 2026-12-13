@@ -261,10 +261,22 @@ export const BookSchema = z.object({
 });
 export type Book =z.infer<typeof BookSchema>;
 
-/** Every age group a book suits: its main ageGroup plus extraAgeGroups, youngest first. */
+/**
+ * Every age group a book suits, youngest first: its main ageGroup and
+ * extraAgeGroups, plus the group just above the oldest of them, since the
+ * stories suit older children too (a "3-5" book is also listed under "6-8").
+ */
 export function bookAgeGroups(book: Pick<Book, "ageGroup" | "extraAgeGroups">): AgeGroup[] {
   const groups = new Set<AgeGroup>([book.ageGroup, ...(book.extraAgeGroups ?? [])]);
+  const oldest = Math.max(...[...groups].map((group) => AGE_GROUPS.indexOf(group)));
+  if (oldest + 1 < AGE_GROUPS.length) groups.add(AGE_GROUPS[oldest + 1]);
   return AGE_GROUPS.filter((group) => groups.has(group));
+}
+
+/** The stored age groups whose books bookAgeGroups() lists under `group`: the group itself and the one below it. */
+export function storedAgeGroupsListedUnder(group: AgeGroup): AgeGroup[] {
+  const index = AGE_GROUPS.indexOf(group);
+  return AGE_GROUPS.filter((_, i) => i === index || i === index - 1);
 }
 
 /** The language of a book's text; books stored before the field existed are Hebrew. */

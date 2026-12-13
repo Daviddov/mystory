@@ -23,7 +23,7 @@ export const TOPICS_EN: Topic[] = [
       {
         q: "How do I pick a book for my child's age?",
         a: [
-          "Books are divided into three age groups: 0 to 2, 3 to 5 and 6 to 8. You can also filter by category, by reading time and by a topic to talk about, such as courage or friendship.",
+          "Books are divided into three age groups: 0 to 2, 3 to 5 and 6 to 10. Most books suit the next group up as well. You can also filter by category, by reading time and by a topic to talk about, such as courage or friendship.",
         ],
       },
       {

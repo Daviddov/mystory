@@ -33,6 +33,7 @@ import {
   RecordingSchema,
   SiteSettingsSchema,
   SLUG_PATTERN,
+  storedAgeGroupsListedUnder,
   UserSchema,
   type Book,
   type BookWithPages,
@@ -671,7 +672,9 @@ export class SupabaseRepository implements Repository {
       if (ids) query = query.in("id", ids);
       if (excluded.length > 0) query = query.not("id", "in", `(${excluded.join(",")})`);
       if (filter.ageGroup) {
-        query = query.or(`age_group.eq.${filter.ageGroup},extra_age_groups.cs.{${filter.ageGroup}}`);
+        // Same rule as bookAgeGroups(): a book is also listed one age group above its oldest stored one.
+        const listed = storedAgeGroupsListedUnder(filter.ageGroup).join(",");
+        query = query.or(`age_group.in.(${listed}),extra_age_groups.ov.{${listed}}`);
       }
       if (filter.category) query = query.contains("categories", arrayLiteral(filter.category));
       if (filter.theme) query = query.contains("themes", arrayLiteral(filter.theme));

@@ -11,7 +11,7 @@ export interface MediaObject {
  * ./url.ts); every method throws InvalidMediaPathError for an unsafe path.
  */
 export interface MediaStore {
-  readonly kind: "local" | "supabase";
+  readonly kind: "local" | "supabase" | "r2";
   /**
    * Stores (or replaces) a file and returns its canonical path and URL.
    * The local store derives the served content type from the file extension,

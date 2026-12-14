@@ -81,6 +81,7 @@
 | משתנה | מתי צריך |
 | --- | --- |
 | `SUPABASE_SERVICE_ROLE_KEY` | **חובה** במצב Supabase. |
+| `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY` | קבצי המדיה (תמונות, הקראה, וידאו) ב-Cloudflare R2. מפתח R2 עם הרשאת Object Read & Write לדלי בלבד. בלעדיהם המדיה נשמרת ב-Supabase Storage. |
 | `AUTH_SECRET` | חותם את עוגיית ההתחברות במצב מקומי. במצב Supabase לא בשימוש, אבל לא מזיק להגדיר. |
 | `TEXT_API_KEY` | כתיבת סיפורים וניקוד (Gemini). |
 | `TTS_API_KEY` | הקראה (Gemini TTS). |
@@ -91,7 +92,7 @@
 
 ### משתני ריצה: הגדרות רגילות (`--set-env-vars`)
 
-`ADMIN_EMAILS`, `PODCAST_OWNER_EMAIL`, `AI_WEEKLY_QUOTA`, `TEXT_PROVIDER`, `TEXT_MODEL`, `ANTHROPIC_MODEL`, `NIKUD_PROVIDER`, `DICTA_API_URL`, `TTS_PROVIDER`, `TTS_VOICE`, `TTS_MODEL`, `TTS_ALLOWED_VOICES`, `IMAGE_PROVIDER`, `IMAGE_MODEL`, `IMAGE_SIZE`, `VIDEO_PROVIDER`, `VIDEO_MODEL`, `RATE_LIMIT_*`, `COST_*`. הפירוט של כל אחד נמצא ב-`.env.example`.
+`R2_ACCOUNT_ID` ו-`R2_BUCKET` (יחד עם שני הסודות של R2; מאז 14.12.2026 המדיה נמצאת בדלי `mystory-media`), `ADMIN_EMAILS`, `PODCAST_OWNER_EMAIL`, `AI_WEEKLY_QUOTA`, `TEXT_PROVIDER`, `TEXT_MODEL`, `ANTHROPIC_MODEL`, `NIKUD_PROVIDER`, `DICTA_API_URL`, `TTS_PROVIDER`, `TTS_VOICE`, `TTS_MODEL`, `TTS_ALLOWED_VOICES`, `IMAGE_PROVIDER`, `IMAGE_MODEL`, `IMAGE_SIZE`, `VIDEO_PROVIDER`, `VIDEO_MODEL`, `RATE_LIMIT_*`, `COST_*`. הפירוט של כל אחד נמצא ב-`.env.example`.
 
 **אסור להגדיר בפרודקשן:** `ALLOW_DEV_LOGIN` (כניסת פיתוח בלי סיסמה), `DATA_DIR`.
 

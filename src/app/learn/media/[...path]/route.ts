@@ -1,9 +1,10 @@
 /**
  * GET /media/<media path> — the illustrations and narration of published books.
  *
- * mystory stores media as PATHS and keeps its Supabase buckets private, so a
- * path cannot be handed to a browser. This route turns one into a short-lived
- * signed URL and redirects to it.
+ * mystory stores media as PATHS and keeps its storage private (R2, or
+ * Supabase Storage before that), so a path cannot be handed to a browser. This
+ * route turns one into a short-lived signed URL from mystory's media store and
+ * redirects to it.
  *
  * It is deliberately a fraction of mystory's equivalent: a learner only ever
  * sees published books, so there are no share tokens, no private media and no
@@ -18,7 +19,8 @@
  */
 import { NextResponse } from "next/server";
 import { getSupabaseAdmin, isSupabaseConfigured } from "@learn/lib/data/supabase";
-import { bookIdOfMediaPath, bucketForPath, isValidMediaPath } from "@learn/lib/media/path";
+import { bookIdOfMediaPath, isValidMediaPath } from "@learn/lib/media/path";
+import { getMediaStore } from "@/lib/media";
 
 /** How long a signed URL stays valid. */
 const SIGNED_SECONDS = 60 * 60;
@@ -80,12 +82,11 @@ export async function GET(
       .maybeSingle();
     if (bookError || !book) return notFound();
 
-    const { data, error } = await db.storage
-      .from(bucketForPath(path))
-      .createSignedUrl(path, SIGNED_SECONDS);
-    if (error || !data?.signedUrl) return notFound();
+    const store = await getMediaStore();
+    const signedUrl = store.signedUrl ? await store.signedUrl(path, SIGNED_SECONDS) : null;
+    if (!signedUrl) return notFound();
 
-    return NextResponse.redirect(data.signedUrl, {
+    return NextResponse.redirect(signedUrl, {
       status: 307,
       headers: {
         // Private to nobody: a published book's media is public, so the CDN may

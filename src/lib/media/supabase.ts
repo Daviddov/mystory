@@ -19,6 +19,7 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { supabaseConfig } from "../config";
 import { getSupabaseAdmin } from "../repo/supabase";
+import { R2MediaStore, r2Config } from "./r2";
 import type { MediaObject, MediaStore } from "./types";
 import { contentTypeForPath, mediaUrl, normalizeMediaPath } from "./url";
 
@@ -145,7 +146,16 @@ export class SupabaseMediaStore implements MediaStore {
   }
 }
 
+/**
+ * The remote media store of a Supabase-mode site. Since 2026-12-14 that is R2
+ * whenever the R2 env vars are set (see ./r2.ts): the scripts and the sync
+ * code that call this keep working unchanged and write to R2. Only the copy
+ * from Supabase to R2 (scripts/migrate-media-to-r2.ts) builds a
+ * SupabaseMediaStore itself.
+ */
 export async function createSupabaseMediaStore(): Promise<MediaStore> {
+  const r2 = r2Config();
+  if (r2) return new R2MediaStore(r2);
   const config = supabaseConfig();
   if (!config) throw new Error("Supabase is not configured.");
   return new SupabaseMediaStore(getSupabaseAdmin(), config.url.replace(/\/+$/, ""));

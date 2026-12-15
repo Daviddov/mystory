@@ -115,8 +115,11 @@ Re-run the table: `npx tsx --conditions=react-server learn/scripts/audit-lessons
 - The five written stories have drawn pictures since 2026-12-15 (ChatGPT 3x3
   grids, then Gemini 2x2 sheets with a ChatGPT grid as style reference; specs and
   originals in `scripts/sources/ai-specs/learn-tales/`, served from
-  `public/learn/tales/<tale-id>/`). Left: narration, and publishing them as
-  library books if they should also appear in the library.
+  `public/learn/tales/<tale-id>/`). Narration (AI Studio TTS, voice Fola,
+  `learn/scripts/narrate-tales.ts`): four stories done; "גילי וסאם נוסעים לשלג"
+  still needs pages 2-6 (the free quota ran out), then `--audio` and
+  `narrated: true`. Left also: publishing them as library books if they should
+  appear in the library.
 - Written stories exist for the Hebrew interface only.
 - Split "מילים נפוצות" into several lessons; grow the 4-5-word Arabic lessons
   when the meaning tables cover more words.

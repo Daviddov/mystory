@@ -27,6 +27,9 @@ export interface FlowLabels {
   pages: (n: number) => string;
   taleBy: string;
   taleEnd: string;
+  /** The button that reads a story page aloud, and the same button while it plays. */
+  taleListen: string;
+  taleStop: string;
   lookFor: string;
   backToLesson: string;
   continueTo: (step: string) => string;
@@ -73,6 +76,8 @@ const HE: FlowLabels = {
   pages: (n) => `${n} עמודים`,
   taleBy: "סיפור שנכתב לשיעור הזה",
   taleEnd: "סוף הסיפור",
+  taleListen: "להקשיב לעמוד",
+  taleStop: "לעצור",
   lookFor: "חפשו בסיפור את המילים",
   backToLesson: "חזרה לשיעור",
   continueTo: (step) => `הלאה: ${step}`,
@@ -119,6 +124,8 @@ const EN: FlowLabels = {
   pages: (n) => `${n} pages`,
   taleBy: "A story written for this lesson",
   taleEnd: "The end",
+  taleListen: "Listen to this page",
+  taleStop: "Stop",
   lookFor: "Look for these words in the story",
   backToLesson: "Back to the lesson",
   continueTo: (step) => `Next: ${step}`,
@@ -165,6 +172,8 @@ const AR: FlowLabels = {
   pages: (n) => `${n} صفحات`,
   taleBy: "قصة كُتبت لهذا الدرس",
   taleEnd: "النهاية",
+  taleListen: "استمع إلى الصفحة",
+  taleStop: "إيقاف",
   lookFor: "ابحثوا في القصة عن الكلمات",
   backToLesson: "العودة إلى الدرس",
   continueTo: (step) => `التالي: ${step}`,

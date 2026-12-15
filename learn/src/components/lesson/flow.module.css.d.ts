@@ -24,6 +24,7 @@ declare const styles: {
   readonly taleArt: string;
   readonly taleWordArt: string;
   readonly taleText: string;
+  readonly taleListen: string;
   readonly taleRefrain: string;
   readonly taleWord: string;
   readonly taleWordTarget: string;

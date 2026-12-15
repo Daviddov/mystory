@@ -46,6 +46,11 @@ export interface Tale {
    * page-NN.webp, one per page (specs in scripts/sources/ai-specs/learn-tales).
    */
   pictures?: true;
+  /**
+   * The tale has a recording per page, public/learn/tales/<id>/page-NN.mp3
+   * (learn/scripts/narrate-tales.ts).
+   */
+  narrated?: true;
 }
 
 const REFRAIN = "מילה ועוד מילה – וככה לומדים!";
@@ -59,6 +64,7 @@ export const TALES: readonly Tale[] = [
     title: "גילי, יוסף והרוח",
     refrain: REFRAIN,
     pictures: true,
+    narrated: true,
     pages: [
       {
         art: "🌬️🍋🏠",
@@ -123,6 +129,7 @@ export const TALES: readonly Tale[] = [
     title: "הקופסה של יוסף",
     refrain: REFRAIN,
     pictures: true,
+    narrated: true,
     pages: [
       {
         art: "📦🎁",
@@ -187,6 +194,7 @@ export const TALES: readonly Tale[] = [
     title: "מה גילי מרגישה היום?",
     refrain: "מילה ועוד מילה – וככה מרגישים!",
     pictures: true,
+    narrated: true,
     pages: [
       {
         art: "😊☀️💃",
@@ -249,6 +257,7 @@ export const TALES: readonly Tale[] = [
     title: "גילי וסאם מלונדון",
     refrain: REFRAIN,
     pictures: true,
+    narrated: true,
     pages: [
       {
         art: "🚪🧳👋",
@@ -381,6 +390,12 @@ export function taleCover(tale: Tale): string | undefined {
 export function talePicture(tale: Tale, index: number): string | undefined {
   if (!tale.pictures || index < 0 || index >= tale.pages.length) return undefined;
   return `${TALE_PICTURES}/${tale.id}/page-${String(index + 1).padStart(2, "0")}.webp`;
+}
+
+/** The recording of page `index` (0-based), when the tale is narrated. */
+export function taleAudio(tale: Tale, index: number): string | undefined {
+  if (!tale.narrated || index < 0 || index >= tale.pages.length) return undefined;
+  return `${TALE_PICTURES}/${tale.id}/page-${String(index + 1).padStart(2, "0")}.mp3`;
 }
 
 export function taleWords(tale: Tale): string[] {

@@ -208,6 +208,25 @@
   line-height: 2;
   white-space: pre-line;
 }
+.taleListen {
+  justify-self: start;
+  padding: 0.45rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--paper);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.taleListen[aria-pressed="true"] {
+  background: color-mix(in srgb, var(--accent) 14%, var(--paper));
+  border-color: var(--accent);
+}
+@media (min-width: 40rem) {
+  .taleListen {
+    grid-column: 2;
+  }
+}
 .taleRefrain {
   display: block;
   font-weight: 700;

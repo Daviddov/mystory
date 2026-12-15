@@ -6,7 +6,7 @@
  * its transliteration under it, and a tap says it aloud the same way the word
  * cards do.
  */
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { rulesFor } from "@learn/lib/lang";
 import type { LanguageCode } from "@learn/lib/lang";
 import { useWordAudio } from "@learn/components/reader/useWordAudio";
@@ -27,6 +27,8 @@ export interface TalePageView {
   art: string;
   /** The page's drawn picture. */
   image?: string;
+  /** The page read aloud. */
+  audio?: string;
   pieces: TalePieceView[];
   refrain?: string;
 }
@@ -36,15 +38,43 @@ export interface TaleViewProps {
   words: Readonly<Record<string, TaleWordView>>;
   targetLanguage: LanguageCode;
   uiLanguage: LanguageCode;
+  listenLabel: string;
+  stopLabel: string;
 }
 
-export default function TaleView({ pages, words, targetLanguage, uiLanguage }: TaleViewProps) {
+export default function TaleView({
+  pages,
+  words,
+  targetLanguage,
+  uiLanguage,
+  listenLabel,
+  stopLabel,
+}: TaleViewProps) {
   const target = rulesFor(targetLanguage);
   const ui = rulesFor(uiLanguage);
   const audio = useWordAudio({ timings: null });
   const [order] = useState(() => Object.keys(words));
+  const reader = useRef<HTMLAudioElement | null>(null);
+  const [reading, setReading] = useState<number | null>(null);
+
+  useEffect(() => () => reader.current?.pause(), []);
+
+  function read(pageIndex: number, src: string): void {
+    reader.current?.pause();
+    if (reading === pageIndex) {
+      setReading(null);
+      return;
+    }
+    const clip = new Audio(src);
+    reader.current = clip;
+    clip.onended = () => setReading((now) => (now === pageIndex ? null : now));
+    setReading(pageIndex);
+    clip.play().catch(() => setReading(null));
+  }
 
   function say(word: TaleWordView): void {
+    reader.current?.pause();
+    setReading(null);
     const index = order.indexOf(word.target);
     audio.play({ index: index < 0 ? 0 : index, plain: speakableForm(word.shown, target) });
   }
@@ -91,6 +121,17 @@ export default function TaleView({ pages, words, targetLanguage, uiLanguage }: T
             })}
             {page.refrain && <span className={styles.taleRefrain}>{page.refrain}</span>}
           </p>
+          {page.audio && (
+            <button
+              type="button"
+              className={styles.taleListen}
+              onClick={() => read(pageIndex, page.audio ?? "")}
+              aria-pressed={reading === pageIndex}
+            >
+              <span aria-hidden="true">{reading === pageIndex ? "⏸" : "🔊"}</span>{" "}
+              {reading === pageIndex ? stopLabel : listenLabel}
+            </button>
+          )}
         </section>
       ))}
     </div>

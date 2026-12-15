@@ -16,6 +16,7 @@
     "pipeline:status": "tsx scripts/pipeline-status.ts",
     "book-meta": "tsx scripts/book-meta.ts",
     "daily-story": "tsx scripts/daily-story.ts",
+    "indexnow": "tsx scripts/indexnow.ts",
     "import:storyweaver": "tsx scripts/import-storyweaver.ts",
     "import:african-storybook": "tsx scripts/import-african-storybook.ts",
     "import:gdl": "tsx scripts/import-gdl.ts",

@@ -51,6 +51,7 @@ import { isWordGroupId } from "@learn/components/lesson/types";
 import { storyFirst } from "./anchor";
 import { stageRecord } from "./progress";
 import { lessonStory, storyWords, type LessonStory } from "./story";
+import { taleCover } from "./tales";
 import type { LessonStorySummary } from "@learn/components/lesson/types";
 
 export { lastStage, recordStage, stageRecord } from "./progress";
@@ -125,7 +126,8 @@ interface Built {
 function storySummary(story: LessonStory | undefined): LessonStorySummary | undefined {
   if (!story) return undefined;
   if (story.kind === "tale") {
-    return { kind: "tale", title: story.tale.title, words: story.words };
+    const cover = taleCover(story.tale);
+    return { kind: "tale", title: story.tale.title, ...(cover ? { image: cover } : {}), words: story.words };
   }
   const image = mediaUrl(story.book.image);
   return {

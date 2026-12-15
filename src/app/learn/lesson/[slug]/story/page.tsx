@@ -12,7 +12,7 @@
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { rulesFor } from "@learn/lib/lang";
-import { taleFor, talePieces } from "@learn/lib/lessons/tales";
+import { taleFor, talePicture, talePieces } from "@learn/lib/lessons/tales";
 import learnStyles from "@learn/components/learn/learn.module.css";
 import { flowLabelsFor } from "@learn/components/lesson/flow-labels";
 import { lessonReadHref, stepAfter } from "@learn/components/lesson/flow";
@@ -93,11 +93,15 @@ export default async function LessonStoryPage({ params }: { params: Promise<{ sl
       </section>
 
       <TaleView
-        pages={tale.pages.map((page) => ({
+        pages={tale.pages.map((page, index) => {
+          const image = talePicture(tale, index);
+          return {
           art: page.art,
+          ...(image ? { image } : {}),
           pieces: talePieces(page.text),
           ...(page.refrain ? { refrain: tale.refrain } : {}),
-        }))}
+          };
+        })}
         words={words}
         targetLanguage={lesson.targetLanguage}
         uiLanguage={lesson.uiLanguage}

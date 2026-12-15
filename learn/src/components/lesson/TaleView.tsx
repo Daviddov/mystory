@@ -23,7 +23,10 @@ export interface TaleWordView {
 export type TalePieceView = { text: string } | { word: string };
 
 export interface TalePageView {
+  /** Emoji, shown when the page has no picture. */
   art: string;
+  /** The page's drawn picture. */
+  image?: string;
   pieces: TalePieceView[];
   refrain?: string;
 }
@@ -50,9 +53,14 @@ export default function TaleView({ pages, words, targetLanguage, uiLanguage }: T
     <div className={styles.tale} dir={ui.dir} lang={ui.code}>
       {pages.map((page, pageIndex) => (
         <section className={styles.talePage} key={pageIndex} aria-label={`${pageIndex + 1}`}>
-          <div className={styles.taleWordArt} aria-hidden="true">
-            {page.art}
-          </div>
+          {page.image ? (
+            // Small static pictures from public/: a plain img, no optimizer round trip.
+            <img className={styles.taleArt} src={page.image} alt="" loading={pageIndex < 2 ? "eager" : "lazy"} />
+          ) : (
+            <div className={styles.taleWordArt} aria-hidden="true">
+              {page.art}
+            </div>
+          )}
           <p className={styles.taleText}>
             {page.pieces.map((piece, index) => {
               if ("text" in piece) return <span key={index}>{piece.text}</span>;

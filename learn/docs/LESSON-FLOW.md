@@ -112,10 +112,11 @@ Re-run the table: `npx tsx --conditions=react-server learn/scripts/audit-lessons
 
 ## Left for later
 
-- Draw the five written stories as real picture books (Gemini grids, as the
-  library's own books are made) and publish them; the lesson then picks the
-  book up automatically if it is added to `picks.ts`. Until then each page's
-  picture is emoji.
+- The five written stories have drawn pictures since 2026-12-15 (ChatGPT 3x3
+  grids, then Gemini 2x2 sheets with a ChatGPT grid as style reference; specs and
+  originals in `scripts/sources/ai-specs/learn-tales/`, served from
+  `public/learn/tales/<tale-id>/`). Left: narration, and publishing them as
+  library books if they should also appear in the library.
 - Written stories exist for the Hebrew interface only.
 - Split "מילים נפוצות" into several lessons; grow the 4-5-word Arabic lessons
   when the meaning tables cover more words.

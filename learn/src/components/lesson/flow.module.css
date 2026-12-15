@@ -181,7 +181,7 @@
 }
 @media (min-width: 40rem) {
   .talePage {
-    grid-template-columns: 12rem 1fr;
+    grid-template-columns: minmax(14rem, 22rem) 1fr;
     align-items: center;
   }
 }

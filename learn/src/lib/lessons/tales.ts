@@ -25,7 +25,7 @@ import type { LanguageCode } from "@learn/lib/lang";
 
 export interface TalePage {
   text: string;
-  /** The page's picture: emoji, shown large. */
+  /** Emoji for the page: the picture's stand-in until it loads, or when the tale has none. */
   art: string;
   /** End the page with the tale's refrain. */
   refrain?: true;
@@ -41,6 +41,11 @@ export interface Tale {
   title: string;
   refrain: string;
   pages: TalePage[];
+  /**
+   * The tale has drawn pictures in public/learn/tales/<id>/: cover.webp and
+   * page-NN.webp, one per page (specs in scripts/sources/ai-specs/learn-tales).
+   */
+  pictures?: true;
 }
 
 const REFRAIN = "מילה ועוד מילה – וככה לומדים!";
@@ -53,6 +58,7 @@ export const TALES: readonly Tale[] = [
     theme: "clothes",
     title: "גילי, יוסף והרוח",
     refrain: REFRAIN,
+    pictures: true,
     pages: [
       {
         art: "🌬️🍋🏠",
@@ -116,6 +122,7 @@ export const TALES: readonly Tale[] = [
     theme: "objects",
     title: "הקופסה של יוסף",
     refrain: REFRAIN,
+    pictures: true,
     pages: [
       {
         art: "📦🎁",
@@ -179,6 +186,7 @@ export const TALES: readonly Tale[] = [
     theme: "feelings",
     title: "מה גילי מרגישה היום?",
     refrain: "מילה ועוד מילה – וככה מרגישים!",
+    pictures: true,
     pages: [
       {
         art: "😊☀️💃",
@@ -240,6 +248,7 @@ export const TALES: readonly Tale[] = [
     theme: "social",
     title: "גילי וסאם מלונדון",
     refrain: REFRAIN,
+    pictures: true,
     pages: [
       {
         art: "🚪🧳👋",
@@ -298,6 +307,7 @@ export const TALES: readonly Tale[] = [
     theme: "clothes",
     title: "גילי וסאם נוסעים לשלג",
     refrain: REFRAIN,
+    pictures: true,
     pages: [
       {
         art: "🏔️❄️🚪",
@@ -359,6 +369,20 @@ export function taleFor(language: LanguageCode, ui: LanguageCode, theme: ThemeId
 const TOKEN = /\[\[([^\]]+)\]\]/g;
 
 /** The lesson words a tale uses, in order of first appearance. */
+/** Where the tale's drawn pictures are served from (public/learn/tales). */
+const TALE_PICTURES = "/learn/tales";
+
+/** The tale's cover picture, when it has drawn pictures. */
+export function taleCover(tale: Tale): string | undefined {
+  return tale.pictures ? `${TALE_PICTURES}/${tale.id}/cover.webp` : undefined;
+}
+
+/** The picture of page `index` (0-based), when the tale has drawn pictures. */
+export function talePicture(tale: Tale, index: number): string | undefined {
+  if (!tale.pictures || index < 0 || index >= tale.pages.length) return undefined;
+  return `${TALE_PICTURES}/${tale.id}/page-${String(index + 1).padStart(2, "0")}.webp`;
+}
+
 export function taleWords(tale: Tale): string[] {
   const out: string[] = [];
   for (const page of tale.pages) {

@@ -26,6 +26,8 @@ import "server-only";
  *     not read the list", which is what the learner is told — rather than
  *     500ing on a side feature or claiming the library holds nothing.
  */
+import { readingBooks } from "@learn/lib/lessons/story";
+import type { BookEvidence } from "@learn/lib/lessons/anchor";
 import { lessonHasPages, lessonPages } from "@learn/lib/stories";
 import type { StoryPage } from "@learn/lib/stories/types";
 import {
@@ -82,4 +84,29 @@ export function lessonBookOffer(lesson: Lesson, max: number = LESSON_BOOKS): Les
 export function lessonBooks(lesson: Lesson, max: number = LESSON_BOOKS): StoryPage[] {
   const offer = lessonBookOffer(lesson, max);
   return offer.kind === "books" ? offer.pages : [];
+}
+
+// --------------------------------------------------------------------------
+// The reading step: whole books, not single pages
+// --------------------------------------------------------------------------
+
+
+/** How many books the reading step offers. */
+export const READING_BOOKS = 6;
+
+/**
+ * The library books for the reading step: whole books that use at least two
+ * of the lesson's words, simplest and richest first, never the lesson's own
+ * opening story (that one was step 1).
+ */
+export function lessonReading(lesson: Lesson, max: number = READING_BOOKS): BookEvidence[] {
+  const theme = lessonTheme(lesson);
+  if (!theme) return [];
+  const targets = lesson.stages.flatMap((stage) => stage.words.map((word) => word.target));
+  try {
+    return readingBooks(lesson.targetLanguage, theme, targets, lesson.story?.bookId, max);
+  } catch (error) {
+    console.error("[lesson] could not rank the reading books", error);
+    return [];
+  }
 }

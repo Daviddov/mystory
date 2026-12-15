@@ -248,7 +248,7 @@ const HE: LessonLabels = {
   lessons: "השיעורים",
   lesson: (n) => `שיעור ${n.toLocaleString("he-IL")}`,
   skipToContent: "דלגו לתוכן הראשי",
-  lessonsLede: "כל שיעור הוא נושא אחד, והמספר על הכרטיס הוא כמה מילים כבר מוכרות לכם בו.",
+  lessonsLede: "כל שיעור מתחיל בסיפור עם ציורים: פוגשים בו את המילים, חוזרים עליהן, משחקים, קוראים עוד סיפורים ובסוף עושים חידון.",
   startHere: "מתחילים כאן",
   wordsKnownOf: (known, total) =>
     `${known.toLocaleString("he-IL")} מתוך ${total.toLocaleString("he-IL")} מילים מוכרות`,
@@ -399,7 +399,7 @@ const AR: LessonLabels = {
   lessons: "الدروس",
   lesson: (n) => `الدرس ${n.toLocaleString("ar")}`,
   skipToContent: "انتقل إلى المحتوى الرئيسي",
-  lessonsLede: "كلّ درس موضوع واحد، والرقم على البطاقة هو عدد الكلمات التي تعرفها فيه.",
+  lessonsLede: "كلّ درس يبدأ بقصة مصوّرة: نلتقي فيها بالكلمات، نراجعها، نلعب، نقرأ قصصًا أخرى، وفي النهاية اختبار.",
   startHere: "نبدأ من هنا",
   wordsKnownOf: (known, total) =>
     `${known.toLocaleString("ar")} من ${total.toLocaleString("ar")} كلمات معروفة`,
@@ -549,7 +549,7 @@ const EN: LessonLabels = {
   lesson: (n) => `Lesson ${n.toLocaleString("en")}`,
   skipToContent: "Skip to the main content",
   lessonsLede:
-    "Each lesson is one subject, and the number on its card is how many of its words you already know.",
+    "Every lesson opens with an illustrated story: meet the words in it, review them, play, read more stories, then take a quiz.",
   startHere: "Start here",
   wordsKnownOf: (known, total) =>
     `${known.toLocaleString("en")} of ${total.toLocaleString("en")} words known`,

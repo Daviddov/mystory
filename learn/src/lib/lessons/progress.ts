@@ -106,3 +106,37 @@ export function stageRecord(learnerId: string, slug: string): LessonProgressReco
   }
   return held.resume ? { stages, resume: held.resume } : { stages };
 }
+
+// --------------------------------------------------------------------------
+// The two steps of a lesson that are not modes: its story and its reading
+// --------------------------------------------------------------------------
+
+/**
+ * A lesson is story → words → games → reading → quiz. Three of those are the
+ * modes above; the story and the reading are books, opened from the lesson,
+ * and are kept here, in the same process-lifetime store and for the same
+ * reason (the stage record says what a restart loses). The book itself is
+ * also marked started in `learner_books`, which does survive a restart.
+ */
+export type LessonStepId = "story" | "reading";
+
+const stepRef = globalThis as typeof globalThis & {
+  __mystoryLearnLessonSteps?: Map<string, Set<LessonStepId>>;
+};
+
+function stepStore(): Map<string, Set<LessonStepId>> {
+  stepRef.__mystoryLearnLessonSteps ??= new Map<string, Set<LessonStepId>>();
+  return stepRef.__mystoryLearnLessonSteps;
+}
+
+export function recordStep(learnerId: string, slug: string, step: LessonStepId): void {
+  if (!learnerId || !slug) return;
+  const key = keyOf(learnerId, slug);
+  const held = stepStore().get(key) ?? new Set<LessonStepId>();
+  held.add(step);
+  stepStore().set(key, held);
+}
+
+export function stepsDone(learnerId: string, slug: string): LessonStepId[] {
+  return [...(stepStore().get(keyOf(learnerId, slug)) ?? [])];
+}

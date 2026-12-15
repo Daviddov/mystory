@@ -94,7 +94,7 @@ export default async function LessonStagePage({
   // is, so it is the only place that pays for it: everywhere else the next
   // step is the next stage and `loadNextFacts` is never called.
   const atEnd = lesson.stages[lesson.stages.length - 1]?.id === stage.id;
-  const facts = atEnd ? await loadNextFacts(lesson, result.request, record) : undefined;
+  const facts = atEnd ? await loadNextFacts(lesson, result.request, record, mode) : undefined;
   const after = <AfterStage lesson={lesson} stage={stage} mode={mode} facts={facts} />;
 
   return (

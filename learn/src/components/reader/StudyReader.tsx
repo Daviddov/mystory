@@ -20,6 +20,18 @@ export interface StudyReaderProps {
   initialPage?: number;
   /** The book's title in the language being learned, when it has one. */
   targetTitle?: string;
+  /**
+   * Opened from a lesson: the surface forms of the lesson's words in this
+   * book, without marks and lower-cased (see `bareForm` in
+   * src/lib/lessons/anchor). These words are marked in the text.
+   */
+  lessonForms?: readonly string[];
+}
+
+const MARKS = /[\u0591-\u05C7\u064B-\u065F\u0670\u0640]/g;
+
+function bare(form: string): string {
+  return form.replace(MARKS, "").toLowerCase();
 }
 
 const TRANSLIT_KEY = "learn.study.translit";
@@ -48,7 +60,16 @@ function readFlag(key: string, fallback: boolean): boolean {
  *  - The Hebrew sits under each word it translates (or under the sentence,
  *    where no word could be matched), and can be hidden.
  */
-export function StudyReader({ book, pages, learning, ui, initialPage = 0, targetTitle }: StudyReaderProps) {
+export function StudyReader({
+  book,
+  pages,
+  learning,
+  ui,
+  initialPage = 0,
+  targetTitle,
+  lessonForms,
+}: StudyReaderProps) {
+  const lessonSet = new Set(lessonForms ?? []);
   const labels = STUDY_LABELS[ui];
   const total = book.pages.length;
   const textDir = learning === "ar" ? "rtl" : "ltr";
@@ -239,6 +260,7 @@ export function StudyReader({ book, pages, learning, ui, initialPage = 0, target
                       type="button"
                       className={study.word}
                       data-selected={selected === index ? "" : undefined}
+                      data-lesson={lessonSet.size > 0 && lessonSet.has(bare(token.plain)) ? "" : undefined}
                       data-playing={speaking === index ? "" : undefined}
                       onClick={() => onWord(index)}
                     >

@@ -206,6 +206,11 @@ export interface LessonWord {
    * yet known rather than as an error.
    */
   strength?: number;
+  /**
+   * The word appears in the lesson's opening story. Such words come first in
+   * the lesson, so the review right after the story reviews the story.
+   */
+  inStory?: true;
 }
 
 /** 7-8 words that mean related things. The unit a learner actually finishes. */
@@ -249,6 +254,8 @@ export interface Lesson {
   nikudLevel: NikudLevel;
   /** In teaching order, grouped by meaning. */
   stages: LessonStage[];
+  /** The story the lesson opens with, when the library or ./tales has one. */
+  story?: LessonStorySummary;
 }
 
 /**
@@ -281,6 +288,8 @@ export interface LessonOutline {
   lemmas: readonly Lemma[];
   /** Of `lemmas`, how many the learner knows. Absent = we do not know. */
   wordsKnown?: number;
+  /** The title of the story the lesson opens with, for the lesson card. */
+  storyTitle?: string;
 }
 
 // --------------------------------------------------------------------------
@@ -375,3 +384,24 @@ export interface StageResult {
 
 /** Persists a `StageResult`. A server action, supplied by the page. */
 export type FinishStage = (result: StageResult) => Promise<void> | void;
+
+// --------------------------------------------------------------------------
+// The opening story
+// --------------------------------------------------------------------------
+
+/**
+ * What a lesson screen needs to know about the lesson's opening story. Either
+ * a library book (read in the study reader) or a written lesson story (shown
+ * by /learn/lesson/<slug>/story). `src/lib/lessons/story.ts` chooses it.
+ */
+export interface LessonStorySummary {
+  kind: "book" | "tale";
+  title: string;
+  /** The library book's slug, for `kind: "book"`. */
+  bookSlug?: string;
+  bookId?: string;
+  /** A picture for the story card, as a URL. */
+  image?: string;
+  /** The lesson words (`LessonWord.target`) the story uses. */
+  words: string[];
+}

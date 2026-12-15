@@ -34,6 +34,9 @@ import type { Lesson, LessonProgressRecord } from "@learn/components/lesson/type
 import { lessonSource } from "./content";
 import type { LessonRequest } from "./content";
 import { lessonBooks } from "./books";
+import { FLOW_MODES, flowIsDone, stepAfter } from "@learn/components/lesson/flow";
+import type { LessonModeId } from "@learn/components/lesson/types";
+import { loadFlow } from "./flow";
 
 /** The lesson after this one in teaching order, when the course has one. */
 async function nextLessonAfter(
@@ -53,12 +56,24 @@ export async function loadNextFacts(
   lesson: Lesson,
   request: LessonRequest,
   record?: LessonProgressRecord,
+  mode?: LessonModeId,
 ): Promise<NextFacts> {
-  const unfinished = unfinishedModes(lesson, record);
+  // The lesson is a path (see @learn/components/lesson/flow): its next step
+  // decides what comes after this mode, and the lesson is done when the path
+  // is, whatever the two extra modes say.
+  const flow = loadFlow(request.learnerId, lesson, record);
+  const current = mode ? FLOW_MODES[mode] : undefined;
+  const flowNext = current
+    ? stepAfter(flow, current)
+    : flow.find((step) => step.state !== "done");
+  const lessonDone = flowIsDone(flow);
+  const unfinished = lessonDone
+    ? []
+    : unfinishedModes(lesson, record).filter((candidate) => candidate in FLOW_MODES);
   // Asked only when there is nothing left of this lesson: `listLessons` builds
   // every lesson of the language, and a learner with a mode still open is not
   // being sent to the next lesson whatever it turns out to be.
-  const next = unfinished.length === 0 ? await nextLessonAfter(lesson, request) : undefined;
+  const next = lessonDone ? await nextLessonAfter(lesson, request) : undefined;
   const book = lessonBooks(lesson, 1)[0];
   // The meanings are written in the language the learner reads the app in,
   // which is what the board shows on the answer side.
@@ -73,5 +88,7 @@ export async function loadNextFacts(
     ...(next ? { nextLesson: next } : {}),
     ...(book ? { book } : {}),
     ...(board ? { gameHref: lessonGameHref(lesson.slug) } : {}),
+    ...(flowNext ? { flowNext } : {}),
+    lessonDone,
   };
 }

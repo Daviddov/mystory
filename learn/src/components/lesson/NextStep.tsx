@@ -28,6 +28,7 @@ import Link from "next/link";
 import { rulesFor } from "@learn/lib/lang";
 import type { LanguageCode } from "@learn/lib/lang";
 import learnStyles from "@learn/components/learn/learn.module.css";
+import { flowLabelsFor } from "./flow-labels";
 import { labelsFor } from "./labels";
 import { BookTitle } from "./LessonBooks";
 import { pageNumber } from "./stories";
@@ -101,7 +102,9 @@ export default function NextStep({
 }
 
 function keyOf(step: LessonNext): string {
-  return step.kind === "mode" ? `mode:${step.mode}` : step.kind;
+  if (step.kind === "mode") return `mode:${step.mode}`;
+  if (step.kind === "step") return `step:${step.step.id}`;
+  return step.kind;
 }
 
 /** What the control says. Each kind names its own destination. */
@@ -110,6 +113,8 @@ function actionOf(step: LessonNext, uiLanguage: LanguageCode): string {
   switch (step.kind) {
     case "mode":
       return labels.continueTo(labels.mode[step.mode]);
+    case "step":
+      return flowLabelsFor(uiLanguage).continueTo(flowLabelsFor(uiLanguage).step[step.step.id]);
     case "lesson":
       return labels.continueTo(`${labels.lesson(step.lesson.number)} — ${step.lesson.title}`);
     case "book":

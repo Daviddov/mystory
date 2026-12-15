@@ -27,7 +27,7 @@ import learnStyles from "@learn/components/learn/learn.module.css";
 import { labelsFor } from "@learn/components/lesson/labels";
 import Meter from "@learn/components/lesson/Meter";
 import Notice from "@learn/components/lesson/Notice";
-import { lessonHref, resumeHref } from "@learn/components/lesson/routes";
+import { lessonHref } from "@learn/components/lesson/routes";
 import styles from "@learn/components/lesson/lesson.module.css";
 import type { LessonOutline } from "@learn/components/lesson/types";
 import { alphabetLabelsFor } from "../learn/alphabet/labels";
@@ -57,7 +57,9 @@ export default async function LessonIndexPage() {
   );
   const target = resumeLesson ?? unfinished ?? lessons[0];
   const href =
-    resumeLesson && last ? resumeHref(resumeLesson.slug, last.resume) : target ? lessonHref(target.slug) : undefined;
+    // Always the lesson itself: its path says which step is next, which a
+    // mode-level resume point cannot (the story and the reading are not modes).
+    target ? lessonHref(target.slug) : undefined;
 
   return (
     <div dir={ui.dir} lang={ui.code}>
@@ -82,7 +84,6 @@ export default async function LessonIndexPage() {
           </p>
           <p className={styles.resumeWhere}>
             {labels.lesson(target.number)} — {target.title}
-            {resumeLesson && last ? ` · ${labels.mode[last.resume.mode]}` : ""}
           </p>
           <div className={styles.resumeAction}>
             <Link className={learnStyles.buttonPrimary} href={href}>
@@ -132,6 +133,12 @@ function LessonCard({
       <span className={styles.lessonNumber}>{labels.lesson(lesson.number)}</span>
       <span className={styles.lessonCardTitle}>{lesson.title}</span>
       {lesson.lede && <span className={learnStyles.cardBody}>{lesson.lede}</span>}
+      {lesson.storyTitle && (
+        <span className={learnStyles.cardBody}>
+          <span aria-hidden="true">📖 </span>
+          {lesson.storyTitle}
+        </span>
+      )}
       <span className={learnStyles.cardBody}>
         {labels.stageCount(lesson.stageCount)} · {labels.wordCount(lesson.wordCount)}
       </span>

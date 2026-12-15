@@ -1,0 +1,259 @@
+/* The lesson path (./LessonPath), the story and reading screens. */
+
+.path {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  counter-reset: step;
+}
+
+.step {
+  display: grid;
+  grid-template-columns: 2.6rem 1fr;
+  gap: 0.25rem 0.9rem;
+  align-items: start;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper);
+}
+.step > :not(.badge) {
+  grid-column: 2;
+  min-inline-size: 0;
+}
+.step[data-state="next"] {
+  border: 2px solid var(--accent);
+  background: color-mix(in srgb, var(--accent) 7%, var(--paper));
+}
+.step[data-state="done"] {
+  opacity: 0.85;
+}
+
+.badge {
+  grid-column: 1;
+  grid-row: 1 / span 4;
+  inline-size: 2.6rem;
+  block-size: 2.6rem;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  font-size: 1.15rem;
+  border: 2px solid var(--line);
+  color: var(--ink-soft);
+}
+.step[data-state="next"] .badge {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-ink);
+}
+.step[data-state="done"] .badge {
+  background: color-mix(in srgb, var(--accent) 18%, transparent);
+  border-color: transparent;
+  color: var(--ink);
+}
+
+.stepTop {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+.stepName {
+  font-weight: 700;
+  font-size: 1.1rem;
+  margin: 0;
+}
+.stepState {
+  font-size: 0.85rem;
+  color: var(--ink-soft);
+}
+.stepLede {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+.stepActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  margin-block-start: 0.35rem;
+}
+
+/* The story card inside step 1 and on the story screen. */
+.storyCard {
+  display: flex;
+  gap: 0.9rem;
+  align-items: center;
+  margin-block: 0.4rem;
+}
+.storyImage {
+  inline-size: 6.5rem;
+  block-size: 5rem;
+  object-fit: cover;
+  border-radius: var(--radius-sm, 0.6rem);
+  border: 1px solid var(--line);
+  flex: none;
+}
+.storyTitle {
+  font-weight: 700;
+  margin: 0;
+}
+.storyMeta {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+}
+
+.chips {
+  list-style: none;
+  padding: 0;
+  margin: 0.4rem 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+.chip {
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  font-size: 1.05rem;
+}
+
+.extras {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 0 0 2rem;
+}
+
+.allDone {
+  padding: 0.9rem 1rem;
+  border-radius: var(--radius);
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  font-weight: 600;
+  margin: 0 0 1rem;
+}
+
+/* The reading step: a list of books. */
+.books {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 2rem;
+  display: grid;
+  gap: 0.9rem;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+}
+.book {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding: 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper);
+}
+.bookImage {
+  inline-size: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--radius-sm, 0.6rem);
+}
+
+/* A written lesson story. */
+.tale {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin: 0 0 2rem;
+}
+.talePage {
+  display: grid;
+  gap: 0.8rem;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper);
+}
+@media (min-width: 40rem) {
+  .talePage {
+    grid-template-columns: 12rem 1fr;
+    align-items: center;
+  }
+}
+.taleArt {
+  inline-size: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--radius-sm, 0.6rem);
+  background: color-mix(in srgb, var(--accent) 8%, transparent);
+}
+.taleWordArt {
+  inline-size: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: var(--radius-sm, 0.6rem);
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+  display: grid;
+  place-items: center;
+  font-size: 2.2rem;
+  font-weight: 700;
+}
+.taleText {
+  margin: 0;
+  font-size: 1.2rem;
+  line-height: 2;
+  white-space: pre-line;
+}
+.taleRefrain {
+  display: block;
+  font-weight: 700;
+  color: var(--accent);
+}
+.taleWord {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  vertical-align: middle;
+  line-height: 1.2;
+  padding: 0.1rem 0.45rem;
+  margin-inline: 0.1rem;
+  border-radius: 0.5rem;
+  background: color-mix(in srgb, var(--accent) 14%, transparent);
+  border: 0;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+.taleWordTarget {
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+.taleWordTranslit {
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+}
+
+/* The lesson bar on top of the study reader. */
+.readerBar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  padding: 0.6rem 0.9rem;
+  margin: 0 auto 1rem;
+  max-inline-size: 60rem;
+  border-radius: var(--radius, 1rem);
+  border: 1px solid var(--line, #ddd);
+  background: color-mix(in srgb, var(--accent, #6b4cd6) 7%, transparent);
+}
+.readerBarWords {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+}

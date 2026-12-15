@@ -1,0 +1,34 @@
+/** Type for ./flow.module.css. See ./lesson.module.css.d.ts for why this file exists. */
+declare const styles: {
+  readonly path: string;
+  readonly step: string;
+  readonly badge: string;
+  readonly stepTop: string;
+  readonly stepName: string;
+  readonly stepState: string;
+  readonly stepLede: string;
+  readonly stepActions: string;
+  readonly storyCard: string;
+  readonly storyImage: string;
+  readonly storyTitle: string;
+  readonly storyMeta: string;
+  readonly chips: string;
+  readonly chip: string;
+  readonly extras: string;
+  readonly allDone: string;
+  readonly books: string;
+  readonly book: string;
+  readonly bookImage: string;
+  readonly tale: string;
+  readonly talePage: string;
+  readonly taleArt: string;
+  readonly taleWordArt: string;
+  readonly taleText: string;
+  readonly taleRefrain: string;
+  readonly taleWord: string;
+  readonly taleWordTarget: string;
+  readonly taleWordTranslit: string;
+  readonly readerBar: string;
+  readonly readerBarWords: string;
+};
+export default styles;

@@ -10,6 +10,16 @@ import { StudyReader } from "@learn/components/reader/StudyReader";
 import { isLanguageCode } from "@learn/lib/lang";
 import { isStudyLanguage, studyPages } from "./study";
 import { listStudyBooks } from "@learn/lib/data/study-books";
+import { bookEvidence } from "@learn/lib/lessons/story";
+import { stepAfter, type FlowStep } from "@learn/components/lesson/flow";
+import LessonReadBar from "@learn/components/lesson/LessonReadBar";
+import MarkStep from "@learn/components/lesson/MarkStep";
+import { isWordGroupId } from "@learn/components/lesson/types";
+import type { Lesson } from "@learn/components/lesson/types";
+import { markLessonStep } from "../../lesson/actions";
+import { loadFlow } from "../../lesson/flow";
+import { loadLesson } from "../../lesson/load";
+import type { ReactNode } from "react";
 
 /**
  * The reading view: one book, one learner.
@@ -56,7 +66,11 @@ export default async function ReadPage({ params, searchParams }: ReadPageProps) 
 
   const learner = await getCurrentLearner();
 
-  const { page } = await searchParams;
+  const { page, lesson: lessonParam, step: stepParam } = await searchParams;
+  const fromLesson =
+    learner && typeof lessonParam === "string" && isWordGroupId(lessonParam)
+      ? await lessonContext(lessonParam, book.slug, stepParam === "reading" ? "reading" : "story")
+      : undefined;
   const startAt = typeof page === "string" ? Number.parseInt(page, 10) - 1 : 0;
   const initialPage = Number.isFinite(startAt) ? startAt : 0;
 
@@ -67,7 +81,9 @@ export default async function ReadPage({ params, searchParams }: ReadPageProps) 
     const ui = isLanguageCode(learner.uiLanguage) ? learner.uiLanguage : "he";
     const listed = await listStudyBooks(learner.learning).catch(() => []);
     const targetTitle = listed.find((b) => b.slug === book.slug)?.targetTitle;
-    return (
+    return withLesson(
+      fromLesson,
+      book.id,
       <StudyReader
         book={book}
         targetTitle={targetTitle}
@@ -75,7 +91,8 @@ export default async function ReadPage({ params, searchParams }: ReadPageProps) 
         learning={learner.learning}
         ui={ui}
         initialPage={initialPage}
-      />
+        lessonForms={fromLesson?.forms}
+      />,
     );
   }
 
@@ -88,13 +105,74 @@ export default async function ReadPage({ params, searchParams }: ReadPageProps) 
     known = knownBookWords(book, knownLemmas(states));
   }
 
-  return (
+  return withLesson(
+    fromLesson,
+    book.id,
     <Reader
       book={book}
       nikudLevel={learner?.nikudLevel ?? DEFAULT_NIKUD_LEVEL}
       helpLanguage={learner?.helpLanguage ?? DEFAULT_HELP_LANGUAGE}
       knownWords={known}
       initialPage={initialPage}
-    />
+    />,
+  );
+}
+
+/**
+ * A book opened from a lesson (`?lesson=<slug>&step=story|reading`): the
+ * lesson's words that this book uses, their surface forms here so the reader
+ * can mark them, and the next step of the lesson path.
+ */
+interface FromLesson {
+  lesson: Lesson;
+  step: "story" | "reading";
+  words: string[];
+  forms: string[];
+  next?: FlowStep;
+}
+
+async function lessonContext(
+  slug: string,
+  bookSlug: string,
+  step: "story" | "reading",
+): Promise<FromLesson | undefined> {
+  const result = await loadLesson(slug);
+  if (result.kind !== "ok" || !isWordGroupId(slug)) return undefined;
+  const { lesson, record } = result;
+  const shown = new Map<string, string>();
+  for (const stage of lesson.stages) {
+    for (const word of stage.words) shown.set(word.target, word.targetMarked ?? word.target);
+  }
+  const evidence = bookEvidence(lesson.targetLanguage, slug, [...shown.keys()]).find(
+    (candidate) => candidate.slug === bookSlug,
+  );
+  const next = stepAfter(loadFlow(result.request.learnerId, lesson, record), step);
+  return {
+    lesson,
+    step,
+    words: (evidence?.words ?? []).map((word) => shown.get(word) ?? word),
+    forms: evidence ? Object.values(evidence.forms).flat() : [],
+    ...(next ? { next } : {}),
+  };
+}
+
+function withLesson(from: FromLesson | undefined, bookId: string, reader: ReactNode): ReactNode {
+  if (!from) return reader;
+  const bar = {
+    slug: from.lesson.slug,
+    number: from.lesson.number,
+    title: from.lesson.title,
+    words: from.words,
+    next: from.next,
+    targetLanguage: from.lesson.targetLanguage,
+    uiLanguage: from.lesson.uiLanguage,
+  };
+  return (
+    <>
+      <MarkStep mark={markLessonStep.bind(null, from.lesson.slug, from.step, bookId)} />
+      <LessonReadBar {...bar} />
+      {reader}
+      <LessonReadBar {...bar} compact />
+    </>
   );
 }

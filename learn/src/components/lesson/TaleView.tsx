@@ -1,0 +1,90 @@
+"use client";
+
+/**
+ * A written lesson story (src/lib/lessons/tales), page under page. Each lesson
+ * word in the text is a button: the word as the lesson spells it (pointed),
+ * its transliteration under it, and a tap says it aloud the same way the word
+ * cards do.
+ */
+import { useState } from "react";
+import { rulesFor } from "@learn/lib/lang";
+import type { LanguageCode } from "@learn/lib/lang";
+import { useWordAudio } from "@learn/components/reader/useWordAudio";
+import { speakableForm } from "./marks";
+import styles from "./flow.module.css";
+
+export interface TaleWordView {
+  target: string;
+  shown: string;
+  translit?: string;
+  meaning?: string;
+}
+
+export type TalePieceView = { text: string } | { word: string };
+
+export interface TalePageView {
+  art: string;
+  pieces: TalePieceView[];
+  refrain?: string;
+}
+
+export interface TaleViewProps {
+  pages: readonly TalePageView[];
+  words: Readonly<Record<string, TaleWordView>>;
+  targetLanguage: LanguageCode;
+  uiLanguage: LanguageCode;
+}
+
+export default function TaleView({ pages, words, targetLanguage, uiLanguage }: TaleViewProps) {
+  const target = rulesFor(targetLanguage);
+  const ui = rulesFor(uiLanguage);
+  const audio = useWordAudio({ timings: null });
+  const [order] = useState(() => Object.keys(words));
+
+  function say(word: TaleWordView): void {
+    const index = order.indexOf(word.target);
+    audio.play({ index: index < 0 ? 0 : index, plain: speakableForm(word.shown, target) });
+  }
+
+  return (
+    <div className={styles.tale} dir={ui.dir} lang={ui.code}>
+      {pages.map((page, pageIndex) => (
+        <section className={styles.talePage} key={pageIndex} aria-label={`${pageIndex + 1}`}>
+          <div className={styles.taleWordArt} aria-hidden="true">
+            {page.art}
+          </div>
+          <p className={styles.taleText}>
+            {page.pieces.map((piece, index) => {
+              if ("text" in piece) return <span key={index}>{piece.text}</span>;
+              const word = words[piece.word];
+              if (!word) {
+                return (
+                  <bdi key={index} lang={target.code}>
+                    <strong>{piece.word}</strong>
+                  </bdi>
+                );
+              }
+              const at = order.indexOf(word.target);
+              return (
+                <button
+                  key={index}
+                  type="button"
+                  className={styles.taleWord}
+                  onClick={() => say(word)}
+                  data-playing={audio.playing === at ? "" : undefined}
+                  title={word.meaning}
+                >
+                  <bdi className={styles.taleWordTarget} lang={target.code} dir={target.dir}>
+                    {word.shown}
+                  </bdi>
+                  {word.translit && <span className={styles.taleWordTranslit}>{word.translit}</span>}
+                </button>
+              );
+            })}
+            {page.refrain && <span className={styles.taleRefrain}>{page.refrain}</span>}
+          </p>
+        </section>
+      ))}
+    </div>
+  );
+}

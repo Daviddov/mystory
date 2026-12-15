@@ -48,7 +48,10 @@ import type {
 } from "@learn/components/lesson/types";
 import { isWordGroupId } from "@learn/components/lesson/types";
 
+import { storyFirst } from "./anchor";
 import { stageRecord } from "./progress";
+import { lessonStory, storyWords, type LessonStory } from "./story";
+import type { LessonStorySummary } from "@learn/components/lesson/types";
 
 export { lastStage, recordStage, stageRecord } from "./progress";
 export type { LastStage } from "./progress";
@@ -114,6 +117,38 @@ interface Built {
   number: number;
   title: string;
   words: LessonWord[];
+  /** The story the lesson opens with; its words lead the word list. */
+  story?: LessonStory;
+}
+
+/** A story as the lesson screens show it: a title, a picture, its words. */
+function storySummary(story: LessonStory | undefined): LessonStorySummary | undefined {
+  if (!story) return undefined;
+  if (story.kind === "tale") {
+    return { kind: "tale", title: story.tale.title, words: story.words };
+  }
+  const image = mediaUrl(story.book.image);
+  return {
+    kind: "book",
+    title: story.book.title,
+    bookSlug: story.book.slug,
+    bookId: story.book.bookId,
+    ...(image ? { image } : {}),
+    words: story.book.words,
+  };
+}
+
+/**
+ * The lesson's words with the story's words first, each of them marked. The
+ * order inside each half is the order the lesson already had (commonest
+ * first), so the only thing the story changes is which words come first.
+ */
+function storyOrdered(words: LessonWord[], story: LessonStory | undefined): LessonWord[] {
+  const inStory = new Set(storyWords(story));
+  if (inStory.size === 0) return words;
+  return storyFirst(words, inStory).map((word) =>
+    inStory.has(word.target) ? { ...word, inStory: true as const } : word,
+  );
 }
 
 /** Every theme that has something to teach, in teaching order. */
@@ -141,11 +176,18 @@ function buildAll(request: LessonContentRequest): Built[] {
     if (!words || words.length === 0) return;
     const group = groupIdOf(theme.id);
     if (!group) return;
+    const story = lessonStory(
+      language,
+      help,
+      theme.id,
+      words.map((word) => word.target),
+    );
     out.push({
       theme: theme.id,
       number: index + 1,
       title: labels.group[group],
-      words,
+      words: storyOrdered(words, story),
+      ...(story ? { story } : {}),
     });
   });
   // The lesson NUMBER is the theme's place in the course and does not move
@@ -164,6 +206,7 @@ function toLesson(built: Built, request: LessonContentRequest): Lesson {
     uiLanguage: request.uiLanguage,
     nikudLevel: request.nikudLevel,
     stages: planStages([{ group, words: built.words }]),
+    ...(built.story ? { story: storySummary(built.story) } : {}),
   };
 }
 
@@ -179,6 +222,7 @@ export const LESSON_SOURCE = {
         // The listing carries the lemmas so the index can count what the
         // learner knows without loading all nineteen lessons' words.
         lemmas: built.words.map((word) => word.lemma),
+        ...(built.story ? { storyTitle: storySummary(built.story)?.title } : {}),
       })),
     );
   },

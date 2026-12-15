@@ -36,6 +36,7 @@
 import type { StoryPage } from "@learn/lib/stories/types";
 import { LESSON_ROOT, lessonHref, modeHref } from "./routes";
 import { bookHref } from "./stories";
+import type { FlowStep } from "./flow";
 import type { Lesson, LessonModeId } from "./types";
 
 /** The lesson after this one in the course, as a menu row knows it. */
@@ -59,10 +60,18 @@ export interface NextFacts {
    * this file never spells one.
    */
   gameHref?: string;
+  /**
+   * The next step of the lesson path after this mode (./flow). When present
+   * it is THE next step: a lesson is a path, not five equal modes.
+   */
+  flowNext?: FlowStep;
+  /** Every step of the lesson path is done. Overrides `unfinished` when set. */
+  lessonDone?: boolean;
 }
 
 export type LessonNext =
   | { kind: "mode"; href: string; mode: LessonModeId }
+  | { kind: "step"; href: string; step: FlowStep }
   | { kind: "lesson"; href: string; lesson: NextLesson }
   | { kind: "book"; href: string; book: StoryPage }
   | { kind: "game"; href: string }
@@ -81,7 +90,9 @@ export function nextSteps(lesson: Lesson, mode: LessonModeId, facts: NextFacts):
   const steps: LessonNext[] = [];
 
   const another = facts.unfinished.find((candidate) => candidate !== mode);
-  if (another) {
+  if (facts.flowNext) {
+    steps.push({ kind: "step", step: facts.flowNext, href: facts.flowNext.href });
+  } else if (another) {
     steps.push({ kind: "mode", mode: another, href: modeHref(lesson.slug, another) });
   } else if (lessonIsDone(facts) && facts.nextLesson) {
     steps.push({
@@ -99,6 +110,6 @@ export function nextSteps(lesson: Lesson, mode: LessonModeId, facts: NextFacts):
 }
 
 /** Every one of the five modes complete, by the lesson's own counters. */
-export function lessonIsDone(facts: Pick<NextFacts, "unfinished">): boolean {
-  return facts.unfinished.length === 0;
+export function lessonIsDone(facts: Pick<NextFacts, "unfinished" | "lessonDone">): boolean {
+  return facts.lessonDone ?? facts.unfinished.length === 0;
 }

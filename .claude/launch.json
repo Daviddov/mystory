@@ -35,6 +35,21 @@
       "port": 3011
     },
     {
+      "name": "mystory-learn",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "C:/Users/Admin/Documents/projects/mystory-learn",
+        "run",
+        "dev",
+        "--",
+        "C:/Users/Admin/Documents/projects/mystory-learn",
+        "-p",
+        "3020"
+      ],
+      "port": 3020
+    },
+    {
       "name": "portfolio",
       "runtimeExecutable": "python",
       "runtimeArgs": [

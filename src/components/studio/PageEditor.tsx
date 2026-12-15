@@ -4,6 +4,7 @@ import {
   ArrowDown,
   ArrowUp,
   Copy,
+  Crop,
   ImagePlus,
   Paintbrush,
   Sparkles,
@@ -16,7 +17,8 @@ import { useRef, useState, type DragEvent } from "react";
 import { useLocale } from "@/components/i18n/LocaleProvider";
 import { MockNotice } from "@/components/MockNotice";
 import { Button, Card, Field, Input, Spinner, Textarea } from "@/components/ui";
-import { PAGE_EDITOR_MESSAGES } from "@/lib/i18n/studio-panels";
+import { CROP_MESSAGES, PAGE_EDITOR_MESSAGES } from "@/lib/i18n/studio-panels";
+import type { CropBox } from "@/lib/studio/client";
 import { cn } from "@/lib/cn";
 import { countWords } from "@/lib/hebrew";
 import { mediaUrl } from "@/lib/media/url";
@@ -31,6 +33,7 @@ import {
 import { getAgeGroup } from "@/lib/taxonomy";
 import type { AgeGroup, BookLanguage } from "@/lib/types";
 import { AudioRecorder } from "./AudioRecorder";
+import { CropDialog } from "./CropDialog";
 import type { EditorPage } from "./types";
 
 /** Vocalization marks for manual correction (most phone and laptop keyboards make them hard to type). */
@@ -72,6 +75,8 @@ export interface PageEditorProps {
   hasHero: boolean;
   /** Draws the page from the hero, the story and the page; `note` is optional art direction. */
   onIllustrate: (note: string) => void;
+  /** Keeps only part of the stored picture (stored as a new file). */
+  onCrop: (box: CropBox) => Promise<void>;
 }
 
 /** Everything about one page: picture, text, vocalized text and narration. */
@@ -92,6 +97,7 @@ export function PageEditor({
   onAutoNarrate,
   hasHero,
   onIllustrate,
+  onCrop,
 }: PageEditorProps) {
   const locale = useLocale();
   const t = PAGE_EDITOR_MESSAGES[locale];
@@ -103,6 +109,8 @@ export function PageEditor({
   const [showNikud, setShowNikud] = useState(false);
   const [audioBusy, setAudioBusy] = useState(false);
   const [illustrationNote, setIllustrationNote] = useState("");
+  const [cropOpen, setCropOpen] = useState(false);
+  const cropText = CROP_MESSAGES[locale];
 
   const image = page.preview ?? mediaUrl(page.image, version);
   const audio = mediaUrl(page.audio, version);
@@ -213,6 +221,12 @@ export function PageEditor({
               <Upload aria-hidden="true" className="size-4" />
               {image ? t.replacePicture : t.choosePicture}
             </Button>
+            {page.image && !page.uploading ? (
+              <Button variant="outline" size="sm" onClick={() => setCropOpen(true)}>
+                <Crop aria-hidden="true" className="size-4" />
+                {cropText.crop}
+              </Button>
+            ) : null}
             {image && !page.uploading ? (
               <Button
                 variant="ghost"
@@ -234,6 +248,15 @@ export function PageEditor({
               }}
             />
           </div>
+          {page.image && cropOpen ? (
+            <CropDialog
+              open={cropOpen}
+              src={mediaUrl(page.image, version)}
+              onClose={() => setCropOpen(false)}
+              onCrop={onCrop}
+              initialAspect={null}
+            />
+          ) : null}
           <div className="flex flex-col gap-2 rounded-md bg-surface-2 p-3">
             <Field
               label={t.illustrateLabel}

@@ -568,3 +568,32 @@ export const LANGUAGES_PANEL_MESSAGES = defineMessages(
     credit: (name) => `Translation: ${name}`,
   },
 );
+
+export const CROP_MESSAGES = defineMessages(
+  {
+    crop: "חיתוך",
+    title: "חיתוך התמונה",
+    description: "גררו את המסגרת או את הפינות שלה, או ציירו מסגרת חדשה על התמונה. רק מה שבתוך המסגרת יישאר.",
+    shape: "צורה",
+    free: "חופשי",
+    whole: "כל התמונה",
+    cancel: "ביטול",
+    save: "חיתוך ושמירה",
+    failed: "החיתוך נכשל",
+    size: (w: number, h: number) => `${w}×${h} פיקסלים`,
+    frame: "מסגרת החיתוך",
+  },
+  {
+    crop: "Crop",
+    title: "Crop the picture",
+    description: "Drag the frame or its corners, or draw a new frame on the picture. Only what is inside the frame is kept.",
+    shape: "Shape",
+    free: "Free",
+    whole: "Whole picture",
+    cancel: "Cancel",
+    save: "Crop and save",
+    failed: "Cropping failed",
+    size: (w, h) => `${w}×${h} pixels`,
+    frame: "Crop frame",
+  },
+);

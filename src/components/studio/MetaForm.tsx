@@ -1,11 +1,12 @@
 "use client";
 
-import { Plus, Trash2, Upload, X } from "lucide-react";
+import { Crop, Plus, Trash2, Upload, X } from "lucide-react";
 import { useRef, useState } from "react";
 import { useLocale } from "@/components/i18n/LocaleProvider";
 import { Button, Card, Chip, Field, Input, Select, Spinner, Textarea } from "@/components/ui";
 import { taxonomyText } from "@/lib/i18n/messages";
-import { META_FORM_MESSAGES } from "@/lib/i18n/studio-panels";
+import { CROP_MESSAGES, META_FORM_MESSAGES } from "@/lib/i18n/studio-panels";
+import type { CropBox } from "@/lib/studio/client";
 import { mediaUrl } from "@/lib/media/url";
 import {
   IMAGE_ACCEPT,
@@ -18,6 +19,7 @@ import {
 } from "@/lib/studio/shared";
 import { AGE_GROUP_INFO, CATEGORIES, STARTER_TAGS, THEMES } from "@/lib/taxonomy";
 import type { AgeGroup, BookCredits } from "@/lib/types";
+import { CropDialog } from "./CropDialog";
 import type { EditorMeta } from "./types";
 
 export interface MetaFormProps {
@@ -25,6 +27,8 @@ export interface MetaFormProps {
   onChange: (patch: Partial<EditorMeta>) => void;
   /** Uploads a cover picture; resolves when it is stored. */
   onCoverFile: (file: File) => Promise<void>;
+  /** Keeps only part of the cover picture (stored as a new file). */
+  onCoverCrop: (box: CropBox) => Promise<void>;
   /** Media path of the first page picture, offered as a cover. */
   firstPageImage?: string;
   /** Cache-busting version for media URLs. */
@@ -50,11 +54,12 @@ function toggle(list: string[], value: string, max: number): string[] {
 }
 
 /** Book details: everything a reader sees on the book page and uses to find the book. */
-export function MetaForm({ meta, onChange, onCoverFile, firstPageImage, version }: MetaFormProps) {
+export function MetaForm({ meta, onChange, onCoverFile, onCoverCrop, firstPageImage, version }: MetaFormProps) {
   const locale = useLocale();
   const t = META_FORM_MESSAGES[locale];
   const coverInput = useRef<HTMLInputElement>(null);
   const [coverBusy, setCoverBusy] = useState(false);
+  const [cropOpen, setCropOpen] = useState(false);
   const [tagDraft, setTagDraft] = useState("");
   const cover = mediaUrl(meta.coverImage, version);
   const titleMissing = meta.title.trim().length === 0;
@@ -371,6 +376,21 @@ export function MetaForm({ meta, onChange, onCoverFile, firstPageImage, version 
           <Upload aria-hidden="true" className="size-4" />
           {cover ? t.replaceCover : t.uploadCover}
         </Button>
+        {cover && !coverBusy ? (
+          <Button variant="outline" size="sm" onClick={() => setCropOpen(true)}>
+            <Crop aria-hidden="true" className="size-4" />
+            {CROP_MESSAGES[locale].crop}
+          </Button>
+        ) : null}
+        {cover && cropOpen ? (
+          <CropDialog
+            open={cropOpen}
+            src={cover}
+            onClose={() => setCropOpen(false)}
+            onCrop={onCoverCrop}
+            initialAspect={3 / 4}
+          />
+        ) : null}
         {firstPageImage && firstPageImage !== meta.coverImage ? (
           <Button variant="ghost" size="sm" onClick={() => onChange({ coverImage: firstPageImage })}>
             {t.useFirstPage}

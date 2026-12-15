@@ -38,6 +38,8 @@ import {
   suggestBookDetails,
   translateBookToHebrew,
   uploadMedia,
+  cropMedia,
+  type CropBox,
   writeStoryPages,
 } from "@/lib/studio/client";
 import {
@@ -1039,6 +1041,20 @@ export function StudioEditor({ book, canPublish, costs }: StudioEditorProps) {
     }
   };
 
+  /** Crop errors are shown inside the crop dialog, so they are thrown on. */
+  const cropCover = async (box: CropBox) => {
+    if (!metaRef.current.coverImage) return;
+    const upload = await cropMedia(bookId, "cover", metaRef.current.coverImage, box);
+    updateMeta({ coverImage: upload.path });
+  };
+
+  const cropPageImage = async (key: string, box: CropBox) => {
+    const page = pagesRef.current.find((candidate) => candidate.key === key);
+    if (!page?.image) return;
+    const upload = await cropMedia(bookId, "image", page.image, box);
+    updatePage(key, { image: upload.path, preview: undefined, uploadError: undefined });
+  };
+
   const uploadCover = async (file: File) => {
     try {
       const upload = await uploadMedia(bookId, "cover", await shrinkImage(file), file.name);
@@ -1319,6 +1335,7 @@ export function StudioEditor({ book, canPublish, costs }: StudioEditorProps) {
                   onAutoNarrate={() => narratePage(selected.key)}
                   hasHero={hasHero}
                   onIllustrate={(note) => illustrateOne(selected.key, note)}
+                  onCrop={(box) => cropPageImage(selected.key, box)}
                 />
               ) : null}
             </div>
@@ -1361,6 +1378,7 @@ export function StudioEditor({ book, canPublish, costs }: StudioEditorProps) {
               meta={meta}
               onChange={updateMeta}
               onCoverFile={uploadCover}
+              onCoverCrop={cropCover}
               firstPageImage={firstPageImage}
               version={info.updatedAt}
             />

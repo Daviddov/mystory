@@ -144,6 +144,19 @@ export async function uploadMedia(id: string, kind: UploadKind, file: Blob, file
   return request<UploadResult>(`${bookUrl(id)}/media`, { method: "POST", body: form });
 }
 
+/** The part of a picture to keep, as fractions (0..1) of its width and height. */
+export interface CropBox {
+  x: number;
+  y: number;
+  width: number;
+  height: number;
+}
+
+/** Stores the part `box` of a stored picture as a new file; the original is kept. */
+export async function cropMedia(id: string, kind: "image" | "cover", path: string, box: CropBox): Promise<UploadResult> {
+  return request<UploadResult>(`${bookUrl(id)}/crop`, json("POST", { kind, path, box }));
+}
+
 export async function setBookStatus(id: string, status: BookWithPages["status"]): Promise<BookWithPages> {
   return (await request<{ book: BookWithPages }>(`${bookUrl(id)}/status`, json("POST", { status }))).book;
 }

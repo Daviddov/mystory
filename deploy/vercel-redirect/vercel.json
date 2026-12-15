@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "",
+  "installCommand": "",
+  "outputDirectory": ".",
+  "redirects": [
+    { "source": "/:path*", "destination": "https://my1story.top/:path*", "statusCode": 301 }
+  ]
+}

@@ -66,7 +66,7 @@ export default async function PrivacyPage() {
             שומר מי פתח את הספר.
           </li>
           <li>
-            <strong>סטטיסטיקת ביקורים:</strong> אנחנו משתמשים ב-Vercel Web Analytics כדי לספור ביקורים בדפים. הכלי אינו
+            <strong>סטטיסטיקת ביקורים:</strong> אנחנו משתמשים ב-Cloudflare Web Analytics כדי לספור ביקורים בדפים. הכלי אינו
             משתמש בעוגיות ואינו מזהה מבקרים בין אתרים או בין ימים.
           </li>
           <li>
@@ -170,10 +170,16 @@ export default async function PrivacyPage() {
         <p>כדי להפעיל את האתר אנחנו נעזרים בספקים חיצוניים, שמקבלים רק את המידע הדרוש לפעולתם:</p>
         <ul>
           <li>
-            <strong>אירוח:</strong> Vercel, שמריצה את שרתי האתר ומספקת את סטטיסטיקת הביקורים.
+            <strong>אירוח:</strong> Google Cloud, שמריצה את שרתי האתר.
           </li>
           <li>
-            <strong>מסד נתונים, התחברות ואחסון קבצים:</strong> Supabase. שם נשמרים פרטי החשבון, הספרים והקבצים שלהם.
+            <strong>רשת ואבטחה:</strong> Cloudflare, שדרכה עוברת הגישה לאתר, ושמספקת את סטטיסטיקת הביקורים.
+          </li>
+          <li>
+            <strong>מסד נתונים והתחברות:</strong> Supabase. שם נשמרים פרטי החשבון והספרים.
+          </li>
+          <li>
+            <strong>אחסון קבצים:</strong> Cloudflare R2. שם נשמרים האיורים, ההקראות והסרטונים של הספרים.
           </li>
           <li>
             <strong>התחברות:</strong> Google, כשאתם בוחרים להתחבר עם חשבון Google.

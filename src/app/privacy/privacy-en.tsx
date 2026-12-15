@@ -54,7 +54,7 @@ export function PrivacyPageEn({ updated, email }: { updated: string; email: stri
             counter does not record who opened it.
           </li>
           <li>
-            <strong>Visit statistics:</strong> we use Vercel Web Analytics to count page visits. It uses no cookies and
+            <strong>Visit statistics:</strong> we use Cloudflare Web Analytics to count page visits. It uses no cookies and
             does not recognize visitors across sites or days.
           </li>
           <li>
@@ -159,11 +159,18 @@ export function PrivacyPageEn({ updated, email }: { updated: string; email: stri
         <p>To run the site we use outside providers, who receive only the information they need:</p>
         <ul>
           <li>
-            <strong>Hosting:</strong> Vercel, which runs the site&apos;s servers and provides the visit statistics.
+            <strong>Hosting:</strong> Google Cloud, which runs the site&apos;s servers.
           </li>
           <li>
-            <strong>Database, sign-in and file storage:</strong> Supabase, where account details, books and their files
-            are kept.
+            <strong>Network and security:</strong> Cloudflare, through which the site is reached, and which provides the
+            visit statistics.
+          </li>
+          <li>
+            <strong>Database and sign-in:</strong> Supabase, where account details and books are kept.
+          </li>
+          <li>
+            <strong>File storage:</strong> Cloudflare R2, where the books&apos; illustrations, narration and videos are
+            kept.
           </li>
           <li>
             <strong>Sign-in:</strong> Google, when you choose to sign in with a Google account.

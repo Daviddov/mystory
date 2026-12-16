@@ -30,6 +30,7 @@
  *
  * SERVER ONLY — src/lib/meaning reads its artifacts off disk.
  */
+import { translitOf } from "@learn/lib/translit/of";
 import "server-only";
 import type { LanguageCode } from "@learn/lib/lang";
 import { mediaUrl } from "@learn/lib/media/url";
@@ -96,7 +97,10 @@ function toLessonWord(
   };
   if (entry.marked) word.targetMarked = entry.marked;
   if (meaning) word.meaning = meaning.text;
-  if (entry.translit) word.translit = entry.translit;
+  // Arabic: from the meaning table (src/lib/translit). English: how an
+  // Israeli reader says the word (src/lib/translit/english-hebrew.json).
+  const translit = entry.translit ?? translitOf(entry.word, language);
+  if (translit) word.translit = translit;
   if (src) {
     word.picture = {
       src,

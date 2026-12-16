@@ -1,0 +1,26 @@
+.line {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+.button {
+  flex: none;
+  inline-size: 2.1rem;
+  block-size: 2.1rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  font-size: 1rem;
+  line-height: 1;
+  border: 1px solid var(--accent);
+  border-radius: 50%;
+  background: var(--paper);
+  cursor: pointer;
+}
+.button:hover {
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+}
+.playing {
+  background: color-mix(in srgb, var(--accent) 18%, transparent);
+}

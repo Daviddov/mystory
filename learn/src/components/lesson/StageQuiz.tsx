@@ -55,6 +55,8 @@ import { rulesFor, scriptOf } from "@learn/lib/lang";
 import type { LanguageCode } from "@learn/lib/lang";
 import learnStyles from "@learn/components/learn/learn.module.css";
 import AudioButton from "./AudioButton";
+import SayAloud from "@learn/components/learn/SayAloud";
+import Translit from "@learn/components/learn/Translit";
 import { labelsFor } from "./labels";
 import { wordDisplay } from "./marks";
 import { meaningLabel } from "./MeaningSide";
@@ -311,13 +313,16 @@ export default function StageQuiz({
         {/* THE QUESTION LEADS. The small grey line says what to do; the thing
             being asked about is the biggest element on the screen, and a
             picture beside it supports it rather than outranking it. */}
-        <p className={styles.quizPrompt}>{prompt}</p>
+        <p className={styles.quizPrompt}>
+          <SayAloud text={prompt} language={ui.code} />
+        </p>
 
         {isTest ? (
           <>
             <p className={styles.quizAsk} dir={target.dir} lang={target.code}>
               {wordDisplay(question.word, target, showMarks)}
             </p>
+            <Translit text={question.word.target} language={target.code} known={question.word.translit} block />
             <div className={styles.teachAudio}>
               <AudioButton
                 word={question.word}
@@ -356,7 +361,10 @@ export default function StageQuiz({
                   {isTest ? (
                     <QuizMeaning word={option} />
                   ) : (
-                    wordDisplay(option, target, showMarks)
+                    <>
+                      {wordDisplay(option, target, showMarks)}
+                      <Translit text={option.target} language={target.code} known={option.translit} block />
+                    </>
                   )}
                 </button>
               </li>

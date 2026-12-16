@@ -42,6 +42,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { rulesFor } from "@learn/lib/lang";
 import {
+  ALPHABET_STAGES,
   FAMILY_BY_ID,
   NOTE_LANGUAGE,
   SCRIPT_LANGUAGE,
@@ -57,6 +58,7 @@ import lessonStyles from "@learn/components/lesson/lesson.module.css";
 import { labelsFor } from "@learn/components/lesson/labels";
 import LetterCard from "../LetterCard";
 import StageCheck from "../StageCheck";
+import { AlphabetStageNav } from "../AlphabetProgressView";
 import { alphabetLabelsFor } from "../labels";
 import { ALPHABET_ROOT, alphabetStageHref } from "../routes";
 import styles from "../alphabet.module.css";
@@ -107,6 +109,11 @@ export default async function AlphabetStagePage({
             </li>
           </ul>
         </nav>
+        <AlphabetStageNav
+          stages={ALPHABET_STAGES.map(({ id, number, letters }) => ({ id, number, letters }))}
+          currentId={stage.id}
+          uiLanguage={code}
+        />
         <span className={lessonStyles.lessonNumber}>
           {labels.stageOf(stage.number, STAGE_COUNT)}
         </span>
@@ -161,6 +168,7 @@ export default async function AlphabetStagePage({
           {own.checkLede}
         </p>
         <StageCheck
+          stageId={stage.id}
           questions={questions}
           uiLanguage={code}
           afterSlot={<AfterStage stage={stage} uiLanguage={code} />}
@@ -186,6 +194,12 @@ function AfterStage({
   const labels = labelsFor(uiLanguage);
   const own = alphabetLabelsFor(uiLanguage);
   const next = stage.number < STAGE_COUNT ? String(stage.number + 1) : undefined;
+  const previous = stage.number > 1 ? String(stage.number - 1) : undefined;
+  const back = previous && (
+    <Link className={learnStyles.link} href={alphabetStageHref(previous)}>
+      {own.previousStage}
+    </Link>
+  );
 
   return (
     <div className={lessonStyles.actions}>
@@ -197,6 +211,7 @@ function AfterStage({
           <Link className={learnStyles.link} href={ALPHABET_ROOT}>
             {own.backToAlphabet}
           </Link>
+          {back}
         </>
       ) : (
         <>
@@ -206,6 +221,7 @@ function AfterStage({
           <Link className={learnStyles.link} href="/learn/lesson">
             {labels.lessons}
           </Link>
+          {back}
         </>
       )}
     </div>

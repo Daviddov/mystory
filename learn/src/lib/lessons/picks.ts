@@ -20,8 +20,11 @@ export interface StoryPick {
 
 export const STORY_PICKS: Partial<Record<LanguageCode, Partial<Record<ThemeId, StoryPick>>>> = {
   ar: {
-    // Lesson 1 opens with "מילה ועוד מילה" on the score alone; greetings get
-    // the other greetings book rather than the same one twice in four lessons.
+    pronouns: {
+      tale: true,
+      why: "Lesson 1 needs a very short, simple first story: the written one uses all five words in seven two-line pages, where \"מילה ועוד מילה\" is long and uses three.",
+    },
+    // Greetings get the other greetings book rather than "מילה ועוד מילה".
     social: {
       book: "hmph-hmvplah-shl-mshh-aryh",
       why: "A greetings story through and through (מרחבא, שוכראן, صباح الخير), short pages; lesson 1 already opens with מילה ועוד מילה.",
@@ -42,6 +45,10 @@ export const STORY_PICKS: Partial<Record<LanguageCode, Partial<Record<ThemeId, S
     },
   },
   en: {
+    pronouns: {
+      tale: true,
+      why: "Lesson 1 needs a very short, simple first story: the written one uses all eleven words in six short pages.",
+    },
     social: {
       tale: true,
       why: "The best library match uses three of seven words over nineteen pages; the written story uses all seven.",

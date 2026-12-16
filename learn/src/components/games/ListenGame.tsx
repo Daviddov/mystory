@@ -22,6 +22,8 @@
  * options are in the language the learner reads the app in; both travel on the
  * item, and each side carries its own `dir` and `lang` from the registry.
  */
+import SayAloud from "@learn/components/learn/SayAloud";
+import Translit from "@learn/components/learn/Translit";
 import { useRef, useState } from "react";
 import { rulesFor } from "@learn/lib/lang";
 import type { LanguageCode } from "@learn/lib/lang";
@@ -96,6 +98,10 @@ export default function ListenGame({
         {labels.sentenceOf(index + 1, items.length)}
       </p>
 
+      <p className={learn.sectionLede}>
+        <SayAloud text={labels.howTo.listen} language={uiLanguage} />
+      </p>
+
       <div className={learn.reviewCard}>
         {item.audio ? (
           <>
@@ -123,6 +129,9 @@ export default function ListenGame({
           <p className={learn.sentence} lang={item.lang} dir={rulesFor(item.lang).dir}>
             {item.sentence}
           </p>
+        )}
+        {(shown || answered || !item.audio) && (
+          <Translit text={item.sentence} language={item.lang} block />
         )}
 
         <ul className={styles.optionList}>

@@ -21,13 +21,13 @@
  * sometimes an Arabic one. Passing letters to it would have meant inventing a
  * meaning for each and a play button that cannot play.
  *
- * NOTHING IS SAVED, AND THAT IS NOT AN OVERSIGHT. The only store for progress
- * in this product is `learner_words`, which is keyed by a `Lemma` — a word.
+ * NOTHING GOES TO `learner_words`, AND THAT IS NOT AN OVERSIGHT. That store
+ * is keyed by a `Lemma` — a word.
  * A letter is not a word and has no lemma, so there is no honest row to write:
  * recording ب as a known "word" would raise the learner's measured coverage of
- * every book in the library on the strength of a dot. So the check reports to
- * the learner and to nobody else, there is no counter outside this screen, and
- * no `FinishStage` is taken as a prop. See the report.
+ * every book in the library on the strength of a dot. Finishing the check
+ * only marks the stage done in the alphabet's own device record
+ * (`./progress.ts`), which the index uses for "continue where you stopped".
  *
  * A HIT STILL WAITS FOR A TAP, unlike the practice quiz, which advances itself
  * because "there is nothing to read on a hit". Here there is: the verdict is
@@ -35,7 +35,7 @@
  * the first time they have seen either. So both outcomes stop, and the screen
  * has no timer in it at all.
  */
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import type { ReactNode } from "react";
 import { rulesFor } from "@learn/lib/lang";
 import type { LanguageCode } from "@learn/lib/lang";
@@ -45,16 +45,20 @@ import { labelsFor } from "@learn/components/lesson/labels";
 import learnStyles from "@learn/components/learn/learn.module.css";
 import lessonStyles from "@learn/components/lesson/lesson.module.css";
 import { alphabetLabelsFor } from "./labels";
+import { markStageDone } from "./progress";
+import SayAloud from "@learn/components/learn/SayAloud";
 import styles from "./alphabet.module.css";
 
 export interface StageCheckProps {
+  /** Marked done in the device's alphabet progress when the check ends. */
+  stageId: string;
   questions: readonly CheckQuestion[];
   uiLanguage: LanguageCode;
   /** Where the learner goes afterwards. Rendered as links by the caller. */
   afterSlot?: ReactNode;
 }
 
-export default function StageCheck({ questions, uiLanguage, afterSlot }: StageCheckProps) {
+export default function StageCheck({ stageId, questions, uiLanguage, afterSlot }: StageCheckProps) {
   const ui = rulesFor(uiLanguage);
   const labels = labelsFor(uiLanguage);
   const own = alphabetLabelsFor(uiLanguage);
@@ -64,6 +68,10 @@ export default function StageCheck({ questions, uiLanguage, afterSlot }: StageCh
   const [right, setRight] = useState(0);
   const [asked, setAsked] = useState(0);
   const [done, setDone] = useState(false);
+
+  useEffect(() => {
+    if (done) markStageDone(stageId);
+  }, [done, stageId]);
 
   if (questions.length === 0) {
     // Cannot happen with the shipped stages — every one of them has letters
@@ -106,7 +114,9 @@ export default function StageCheck({ questions, uiLanguage, afterSlot }: StageCh
       </p>
 
       <div className={lessonStyles.quizCard}>
-        <p className={lessonStyles.quizPrompt}>{promptOf(question, uiLanguage)}</p>
+        <p className={lessonStyles.quizPrompt}>
+          <SayAloud text={promptOf(question, uiLanguage)} language={uiLanguage} />
+        </p>
 
         {/* A which-dots question asks about a pattern and shows nothing: its
             options ARE the thing being looked at. */}

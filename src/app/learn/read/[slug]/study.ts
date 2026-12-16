@@ -11,6 +11,7 @@ import type { LanguageCode } from "@learn/lib/lang";
 import { meaningOf, wordMeaning } from "@learn/lib/meaning";
 import { CONSONANT_BY_CHAR, transliterateWord } from "@learn/lib/translit";
 import { FINAL_FORMS, GERESH } from "@learn/lib/translit/convention";
+import { translitOf } from "@learn/lib/translit/of";
 import type { Book, Page, PageText } from "@learn/lib/types";
 import { alignSentence } from "./align";
 import { wordGlosses } from "@learn/lib/word-gloss";
@@ -98,6 +99,12 @@ function helpFor(
         out.approximate = true;
       }
     }
+  }
+
+  if (language === "en") {
+    // How an Israeli reader says it; only the lesson words have one so far.
+    const english = translitOf(plain, "en");
+    if (english) out.translit = english;
   }
 
   if (help !== language) {

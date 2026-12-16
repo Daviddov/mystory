@@ -30,6 +30,8 @@
  *
  * A round keeps its own count and nothing else: no streak, no points, no goal.
  */
+import SayAloud from "@learn/components/learn/SayAloud";
+import Translit from "@learn/components/learn/Translit";
 import { useState } from "react";
 import { rulesFor, scriptOf } from "@learn/lib/lang";
 import type { LanguageCode } from "@learn/lib/lang";
@@ -91,7 +93,10 @@ export default function PictureMatch({ rounds, uiLanguage }: PictureMatchProps) 
             >
               {round.item.text}
             </p>
-            <p className={learn.sectionLede}>{labels.whichPicture}</p>
+            <Translit text={round.item.text} language={round.item.lang} block />
+            <p className={learn.sectionLede}>
+              <SayAloud text={labels.whichPicture} language={uiLanguage} />
+            </p>
             <ul className={styles.pictureGrid}>
               {round.item.options.map((option) => (
                 <li key={option.id}>
@@ -117,7 +122,9 @@ export default function PictureMatch({ rounds, uiLanguage }: PictureMatchProps) 
                 lang={scriptOf(round.item.picture.imageAlt)}
               />
             </div>
-            <p className={learn.sectionLede}>{labels.whichSentence}</p>
+            <p className={learn.sectionLede}>
+              <SayAloud text={labels.whichSentence} language={uiLanguage} />
+            </p>
             <ul className={styles.optionList}>
               {round.item.choices.map((choice) => {
                 const chosen = picked === choice.text;
@@ -139,6 +146,7 @@ export default function PictureMatch({ rounds, uiLanguage }: PictureMatchProps) 
                       onClick={() => answer(choice.text, choice.correct)}
                     >
                       {choice.text}
+                      <Translit text={choice.text} language={round.item.lang} block />
                       {answered && choice.correct && (
                         <span className={styles.optionMark}>{labels.theRightSentence}</span>
                       )}

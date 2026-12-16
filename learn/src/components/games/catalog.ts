@@ -17,6 +17,7 @@ import { gameLabelsFor } from "./labels";
 import type { GameEntry, GameId, GameStatus } from "./types";
 
 export const GAME_HREF: Readonly<Record<GameId, string>> = {
+  hear: "/learn/games/hear",
   pictures: "/learn/games/pictures",
   cloze: "/learn/games/cloze",
   race: "/learn/games/race",
@@ -25,7 +26,7 @@ export const GAME_HREF: Readonly<Record<GameId, string>> = {
 };
 
 /** The order the cards are shown in: what works best, first. */
-export const GAME_ORDER: readonly GameId[] = ["pictures", "cloze", "race", "listen", "words"];
+export const GAME_ORDER: readonly GameId[] = ["hear", "pictures", "cloze", "race", "listen", "words"];
 
 export function gameEntry(id: GameId, status: GameStatus, uiLanguage: LanguageCode): GameEntry {
   const labels = gameLabelsFor(uiLanguage);

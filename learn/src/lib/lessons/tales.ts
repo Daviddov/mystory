@@ -369,6 +369,110 @@ export const TALES: readonly Tale[] = [
       },
     ],
   },
+  {
+    id: "ar-pronouns-ana-wenahnu",
+    language: "ar",
+    ui: "he",
+    theme: "pronouns",
+    title: "אני, זה ואנחנו",
+    refrain: REFRAIN,
+    pictures: true,
+    narrated: true,
+    pages: [
+      {
+        art: "👦👋",
+        text:
+          "יוסף שם יד על הלב ואומר: \"[[أنا]] יוסף!\"\n" +
+          "[[أنا]] – זה אני.",
+      },
+      {
+        art: "👧👋",
+        text:
+          "גילי שמה יד על הלב ואומרת: \"[[أنا]] גילי!\"\n" +
+          "אני גילי, ואתה יוסף.",
+      },
+      {
+        art: "👦⚽",
+        text:
+          "יוסף מרים כדור: \"[[هذا]] כדור!\"\n" +
+          "[[هذا]] – זה.",
+      },
+      {
+        art: "👧👟",
+        text:
+          "גילי קושרת את השרוכים לבד.\n" +
+          "\"[[نفسها]]!\" אומר יוסף. היא עשתה את זה בעצמה.",
+      },
+      {
+        art: "👦🧥",
+        text:
+          "יוסף סוגר את המעיל לבד: \"[[نفسي]]!\"\n" +
+          "[[نفسي]] – אני בעצמי.",
+      },
+      {
+        art: "👧🤝👦",
+        text:
+          "גילי ויוסף, יד ביד: \"[[نحن]] חברים!\"\n" +
+          "[[نحن]] – אנחנו.",
+      },
+      {
+        art: "⭐",
+        text:
+          "[[أنا]] – אני. [[هذا]] – זה. [[نحن]] – אנחנו.\n" +
+          "[[نفسي]] – אני בעצמי. [[نفسها]] – היא בעצמה.",
+        refrain: true,
+      },
+    ],
+  },
+  {
+    id: "en-pronouns-gili-sam-my-your",
+    language: "en",
+    ui: "he",
+    theme: "pronouns",
+    title: "שלי, שלך, שלנו",
+    refrain: REFRAIN,
+    pictures: true,
+    narrated: true,
+    pages: [
+      {
+        art: "👦🐶",
+        text:
+          "סאם מחבק את הכלב: \"[[my]] dog!\"\n" +
+          "[[my]] – שלי. הכלב שלי.",
+      },
+      {
+        art: "👧👦",
+        text:
+          "סאם מצביע על גילי: \"[[she]] is Gili.\" – [[she]] זה היא.\n" +
+          "גילי מצביעה על סאם: \"[[he]] is Sam.\" – [[he]] זה הוא.",
+      },
+      {
+        art: "👧🧢👦",
+        text:
+          "גילי נותנת לסאם כובע: \"[[your]] hat!\"\n" +
+          "[[your]] – שלך. הכובע שלך.",
+      },
+      {
+        art: "🎀⚽",
+        text:
+          "הסרט של גילי – \"[[her]] ribbon\". [[her]] – שלה.\n" +
+          "הכדור של סאם – \"[[his]] ball\". [[his]] – שלו.",
+      },
+      {
+        art: "👫🪁",
+        text:
+          "דן ונועה באים עם עפיפון. \"[[they]] are Dan and Noa.\" – [[they]] זה הם.\n" +
+          "\"[[their]] kite!\" – העפיפון שלהם. \"Let's play with [[them]]!\" – איתם.",
+      },
+      {
+        art: "👧👦👫🌳",
+        text:
+          "כולם ביחד בגן: \"[[we]] are friends!\" – [[we]] זה אנחנו.\n" +
+          "\"[[our]] park!\" – [[our]] זה שלנו. הגן שלנו.",
+        refrain: true,
+      },
+    ],
+  },
 ];
 
 /** The written story for a lesson, in the learner's language, if there is one. */

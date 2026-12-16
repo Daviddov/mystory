@@ -47,6 +47,9 @@ import type { Lesson, LessonModeId, LessonStage } from "@learn/components/lesson
 import { loadLesson } from "../../../load";
 import { loadNextFacts } from "../../../next";
 import { finishStage } from "./actions";
+import HearPick from "@learn/components/games/HearPick";
+import { buildHearItems, pictureWords } from "@learn/components/games/hear";
+import { readsYet } from "@learn/lib/reading-mode.server";
 
 /**
  * The stage's own name, or nothing when it would only repeat the lesson's.
@@ -96,6 +99,17 @@ export default async function LessonStagePage({
   const atEnd = lesson.stages[lesson.stages.length - 1]?.id === stage.id;
   const facts = atEnd ? await loadNextFacts(lesson, result.request, record, mode) : undefined;
   const after = <AfterStage lesson={lesson} stage={stage} mode={mode} facts={facts} />;
+
+  // A learner who cannot read yet practises by ear: hear a word of the stage,
+  // tap its picture. Wrong pictures may come from the rest of the lesson.
+  // Only when the stage has at least two pictured words to ask.
+  const hearItems =
+    mode === "practice" && !(await readsYet()) && pictureWords(stage.words).length >= 2
+      ? buildHearItems(stage.words, `${stage.id}:${Date.now()}`, {
+          pool: lesson.stages.flatMap((other) => other.words),
+          max: stage.words.length,
+        })
+      : [];
 
   return (
     <div>
@@ -161,7 +175,18 @@ export default async function LessonStagePage({
         </section>
       )}
 
-      {(mode === "practice" || mode === "test") && (
+      {hearItems.length > 0 && (
+        <HearPick
+          items={hearItems}
+          targetLanguage={lesson.targetLanguage}
+          uiLanguage={lesson.uiLanguage}
+          stageId={stage.id}
+          onFinish={finishStage.bind(null, slug)}
+          afterSlot={after}
+        />
+      )}
+
+      {(mode === "test" || (mode === "practice" && hearItems.length === 0)) && (
         <StageQuiz
           stage={stage}
           mode={mode}

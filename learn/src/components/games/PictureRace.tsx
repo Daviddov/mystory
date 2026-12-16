@@ -20,6 +20,8 @@
  * shown as right: the correct picture is flashed as correct for a moment
  * before the next item.
  */
+import SayAloud from "@learn/components/learn/SayAloud";
+import Translit from "@learn/components/learn/Translit";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { rulesFor } from "@learn/lib/lang";
 import type { LanguageCode } from "@learn/lib/lang";
@@ -150,10 +152,15 @@ export default function PictureRace({
         <span>{labels.raceRightSoFar(right)}</span>
       </p>
 
+      <p className={learn.sectionLede}>
+        <SayAloud text={labels.howTo.race} language={uiLanguage} />
+      </p>
+
       <div className={learn.reviewCard}>
         <p className={learn.sentence} lang={item.lang} dir={rulesFor(item.lang).dir}>
           {item.text}
         </p>
+        <Translit text={item.text} language={item.lang} block />
         <ul className={styles.pictureGrid}>
           {item.options.map((option) => (
             <li key={option.id}>

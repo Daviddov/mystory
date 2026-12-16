@@ -85,7 +85,20 @@ function WordsIcon({ className }: { className?: string }): ReactElement {
   );
 }
 
+/** An ear and a picture frame: hear the word, pick the picture. */
+function HearIcon({ className }: { className?: string }): ReactElement {
+  return (
+    <svg {...COMMON} className={className}>
+      <path d="M4 10a5 5 0 0 1 10 0c0 3-3 3.5-3 6.5a2.5 2.5 0 0 1-4.5 1.2" />
+      <path d="M6.5 10a2.5 2.5 0 0 1 5 0" />
+      <rect x="14" y="11" width="8" height="8" rx="1.5" />
+      <path d="M14 17l2.5-2.5 2 2 1.5-1.5 2 2" />
+    </svg>
+  );
+}
+
 const ICONS: Record<GameId, (props: { className?: string }) => ReactElement> = {
+  hear: HearIcon,
   cloze: ClozeIcon,
   pictures: PicturesIcon,
   race: RaceIcon,

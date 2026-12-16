@@ -22,6 +22,12 @@ import { gameLabelsFor } from "@learn/components/games/labels";
 import { rulesFor } from "@learn/lib/lang";
 import learn from "@learn/components/learn/learn.module.css";
 import { uiLanguage } from "@learn/lib/ui-language";
+import Link from "next/link";
+import { NO_READING_GAMES } from "@learn/components/games/types";
+import { readingLabelsFor } from "@learn/lib/reading-mode";
+import { readsYet } from "@learn/lib/reading-mode.server";
+import { hearStatus } from "./hear-status";
+import { loadHearRound } from "./hear";
 import { loadGamesLearner } from "./learner";
 import { loadSection } from "./section";
 
@@ -38,11 +44,18 @@ export default async function GamesPage() {
   const context = await loadGamesLearner();
   if (!context) return redirect("/learn/learn/language");
 
-  const section = await loadSection(context.learner, context.states);
+  const [section, hearItems, reads] = await Promise.all([
+    loadSection(context.learner, context.states),
+    loadHearRound(context.learner, context.states),
+    readsYet(),
+  ]);
   const ui = context.ui;
   const labels = gameLabelsFor(ui);
   const rules = rulesFor(ui);
-  const entries = gameEntries(section.statuses, ui);
+  const reading = readingLabelsFor(ui);
+  const all = gameEntries({ ...section.statuses, hear: hearStatus(hearItems.length, ui) }, ui);
+  // A learner who cannot read yet sees only the games made of pictures and sound.
+  const entries = reads ? all : all.filter((entry) => NO_READING_GAMES.includes(entry.id));
   const live = entries.filter((entry) => entry.status.live).length;
 
   return (
@@ -51,6 +64,14 @@ export default async function GamesPage() {
         <h1 className={learn.h1}>{labels.sectionTitle}</h1>
         <p className={learn.lede}>{live > 0 ? labels.sectionLede : labels.sectionLedeNone}</p>
         <p className={learn.note}>{labels.sectionNote}</p>
+        {!reads && (
+          <p className={learn.note}>
+            {reading.gamesFiltered}{" "}
+            <Link className={learn.link} href="/learn/learn/language">
+              {reading.change}
+            </Link>
+          </p>
+        )}
       </header>
 
       <GameList entries={entries} uiLanguage={ui} />

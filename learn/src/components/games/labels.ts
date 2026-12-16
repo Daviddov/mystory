@@ -48,6 +48,8 @@ export interface GameLabels {
 
   name: Readonly<Record<GameId, string>>;
   line: Readonly<Record<GameId, string>>;
+  /** The instruction on each game's question line, also said aloud. */
+  howTo: Readonly<Record<GameId, string>>;
   /** The three languages, as this interface language writes them. */
   language: Readonly<Record<LanguageCode, string>>;
 
@@ -164,13 +166,23 @@ const HE: GameLabels = {
   toReview: "לחזרה על מילים",
 
   name: {
+    hear: "שמעו ובחרו ציור",
     pictures: "ציור או משפט",
     cloze: "השלימו את המשפט",
     race: "שלושים שניות",
     listen: "שמעו ובחרו תרגום",
     words: "מילה ומשמעות",
   },
+  howTo: {
+    hear: "הקשיבו למילה ולחצו על הציור שלה",
+    pictures: "קראו את המשפט ובחרו את הציור המתאים",
+    cloze: "איזו מילה חסרה במשפט? בחרו אותה",
+    race: "בחרו מהר את הציור שמתאים למשפט",
+    listen: "הקשיבו למשפט ובחרו מה הוא אומר",
+    words: "לחצו על מילה ואז על המשמעות שלה",
+  },
   line: {
+    hear: "שומעים מילה ולוחצים על הציור שלה. לא צריך לקרוא — מתאים גם למי שעוד לא קורא.",
     pictures: "משפט מהספר וארבעה ציורים — איזה ציור מתאים למשפט? ולהיפך.",
     cloze: "משפט מסיפור — מספר שקראתם, או מהסיפורים של השיעור שלכם — מילה אחת חסרה, ארבע אפשרויות.",
     race: "משפט, ארבעה ציורים, והשעון רץ. סבב אחד של חצי דקה.",
@@ -303,13 +315,23 @@ const AR: GameLabels = {
   toReview: "إلى مراجعة الكلمات",
 
   name: {
+    hear: "اسمع واختر الصورة",
     pictures: "صورة أم جملة",
     cloze: "أكمل الجملة",
     race: "ثلاثون ثانية",
     listen: "استمع واختر الترجمة",
     words: "كلمة ومعنى",
   },
+  howTo: {
+    hear: "استمع إلى الكلمة واضغط على صورتها",
+    pictures: "اقرأ الجملة واختر الصورة المناسبة",
+    cloze: "أيّ كلمة تنقص الجملة؟ اخترها",
+    race: "اختر بسرعة الصورة التي تناسب الجملة",
+    listen: "استمع إلى الجملة واختر ما تقوله",
+    words: "اضغط على كلمة ثمّ على معناها",
+  },
   line: {
+    hear: "تسمع كلمة وتضغط على صورتها. لا حاجة إلى القراءة — مناسب لمن لا يقرأ بعد.",
     pictures: "جملة من الكتاب وأربع صور — أيّ صورة تناسب الجملة؟ وبالعكس.",
     cloze: "جملة من قصّة — من كتاب قرأته أو من قصص درسك — كلمة واحدة ناقصة، أربعة خيارات.",
     race: "جملة وأربع صور والساعة تجري. جولة واحدة من نصف دقيقة.",
@@ -439,13 +461,23 @@ const EN: GameLabels = {
   toReview: "Review words",
 
   name: {
+    hear: "Hear and pick the picture",
     pictures: "Picture or sentence",
     cloze: "Finish the sentence",
     race: "Thirty seconds",
     listen: "Listen and choose the meaning",
     words: "Word and meaning",
   },
+  howTo: {
+    hear: "Listen to the word and tap its picture",
+    pictures: "Read the sentence and pick the picture that fits",
+    cloze: "Which word is missing? Pick it",
+    race: "Quickly pick the picture that fits the sentence",
+    listen: "Listen to the sentence and pick what it says",
+    words: "Tap a word, then its meaning",
+  },
   line: {
+    hear: "Hear a word and tap its picture. No reading needed — for learners who cannot read yet too.",
     pictures: "A sentence from the book and four pictures — which picture fits? And the other way round.",
     cloze: "A sentence from a story — a book you have read, or your lesson's stories — one word missing, four options.",
     race: "A sentence, four pictures, and the clock running. One half-minute round.",

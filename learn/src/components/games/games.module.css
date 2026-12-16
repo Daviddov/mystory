@@ -281,3 +281,44 @@
   font-size: 0.85rem;
   color: var(--g-ink-soft);
 }
+
+/* --- hear and pick the picture ------------------------------------------ */
+.hearCard {
+  display: grid;
+  gap: 0.9rem;
+  justify-items: center;
+}
+.hearSpeaker {
+  inline-size: 5.5rem;
+  block-size: 5.5rem;
+  border-radius: 50%;
+  border: 3px solid var(--accent);
+  background: color-mix(in srgb, var(--accent) 10%, var(--paper));
+  font-size: 2.6rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.hearSpeaker:hover {
+  background: color-mix(in srgb, var(--accent) 20%, var(--paper));
+}
+.hearWord {
+  display: grid;
+  justify-items: center;
+  margin: 0;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+.hearMeaning {
+  font-size: 1rem;
+  font-weight: 400;
+  color: var(--ink-soft);
+}
+.hearDone {
+  font-size: 2.2rem;
+  margin: 0;
+}
+
+.hearCard .pictureGrid {
+  justify-self: stretch;
+  grid-template-columns: repeat(2, 1fr);
+}

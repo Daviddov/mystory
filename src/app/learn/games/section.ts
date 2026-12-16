@@ -46,6 +46,8 @@ import { starterCloze, starterLessons } from "./starter";
  */
 export const MIN_MATCH_PAIRS = 3;
 
+export type SectionGameId = Exclude<GameId, "hear">;
+
 export interface Section {
   material: GameMaterial;
   clozeItems: ClozeItem[];
@@ -77,7 +79,8 @@ export interface Section {
   clozeLesson?: string;
   /** Set when the word board was filled from lessons' words: their titles. */
   wordsLessons?: string[];
-  statuses: Record<GameId, GameStatus>;
+  /** Every game but the hearing one, which is built apart (./hear). */
+  statuses: Record<SectionGameId, GameStatus>;
 }
 
 export async function loadSection(
@@ -174,7 +177,7 @@ function liveWith(note: string | undefined): GameStatus {
  * next) can act on — and it names it in the language being learned where that
  * is the thing that is missing.
  */
-export function statusesFor(section: Omit<Section, "statuses">): Record<GameId, GameStatus> {
+export function statusesFor(section: Omit<Section, "statuses">): Record<SectionGameId, GameStatus> {
   const { material } = section;
   const labels = gameLabelsFor(material.help);
   const learningName = labels.language[material.learning];

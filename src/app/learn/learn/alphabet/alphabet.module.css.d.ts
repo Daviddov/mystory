@@ -34,5 +34,14 @@ declare const styles: {
   readonly metaRow: string;
   readonly metaValue: string;
   readonly optionGlyph: string;
+  readonly progressLine: string;
+  readonly resetLink: string;
+  readonly resumeStage: string;
+  readonly stageDone: string;
+  readonly stageHere: string;
+  readonly stageNav: string;
+  readonly stageNavDone: string;
+  readonly stageNavHere: string;
+  readonly stageNavItem: string;
 };
 export default styles;

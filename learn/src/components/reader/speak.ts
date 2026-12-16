@@ -20,7 +20,9 @@ const clips = new Map<string, Clip | null>();
 let current: HTMLAudioElement | null = null;
 let stopTimer: ReturnType<typeof setTimeout> | null = null;
 
-const VOICE_LANG: Record<"ar" | "en", string> = { ar: "ar", en: "en-US" };
+export type SpeechLanguage = "ar" | "en" | "he";
+
+const VOICE_LANG: Record<SpeechLanguage, string> = { ar: "ar", en: "en-US", he: "he-IL" };
 
 export function stopSpeaking(): void {
   if (stopTimer) clearTimeout(stopTimer);
@@ -85,7 +87,7 @@ export class NoVoiceError extends Error {
 }
 
 /** The voice list loads asynchronously in Chrome; wait for it briefly. */
-async function voiceFor(language: "ar" | "en"): Promise<SpeechSynthesisVoice | undefined> {
+async function voiceFor(language: SpeechLanguage): Promise<SpeechSynthesisVoice | undefined> {
   const find = () => window.speechSynthesis.getVoices().find((v) => v.lang.toLowerCase().startsWith(language));
   if (window.speechSynthesis.getVoices().length === 0) {
     await new Promise<void>((resolve) => {
@@ -97,7 +99,7 @@ async function voiceFor(language: "ar" | "en"): Promise<SpeechSynthesisVoice | u
   return find();
 }
 
-async function speakWithDevice(text: string, language: "ar" | "en", rate: number): Promise<void> {
+async function speakWithDevice(text: string, language: SpeechLanguage, rate: number): Promise<void> {
   if (!canUseDeviceVoice()) throw new NoVoiceError();
   // Without a voice for the language the browser reads Arabic letters with an
   // English voice, or says nothing at all; better to say so.
@@ -120,7 +122,7 @@ const MAX_CHUNK = 600;
 /** Set after the server says it has no speech, so later taps skip it. */
 let serverSpeechDown = false;
 
-function speakUrl(text: string, language: "ar" | "en"): string {
+function speakUrl(text: string, language: SpeechLanguage): string {
   return `${SPEAK_ENDPOINT}?lang=${language}&text=${encodeURIComponent(text)}`;
 }
 
@@ -142,7 +144,7 @@ function chunks(text: string): string[] {
   return out;
 }
 
-async function speakWithServer(text: string, language: "ar" | "en"): Promise<void> {
+async function speakWithServer(text: string, language: SpeechLanguage): Promise<void> {
   if (serverSpeechDown) throw new Error("server speech unavailable");
   const parts = chunks(text);
   for (let i = 0; i < parts.length; i += 1) {
@@ -163,7 +165,7 @@ async function speakWithServer(text: string, language: "ar" | "en"): Promise<voi
 }
 
 /** One word: a recorded clip, else the server's voice, else the device voice. */
-export async function speakWord(plain: string, language: "ar" | "en"): Promise<void> {
+export async function speakWord(plain: string, language: SpeechLanguage): Promise<void> {
   stopSpeaking();
   const clip = await clipFor(plain);
   if (clip) {
@@ -184,7 +186,7 @@ export async function speakWord(plain: string, language: "ar" | "en"): Promise<v
 }
 
 /** A page or a sentence: its narration, else the server's voice, else the device's. */
-export async function speakPage(text: string, language: "ar" | "en", audio?: string): Promise<void> {
+export async function speakPage(text: string, language: SpeechLanguage, audio?: string): Promise<void> {
   stopSpeaking();
   if (audio) {
     try {
@@ -201,4 +203,19 @@ export async function speakPage(text: string, language: "ar" | "en", audio?: str
     // Fall through.
   }
   await speakWithDevice(text, language, 0.85);
+}
+
+/**
+ * An instruction in the learner's own language ("which picture fits?"), for a
+ * learner who cannot read it: the server's voice, else the device's.
+ */
+export async function speakInstruction(text: string, language: SpeechLanguage): Promise<void> {
+  stopSpeaking();
+  try {
+    await speakWithServer(text, language);
+    return;
+  } catch {
+    // Fall through.
+  }
+  await speakWithDevice(text, language, 0.95);
 }

@@ -33,6 +33,7 @@ import { rulesFor } from "@learn/lib/lang";
 import type { LanguageCode } from "@learn/lib/lang";
 import styles from "@learn/components/learn/learn.module.css";
 import { labelsFor } from "@learn/components/lesson/labels";
+import { readingLabelsFor, setReadsYet } from "@learn/lib/reading-mode";
 
 /** One offerable pairing, as the server measured it. */
 export interface PairOption {
@@ -52,6 +53,8 @@ export interface LanguagePickerProps {
    * buttons cannot disagree about which language the screen is speaking.
    */
   fallbackUi: LanguageCode;
+  /** False when this device chose "cannot read yet". */
+  currentReads?: boolean;
   /** Server action. Redirects on success, so it does not return. */
   /** Saves, and returns where to go next. See actions.ts for why it does not redirect. */
   onSave: (choice: { uiLanguage: LanguageCode; learning: LanguageCode }) => Promise<string>;
@@ -62,8 +65,10 @@ export default function LanguagePicker({
   currentUi,
   currentLearning,
   fallbackUi,
+  currentReads = true,
   onSave,
 }: LanguagePickerProps) {
+  const [reads, setReads] = useState(currentReads);
   const uiOptions = useMemo(() => {
     const seen = new Set<LanguageCode>();
     const out: LanguageCode[] = [];
@@ -111,6 +116,7 @@ export default function LanguagePicker({
 
   function save(): void {
     if (!ui || !chosen) return;
+    setReadsYet(reads);
     setFailed(false);
     startSaving(async () => {
       try {
@@ -183,6 +189,34 @@ export default function LanguagePicker({
               </li>
             );
           })}
+        </ul>
+      </fieldset>
+
+      <fieldset className={styles.fieldset}>
+        <legend className={styles.legend}>{readingLabelsFor(ui ?? fallbackUi).question}</legend>
+        <p className={styles.note}>{readingLabelsFor(ui ?? fallbackUi).note}</p>
+        <ul className={styles.choiceGrid}>
+          {[true, false].map((value) => (
+            <li key={String(value)}>
+              <label className={reads === value ? styles.choiceSelected : styles.choice}>
+                <input
+                  className={styles.checkbox}
+                  type="radio"
+                  name="reads-yet"
+                  checked={reads === value}
+                  onChange={() => {
+                    setReads(value);
+                    setReadsYet(value);
+                  }}
+                  disabled={saving}
+                />
+                <span>
+                  {value ? "📖 " : "🖼️🔊 "}
+                  {value ? readingLabelsFor(ui ?? fallbackUi).reads : readingLabelsFor(ui ?? fallbackUi).notYet}
+                </span>
+              </label>
+            </li>
+          ))}
         </ul>
       </fieldset>
 

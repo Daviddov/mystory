@@ -21,6 +21,8 @@
  * Scheduling is not its job. It hands the answered items to `onFinished`, and
  * the server action applies `review()` to the words it can identify exactly.
  */
+import SayAloud from "@learn/components/learn/SayAloud";
+import Translit from "@learn/components/learn/Translit";
 import { useState, useTransition } from "react";
 import { rulesFor } from "@learn/lib/lang";
 import type { LanguageCode } from "@learn/lib/lang";
@@ -109,6 +111,10 @@ export default function ClozeGame({ items, uiLanguage, onFinished }: ClozeGamePr
         {labels.sentenceOf(index + 1, items.length)}
       </p>
 
+      <p className={learn.sectionLede}>
+        <SayAloud text={labels.howTo.cloze} language={uiLanguage} />
+      </p>
+
       <div className={learn.reviewCard}>
         <p className={learn.sentence} lang={item.lang} dir={dir}>
           {before}
@@ -122,6 +128,9 @@ export default function ClozeGame({ items, uiLanguage, onFinished }: ClozeGamePr
           )}
           {after}
         </p>
+        {answered && (
+          <Translit text={`${before}${item.answer}${after}`} language={item.lang} block />
+        )}
 
         <p className={learn.source}>
           {labels.source(item.source.bookTitle, item.source.pageIndex + 1)}
@@ -148,6 +157,7 @@ export default function ClozeGame({ items, uiLanguage, onFinished }: ClozeGamePr
                   onClick={() => choose(choice.text)}
                 >
                   {choice.text}
+                  <Translit text={choice.text} language={item.lang} block />
                   {answered && choice.correct && (
                     <span className={styles.optionMark}>{labels.clozeRightWord}</span>
                   )}

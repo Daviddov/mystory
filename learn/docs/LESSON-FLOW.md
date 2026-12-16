@@ -66,7 +66,7 @@ Re-run the table: `npx tsx --conditions=react-server learn/scripts/audit-lessons
 
 | # | lesson | words / stages | opening story | story words | reading books |
 |---|---|---|---|---|---|
-| 1 | אני ואתה | 5 / 1 | book "מילה ועוד מילה" [mila-veod-mila] | 3: هذا أنا نفسها | 6 |
+| 1 | אני ואתה | 5 / 1 | tale "אני, זה ואנחנו" (picked) | 5: أنا هذا نفسها نفسي نحن | 6 |
 | 2 | פעלים | 33 / 5 | book "מכלוף וזכוכית המגדלת" [makhluf-venisim-zchuchit-hamagdelet] | 14: قالت قال هناك بدأ سألت سأل ضحك نظر رأى ضحكت وجد عاد يسأل وقف | 6 |
 | 3 | שאלות | 5 / 1 | book "מכלוף והגביר שלא ישן" [makhluf-venisim-hagvir-shelo-yashen] | 4: ماذا كيف أين كم | 6 |
 | 4 | נימוסים | 5 / 1 | book "אהלן ומרחבא, משה אריה בא!" [hmph-hmvplah-shl-mshh-aryh] (picked) | 3: صباح مرحبا شكرا | 6 |
@@ -90,7 +90,7 @@ Re-run the table: `npx tsx --conditions=react-server learn/scripts/audit-lessons
 
 | # | lesson | words / stages | opening story | story words | reading books |
 |---|---|---|---|---|---|
-| 1 | אני ואתה | 11 / 2 | book "שתי יונים לבנות" [shty-yvnym-lbnvt] | 9: he she they her my we them your our | 6 |
+| 1 | אני ואתה | 11 / 2 | tale "שלי, שלך, שלנו" (picked) | 11: my she he your her his they their them we our | 6 |
 | 2 | פעלים | 37 / 5 | book "האוצר שאף אחד לא רצה" [havtzr-shaf-achd-la-rtzh] | 15: was said there like were asked see want know sat thought saw eat answered felt | 6 |
 | 3 | שאלות | 5 / 1 | book "חכמי חלם והתנור והמכתב" [chachmei-chelm-hatanur-vehamichtav] | 4: what who how why | 6 |
 | 4 | נימוסים | 7 / 1 | tale "גילי וסאם מלונדון" | 7: hello yes please thank oh sorry bye | 6 |
@@ -117,7 +117,10 @@ Re-run the table: `npx tsx --conditions=react-server learn/scripts/audit-lessons
   originals in `scripts/sources/ai-specs/learn-tales/`, served from
   `public/learn/tales/<tale-id>/`). Narration (AI Studio TTS, voice Fola,
   `learn/scripts/narrate-tales.ts`): all five stories are narrated (the snow
-  story's pages 2-6 on 2026-12-16). Left: publishing them as library books if they should
+  story's pages 2-6 on 2026-12-16). The two short lesson-1 stories
+  (ar-pronouns-ana-wenahnu, en-pronouns-gili-sam-my-your) were added on
+  2026-12-16: drawn in two ChatGPT grids (`grids-pronouns.json`) and narrated the
+  same way, so seven written stories in all. Left: publishing them as library books if they should
   appear in the library.
 - Written stories exist for the Hebrew interface only.
 - Split "מילים נפוצות" into several lessons; grow the 4-5-word Arabic lessons

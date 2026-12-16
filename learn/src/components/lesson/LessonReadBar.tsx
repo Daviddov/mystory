@@ -3,6 +3,7 @@
  * the lesson words to look for in this book, the way back, and the next step
  * of the path. The reader itself marks the same words in the text.
  */
+import Translit from "@learn/components/learn/Translit";
 import Link from "next/link";
 import { rulesFor } from "@learn/lib/lang";
 import type { LanguageCode } from "@learn/lib/lang";
@@ -55,6 +56,7 @@ export default function LessonReadBar({
                 {words.map((word) => (
                   <li className={styles.chip} key={word}>
                     {word}
+                    <Translit text={word} language={targetLanguage} />
                   </li>
                 ))}
               </ul>

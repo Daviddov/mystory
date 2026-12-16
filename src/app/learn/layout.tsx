@@ -15,7 +15,7 @@ import { uiLanguage } from "@learn/lib/ui-language";
 import "./learn.css";
 
 export const metadata: Metadata = {
-  title: { default: "לומדים לקרוא", template: "%s | לומדים לקרוא" },
+  title: { default: "לומדים שפה", template: "%s | לומדים שפה" },
   description: "שיעורים, משחקים וקריאה מדורגת, לפי המילים שאתם כבר מכירים.",
   // Per-learner screens: nothing here for search engines.
   robots: { index: false, follow: false },

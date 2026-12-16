@@ -51,6 +51,7 @@ import { LESSON_ROOT } from "@learn/components/lesson/routes";
 import { uiLanguage } from "@learn/lib/ui-language";
 import { saveLanguages } from "./actions";
 import LanguagePicker from "./LanguagePicker";
+import { readsYet } from "@learn/lib/reading-mode.server";
 import type { PairOption } from "./LanguagePicker";
 
 export async function generateMetadata() {
@@ -97,6 +98,7 @@ export default async function LanguagePage() {
         currentUi={currentUi}
         currentLearning={currentLearning}
         fallbackUi={ui}
+        currentReads={await readsYet()}
         onSave={saveLanguages}
       />
 

@@ -44,7 +44,7 @@ const HE: NavLabels = {
   siteName: "הסיפור שלי",
   products: "בחירת אזור",
   library: "ספרייה",
-  learning: "לומדים לקרוא",
+  learning: "לומדים שפה",
 };
 
 const AR: NavLabels = {
@@ -58,7 +58,7 @@ const AR: NavLabels = {
   siteName: "قصتي",
   products: "اختيار القسم",
   library: "المكتبة",
-  learning: "نتعلّم القراءة",
+  learning: "نتعلّم لغة",
 };
 
 const EN: NavLabels = {
@@ -72,7 +72,7 @@ const EN: NavLabels = {
   siteName: "My Story",
   products: "Choose a section",
   library: "Library",
-  learning: "Learn to read",
+  learning: "Learn a language",
 };
 
 export const NAV_LABELS: Readonly<Record<LanguageCode, NavLabels>> = { he: HE, ar: AR, en: EN };

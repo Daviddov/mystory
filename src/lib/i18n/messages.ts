@@ -30,7 +30,7 @@ const he = {
     switchLanguageShort: "EN",
     products: "בחירת אזור",
     library: "ספרייה",
-    learning: "לומדים לקרוא",
+    learning: "לומדים שפה",
   },
   nav: {
     books: "כל הספרים",
@@ -216,7 +216,7 @@ const en: Messages = {
     switchLanguageShort: "עב",
     products: "Choose a section",
     library: "Library",
-    learning: "Learn to read",
+    learning: "Learn a language",
   },
   nav: {
     books: "All books",

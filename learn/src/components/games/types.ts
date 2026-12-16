@@ -26,7 +26,38 @@ import type { Lemma } from "@learn/lib/types";
 // The games section
 // --------------------------------------------------------------------------
 
-export type GameId = "cloze" | "pictures" | "race" | "listen" | "words";
+export type GameId = "hear" | "cloze" | "pictures" | "race" | "listen" | "words";
+
+/** The games a learner who cannot read yet can play: pictures and sound only. */
+export const NO_READING_GAMES: readonly GameId[] = ["hear"];
+
+/**
+ * "שמעו ובחרו ציור": one lesson word, said aloud, and four pictures. The
+ * word and its transliteration are shown only after the answer.
+ */
+export interface HearOption {
+  id: string;
+  image: string;
+  imageAlt?: string;
+  correct: boolean;
+}
+
+export interface HearItem {
+  id: string;
+  /** For a lesson's practice step, which records the answers by lemma. */
+  lemma?: string;
+  /** The word as running text spells it: what is said. */
+  word: string;
+  /** With its reading marks, for showing after the answer. */
+  marked?: string;
+  translit?: string;
+  /** The meaning in the learner's own language, shown after the answer. */
+  meaning?: string;
+  options: HearOption[];
+}
+
+/** Items in one round of the hearing game. */
+export const HEAR_MAX_ITEMS = 8;
 
 /**
  * Why a game cannot be played yet, in the learner's own words. A card is never

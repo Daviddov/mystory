@@ -8,6 +8,11 @@
  * arrangement as src/components/learn/learn.module.css.d.ts.
  */
 declare const styles: {
+  readonly hearCard: string;
+  readonly hearDone: string;
+  readonly hearMeaning: string;
+  readonly hearSpeaker: string;
+  readonly hearWord: string;
   readonly cardIcon: string;
   readonly cardWaiting: string;
   readonly clock: string;

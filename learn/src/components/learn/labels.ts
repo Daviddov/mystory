@@ -359,7 +359,7 @@ export interface PlacementLabels {
 }
 
 const PLACEMENT_HE: PlacementLabels = {
-  metaTitle: "בדיקת מילים — לומדים לקרוא",
+  metaTitle: "בדיקת מילים — לומדים שפה",
   metaDescription: "בדיקה קצרה שמראה מאיפה כדאי להתחיל לקרוא.",
 
   title: "בדיקת מילים",

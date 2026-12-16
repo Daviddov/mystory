@@ -1,5 +1,5 @@
 /**
- * GET /api/speak?lang=ar|en&text=...  ->  audio/mpeg
+ * GET /api/speak?lang=ar|en|he&text=...  ->  audio/mpeg
  *
  * Speech for the Arabic and English the pronunciation dictionary has not
  * recorded yet: most words of the translated stories, and every whole
@@ -25,6 +25,8 @@ const MAX_CACHE = 3000;
 const VOICES = {
   ar: { languageCode: "ar-XA", name: "ar-XA-Wavenet-B" },
   en: { languageCode: "en-US", name: "en-US-Wavenet-F" },
+  // The instructions, read aloud to a learner who cannot read yet.
+  he: { languageCode: "he-IL", name: "he-IL-Wavenet-A" },
 } as const;
 
 type Lang = keyof typeof VOICES;
@@ -85,8 +87,8 @@ export async function GET(request: Request): Promise<Response> {
   const url = new URL(request.url);
   const lang = url.searchParams.get("lang");
   const text = (url.searchParams.get("text") ?? "").trim();
-  if (lang !== "ar" && lang !== "en") {
-    return NextResponse.json({ error: "lang must be ar or en" }, { status: 400 });
+  if (lang !== "ar" && lang !== "en" && lang !== "he") {
+    return NextResponse.json({ error: "lang must be ar, en or he" }, { status: 400 });
   }
   if (!text || text.length > MAX_TEXT) {
     return NextResponse.json({ error: "text must be 1-600 characters" }, { status: 400 });

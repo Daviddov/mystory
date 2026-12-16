@@ -1,0 +1,14 @@
+.inline,
+.block {
+  color: var(--accent);
+  font-size: 0.8em;
+  font-weight: 600;
+  unicode-bidi: isolate;
+}
+.inline {
+  margin-inline-start: 0.35em;
+}
+.block {
+  display: block;
+  margin-block-start: 0.15rem;
+}

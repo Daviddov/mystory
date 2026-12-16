@@ -92,6 +92,17 @@ export interface AlphabetLabels {
   backToAlphabet: string;
   nextStage: string;
   firstStage: string;
+
+  /** Saved progress. */
+  continueStage: string;
+  stagesDone: (done: number, total: number) => string;
+  stageDone: string;
+  youAreHere: string;
+  allDone: string;
+  reviewFromStart: string;
+  resetProgress: string;
+  stagesNav: string;
+  previousStage: string;
 }
 
 const HE: AlphabetLabels = {
@@ -157,6 +168,15 @@ const HE: AlphabetLabels = {
   backToAlphabet: "חזרה לאותיות",
   nextStage: "השלב הבא",
   firstStage: "להתחיל מהשלב הראשון",
+  continueStage: "להמשיך מכאן",
+  stagesDone: (done, total) => `${done.toLocaleString("he-IL")} מתוך ${total.toLocaleString("he-IL")} שלבים הושלמו`,
+  stageDone: "הושלם",
+  youAreHere: "כאן עצרת",
+  allDone: "סיימתם את כל השלבים!",
+  reviewFromStart: "לחזור על השלבים מההתחלה",
+  resetProgress: "לאפס את ההתקדמות",
+  stagesNav: "השלבים",
+  previousStage: "השלב הקודם",
 };
 
 const AR: AlphabetLabels = {
@@ -220,6 +240,15 @@ const AR: AlphabetLabels = {
   backToAlphabet: "رجوع إلى الحروف",
   nextStage: "المرحلة التالية",
   firstStage: "نبدأ من المرحلة الأولى",
+  continueStage: "نكمل من هنا",
+  stagesDone: (done, total) => `أُنجزت ${done.toLocaleString("ar")} من ${total.toLocaleString("ar")} مراحل`,
+  stageDone: "أُنجزت",
+  youAreHere: "توقّفت هنا",
+  allDone: "أنهيت كلّ المراحل!",
+  reviewFromStart: "مراجعة المراحل من البداية",
+  resetProgress: "مسح التقدّم",
+  stagesNav: "المراحل",
+  previousStage: "المرحلة السابقة",
 };
 
 const EN: AlphabetLabels = {
@@ -285,6 +314,15 @@ const EN: AlphabetLabels = {
   backToAlphabet: "Back to the letters",
   nextStage: "The next stage",
   firstStage: "Start with the first stage",
+  continueStage: "Continue from here",
+  stagesDone: (done, total) => `${done.toLocaleString("en")} of ${total.toLocaleString("en")} stages done`,
+  stageDone: "done",
+  youAreHere: "you stopped here",
+  allDone: "You finished every stage!",
+  reviewFromStart: "Go over the stages again",
+  resetProgress: "Reset progress",
+  stagesNav: "Stages",
+  previousStage: "The previous stage",
 };
 
 export const ALPHABET_LABELS: Readonly<Record<LanguageCode, AlphabetLabels>> = {

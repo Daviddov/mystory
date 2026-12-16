@@ -17,6 +17,8 @@
  * pair is refused and says so; it does not lock either card, because being
  * wrong about a pairing is not the same as being finished with the word.
  */
+import SayAloud from "@learn/components/learn/SayAloud";
+import Translit from "@learn/components/learn/Translit";
 import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { rulesFor } from "@learn/lib/lang";
@@ -112,6 +114,10 @@ export default function WordMatch({ pairs, uiLanguage, skipped = 0, onFinished, 
         {labels.wordsMatchedOf(matched.size, pairs.length)}
       </p>
 
+      <p className={learn.sectionLede}>
+        <SayAloud text={labels.howTo.words} language={uiLanguage} />
+      </p>
+
       <div className={styles.matchBoard}>
         <div>
           <h2 className={styles.matchHead}>{labels.wordsWordColumn}</h2>
@@ -134,6 +140,7 @@ export default function WordMatch({ pairs, uiLanguage, skipped = 0, onFinished, 
                   onClick={() => pickWord(pair.id)}
                 >
                   {pair.word}
+                  <Translit text={pair.word} language={pair.lang} block />
                 </button>
               </li>
             ))}

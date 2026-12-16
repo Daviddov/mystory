@@ -39,13 +39,12 @@ import {
   SCRIPT_LANGUAGE,
   STAGE_COUNT,
 } from "@learn/lib/alphabet";
-import type { AlphabetStage } from "@learn/lib/alphabet";
 import { uiLanguage } from "@learn/lib/ui-language";
 import learnStyles from "@learn/components/learn/learn.module.css";
 import lessonStyles from "@learn/components/lesson/lesson.module.css";
 import { labelsFor } from "@learn/components/lesson/labels";
 import { alphabetLabelsFor } from "./labels";
-import { alphabetStageHref } from "./routes";
+import { AlphabetResume, AlphabetStageList } from "./AlphabetProgressView";
 import styles from "./alphabet.module.css";
 
 export async function generateMetadata() {
@@ -61,7 +60,7 @@ export default async function AlphabetIndexPage() {
   const note = rulesFor(NOTE_LANGUAGE);
   const labels = labelsFor(code);
   const own = alphabetLabelsFor(code);
-  const first = ALPHABET_STAGES[0];
+  const summaries = ALPHABET_STAGES.map(({ id, number, letters }) => ({ id, number, letters }));
 
   return (
     <div dir={ui.dir} lang={ui.code}>
@@ -73,22 +72,9 @@ export default async function AlphabetIndexPage() {
         </p>
       </header>
 
-      {/* ONE primary action, as every other index in this app has. */}
-      {first && (
-        <section className={lessonStyles.resume} aria-labelledby="alphabet-start">
-          <p className={lessonStyles.resumeLead} id="alphabet-start">
-            {labels.startHere}
-          </p>
-          <p className={lessonStyles.resumeWhere} dir={script.dir} lang={script.code}>
-            {first.letters.join(" ")}
-          </p>
-          <div className={lessonStyles.resumeAction}>
-            <Link className={learnStyles.buttonPrimary} href={alphabetStageHref(first.id)}>
-              {own.firstStage}
-            </Link>
-          </div>
-        </section>
-      )}
+      {/* ONE primary action: continue where the learner stopped, from the
+          progress saved on this device (first visit: stage one). */}
+      <AlphabetResume stages={summaries} uiLanguage={code} />
 
       {/* The four facts that make the first letter make sense. Four, because a
           page of orientation is a page a learner skips. */}
@@ -114,13 +100,7 @@ export default async function AlphabetIndexPage() {
           {labels.parts}{" "}
           <span className={learnStyles.sectionCount}>({STAGE_COUNT})</span>
         </h2>
-        <ul className={lessonStyles.lessonList}>
-          {ALPHABET_STAGES.map((stage) => (
-            <li key={stage.id}>
-              <StageCard stage={stage} uiLanguage={code} />
-            </li>
-          ))}
-        </ul>
+        <AlphabetStageList stages={summaries} uiLanguage={code} />
       </section>
 
       {/* Not letters, and not taught as letters — but a learner meets them in
@@ -149,36 +129,5 @@ export default async function AlphabetIndexPage() {
       {/* Said once, where every other screen in this app has a play button. */}
       <p className={learnStyles.note}>{own.noAudio}</p>
     </div>
-  );
-}
-
-/**
- * One stage, as a card. The lesson index's own card, because a stage of the
- * alphabet is the same kind of thing as a lesson's stage: its position, what
- * it contains, and how much of it there is. What a lesson card shows and this
- * one cannot is a progress meter — nothing stores which letters a learner
- * knows, and a zero would claim they know none. See `StageCheck`.
- */
-function StageCard({
-  stage,
-  uiLanguage,
-}: {
-  stage: AlphabetStage;
-  uiLanguage: Parameters<typeof labelsFor>[0];
-}) {
-  const script = rulesFor(SCRIPT_LANGUAGE);
-  const labels = labelsFor(uiLanguage);
-  const own = alphabetLabelsFor(uiLanguage);
-
-  return (
-    <Link className={lessonStyles.lessonCard} href={alphabetStageHref(stage.id)}>
-      <span className={lessonStyles.lessonNumber}>
-        {labels.stageOf(stage.number, STAGE_COUNT)}
-      </span>
-      <span className={styles.letterStrip} dir={script.dir} lang={script.code}>
-        {stage.letters.join(" ")}
-      </span>
-      <span className={learnStyles.cardBody}>{own.stageLetters(stage.letters.length)}</span>
-    </Link>
   );
 }

@@ -20,6 +20,13 @@ declare const styles: {
   readonly book: string;
   readonly bookImage: string;
   readonly tale: string;
+  readonly taleCounter: string;
+  readonly taleDot: string;
+  readonly taleDotHere: string;
+  readonly taleDots: string;
+  readonly taleNav: string;
+  readonly taleNavButton: string;
+  readonly taleNavButtonNext: string;
   readonly talePage: string;
   readonly taleArt: string;
   readonly taleWordArt: string;

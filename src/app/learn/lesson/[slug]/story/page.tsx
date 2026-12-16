@@ -109,19 +109,20 @@ export default async function LessonStoryPage({ params }: { params: Promise<{ sl
         uiLanguage={lesson.uiLanguage}
         listenLabel={labels.taleListen}
         stopLabel={labels.taleStop}
+        endSlot={
+          <div className={flowStyles.stepActions} dir={ui.dir} lang={ui.code}>
+            <span className={learnStyles.sectionLede}>{labels.taleEnd}</span>
+            {next && (
+              <Link className={learnStyles.buttonPrimary} href={next.href}>
+                {labels.continueTo(labels.step[next.id])}
+              </Link>
+            )}
+            <Link className={learnStyles.link} href={lessonHref(lesson.slug)}>
+              {labels.backToLesson}
+            </Link>
+          </div>
+        }
       />
-
-      <div className={flowStyles.stepActions} dir={ui.dir} lang={ui.code}>
-        <span className={learnStyles.sectionLede}>{labels.taleEnd}</span>
-        {next && (
-          <Link className={learnStyles.buttonPrimary} href={next.href}>
-            {labels.continueTo(labels.step[next.id])}
-          </Link>
-        )}
-        <Link className={learnStyles.link} href={lessonHref(lesson.slug)}>
-          {labels.backToLesson}
-        </Link>
-      </div>
     </div>
   );
 }

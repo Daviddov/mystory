@@ -317,6 +317,7 @@ export const TALES: readonly Tale[] = [
     title: "גילי וסאם נוסעים לשלג",
     refrain: REFRAIN,
     pictures: true,
+    narrated: true,
     pages: [
       {
         art: "🏔️❄️🚪",

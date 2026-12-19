@@ -58,6 +58,7 @@ import { STAGE_SIZE, stages } from "@learn/lib/groups/themes";
 import type { ThemeId } from "@learn/lib/groups/types";
 import type { LanguageCode } from "@learn/lib/lang";
 
+import { isPublishedNow } from "./live";
 import { storiesFile } from "./load";
 import { restrictHits } from "./match";
 import {
@@ -125,7 +126,7 @@ function toPage(
     bookSlug: book.slug,
     bookTitle: book.title,
     status: book.status,
-    published: book.published,
+    published: isPublishedNow(book.id, book.published),
     pageIndex: page.pageIndex,
     text: page.text,
     ...(page.image ? { image: page.image } : {}),
@@ -168,7 +169,7 @@ function pagesFor(
     if (!page) continue;
     const book = file.books[page.bookId];
     if (!book) continue;
-    if (query.publishedOnly && !book.published) continue;
+    if (query.publishedOnly && !isPublishedNow(book.id, book.published)) continue;
     if (query.illustratedOnly && !page.image) continue;
 
     const words = allowed ? restrictHits(match.words, allowed) : match.words;
@@ -212,7 +213,7 @@ export function describedBookIds(language: LanguageCode): string[] {
   for (const page of Object.values(file.pages)) {
     if (!page.image || !page.imageAlt) continue;
     const book = file.books[page.bookId];
-    if (!book?.published) continue;
+    if (!book || !isPublishedNow(book.id, book.published)) continue;
     counts.set(page.bookId, (counts.get(page.bookId) ?? 0) + 1);
   }
   return [...counts.entries()].sort((a, b) => b[1] - a[1]).map(([id]) => id);
@@ -314,7 +315,7 @@ export function listLessonStories(language: LanguageCode): LessonStories[] {
       for (const match of lesson.pages) {
         const page = file.pages[match.page];
         const book = page ? file.books[page.bookId] : undefined;
-        if (page?.image && book?.published) servable += 1;
+        if (page?.image && book && isPublishedNow(book.id, book.published)) servable += 1;
       }
       return {
         theme: lesson.theme,

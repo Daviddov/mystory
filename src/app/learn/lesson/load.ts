@@ -15,7 +15,7 @@ import "server-only";
  * hide the fact from whoever reads the route next.
  */
 import { cache } from "react";
-import { getCurrentLearner, getWordStates, listLearnerBooks } from "@learn/lib/data";
+import { getCurrentLearner, getWordStates, listLearnerBooks, syncPublishedBooks } from "@learn/lib/data";
 import { lastStage, type LastStage } from "@learn/lib/lessons";
 import { KNOWN_THRESHOLD } from "@learn/lib/types";
 import type { Learner, WordState } from "@learn/lib/types";
@@ -44,7 +44,7 @@ export interface LessonLearner {
  * read of the learner's words per request.
  */
 export const lessonLearner = cache(async (): Promise<LessonLearner | null> => {
-  const learner = await getCurrentLearner();
+  const [learner] = await Promise.all([getCurrentLearner(), syncPublishedBooks()]);
   if (!learner) return null;
   const request = lessonRequestFor(learner);
   try {

@@ -11,7 +11,7 @@ export { getBook, listBooks } from "./books";
  * the whole library on every render and cannot cache its route, so it reads it
  * through this rather than through listBooks(). See ./books.ts.
  */
-export { listShelfBooks, LIBRARY_TAG, LIBRARY_TTL_SECONDS } from "./books";
+export { listShelfBooks, syncPublishedBooks, LIBRARY_TAG, LIBRARY_TTL_SECONDS } from "./books";
 export type { ShelfBook } from "./books";
 /** Which learner store this process is using. Diagnostics only. */
 export { storeMode, usingLocalStore } from "./store";

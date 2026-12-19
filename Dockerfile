@@ -34,7 +34,14 @@ ARG NEXT_PUBLIC_ENABLE_SW
 # tag) and go into the library pages prerendered by the build.
 ARG GOOGLE_SITE_VERIFICATION
 ARG BING_SITE_VERIFICATION
-ENV NEXT_PUBLIC_SITE_URL=$NEXT_PUBLIC_SITE_URL \
+# One id per build (cloudbuild.yaml passes the Cloud Build id). Next.js tags
+# every navigation with it and RELOADS a page that was loaded from an older
+# deploy, instead of letting old JavaScript talk to the new server. Without it
+# a tab left open across a deploy (iPhone Safari keeps them for days) could
+# hang on the loading screen or bounce between pages. Empty = off.
+ARG NEXT_DEPLOYMENT_ID
+ENV NEXT_DEPLOYMENT_ID=$NEXT_DEPLOYMENT_ID \
+    NEXT_PUBLIC_SITE_URL=$NEXT_PUBLIC_SITE_URL \
     NEXT_PUBLIC_SUPABASE_URL=$NEXT_PUBLIC_SUPABASE_URL \
     NEXT_PUBLIC_SUPABASE_ANON_KEY=$NEXT_PUBLIC_SUPABASE_ANON_KEY \
     NEXT_PUBLIC_PLAUSIBLE_DOMAIN=$NEXT_PUBLIC_PLAUSIBLE_DOMAIN \

@@ -34,6 +34,7 @@ import { translitOf } from "@learn/lib/translit/of";
 import "server-only";
 import type { LanguageCode } from "@learn/lib/lang";
 import { mediaUrl } from "@learn/lib/media/url";
+import { isPublishedNow } from "@learn/lib/stories/live";
 import { isTeachable, teachable, wordMeaning } from "@learn/lib/meaning";
 import type { WordMeaning } from "@learn/lib/meaning";
 import { THEMES } from "@learn/lib/groups/themes";
@@ -83,7 +84,11 @@ function toLessonWord(
   help: LanguageCode,
 ): LessonWord | undefined {
   const meaning = entry.meanings[help];
-  const picture = entry.picture;
+  // A picture from a book that has since been unpublished is refused by
+  // /media; shown, it is a broken image. Dropped when the word has a meaning
+  // to stand on without it.
+  const picture =
+    entry.picture && (!meaning || isPublishedNow(entry.picture.bookId, true)) ? entry.picture : undefined;
   // The invariant the shell relies on: a row carries a meaning, a picture, or
   // both. Never neither.
   if (!meaning && !picture) return undefined;

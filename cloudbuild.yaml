@@ -12,6 +12,7 @@ steps:
       - |
         docker build \
           --secret id=supabase_service_role_key,env=SUPABASE_SERVICE_ROLE_KEY \
+          --build-arg NEXT_DEPLOYMENT_ID=${BUILD_ID} \
           --build-arg NEXT_PUBLIC_SITE_URL=${_SITE_URL} \
           --build-arg NEXT_PUBLIC_SUPABASE_URL=${_SUPABASE_URL} \
           --build-arg NEXT_PUBLIC_SUPABASE_ANON_KEY=${_SUPABASE_ANON_KEY} \

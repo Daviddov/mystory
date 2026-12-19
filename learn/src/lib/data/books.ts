@@ -32,7 +32,8 @@ import {
   type ShelfBookRow,
 } from "./map";
 import { withSpokenOverlay } from "./spoken-overlay";
-import { fail, getSupabaseAdmin, selectAll } from "./supabase";
+import { setLivePublished } from "@learn/lib/stories/live";
+import { fail, getSupabaseAdmin, isSupabaseConfigured, selectAll } from "./supabase";
 
 const BOOK_WITH_PAGES_COLUMNS = `${BOOK_COLUMNS},pages(${PAGE_COLUMNS})`;
 
@@ -156,3 +157,19 @@ const shelfBooksShared = unstable_cache(readShelfBooks, ["shelf-books"], {
  * what this returns: a throw and an empty array.
  */
 export const listShelfBooks = cache(async (): Promise<ShelfBook[]> => shelfBooksShared());
+
+/**
+ * Tells the stories index which books are published right now (see
+ * @learn/lib/stories/live). Uses the shelf listing, so it costs one query per
+ * LIBRARY_TTL_SECONDS at most. When the library cannot be read, or there is no
+ * database, the index keeps its recorded flags.
+ */
+export const syncPublishedBooks = cache(async (): Promise<void> => {
+  if (!isSupabaseConfigured()) return;
+  try {
+    const books = await listShelfBooks();
+    if (books.length > 0) setLivePublished(books.map((book) => book.id));
+  } catch (error) {
+    console.error("[data] could not read which books are published", error);
+  }
+});

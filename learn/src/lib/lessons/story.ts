@@ -15,6 +15,7 @@ import "server-only";
  */
 import type { ThemeId } from "@learn/lib/groups/types";
 import type { LanguageCode } from "@learn/lib/lang";
+import { isPublishedNow, livePublishedVersion } from "@learn/lib/stories/live";
 import { storiesFile } from "@learn/lib/stories/load";
 import type { StoriesFile } from "@learn/lib/stories/types";
 
@@ -97,7 +98,7 @@ export function bookEvidence(
     const page = file.pages[match.page];
     if (!page) continue;
     const book = file.books[page.bookId];
-    if (!book?.published) continue;
+    if (!book || !isPublishedNow(book.id, book.published)) continue;
     for (const hit of match.words) {
       if (!wanted.has(hit.word)) continue;
       const held = byBook.get(book.id) ?? { words: new Map<string, Set<string>>(), hits: 0 };
@@ -146,7 +147,7 @@ export function lessonStory(
   theme: ThemeId,
   targets: readonly string[],
 ): LessonStory | undefined {
-  const key = `${language}|${ui}|${theme}|${targets.join(",")}`;
+  const key = `${livePublishedVersion()}|${language}|${ui}|${theme}|${targets.join(",")}`;
   if (storyCache.has(key)) return storyCache.get(key) ?? undefined;
 
   const story = chooseStory(language, ui, theme, targets);

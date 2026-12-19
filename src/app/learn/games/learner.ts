@@ -7,7 +7,7 @@
  * coverage — the games do not rank books, so they do not pay for that.
  */
 import "server-only";
-import { getCurrentLearner, getWordStates } from "@learn/lib/data";
+import { getCurrentLearner, getWordStates, syncPublishedBooks } from "@learn/lib/data";
 import { isLanguageCode, type LanguageCode } from "@learn/lib/lang";
 import { DEFAULT_UI_LANGUAGE } from "@learn/components/lesson/labels";
 import type { Learner, WordState } from "@learn/lib/types";
@@ -28,7 +28,7 @@ export interface GamesLearner {
 
 /** Null when there is no usable learner; callers redirect to the chooser. */
 export async function loadGamesLearner(): Promise<GamesLearner | null> {
-  const learner = await getCurrentLearner();
+  const [learner] = await Promise.all([getCurrentLearner(), syncPublishedBooks()]);
   if (!learner) return null;
   return {
     learner,

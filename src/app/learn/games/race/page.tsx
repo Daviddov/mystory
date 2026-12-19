@@ -13,6 +13,7 @@ import { redirect } from "next/navigation";
 import GameFrame from "@learn/components/games/GameFrame";
 import PictureRace from "@learn/components/games/PictureRace";
 import { gameLabelsFor } from "@learn/components/games/labels";
+import { sentenceTranslits } from "@learn/lib/translit/sentence";
 import { uiLanguage } from "@learn/lib/ui-language";
 import { loadGamesLearner } from "../learner";
 import { loadSection } from "../section";
@@ -32,9 +33,14 @@ export default async function RacePage() {
 
   const section = await loadSection(context.learner, context.states);
 
+  const translits = sentenceTranslits(
+    section.raceItems.map((item) => item.text),
+    section.material.learning,
+  );
+
   return (
     <GameFrame id="race" status={section.statuses.race} uiLanguage={context.ui}>
-      <PictureRace items={section.raceItems} uiLanguage={context.ui} />
+      <PictureRace items={section.raceItems} translits={translits} uiLanguage={context.ui} />
     </GameFrame>
   );
 }

@@ -322,3 +322,18 @@
   justify-self: stretch;
   grid-template-columns: repeat(2, 1fr);
 }
+
+.translitToggle {
+  margin-block-end: 0.75rem;
+}
+
+/* A sentence with its speaker beside it (picture games). */
+.sentenceRow {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+.sentenceRow > :last-child {
+  flex: 1;
+  min-inline-size: 0;
+}

@@ -8,10 +8,9 @@
 import "server-only";
 import type { StudyPage, StudySegment, StudyToken } from "@learn/components/reader/study-types";
 import type { LanguageCode } from "@learn/lib/lang";
-import { meaningOf, wordMeaning } from "@learn/lib/meaning";
-import { CONSONANT_BY_CHAR, transliterateWord } from "@learn/lib/translit";
-import { FINAL_FORMS, GERESH } from "@learn/lib/translit/convention";
+import { meaningOf } from "@learn/lib/meaning";
 import { translitOf } from "@learn/lib/translit/of";
+import { arabicWordTranslit } from "@learn/lib/translit/sentence";
 import type { Book, Page, PageText } from "@learn/lib/types";
 import { alignSentence } from "./align";
 import { wordGlosses } from "@learn/lib/word-gloss";
@@ -49,32 +48,6 @@ function plainOf(word: string, language: StudyLanguage): string {
   return language === "ar" ? word.replace(ARABIC_MARKS, "") : word;
 }
 
-/**
- * Letters only, the way Judeo-Arabic has always been written: each Arabic
- * letter as its Hebrew counterpart from the convention table, no vowels. Used
- * when the page's Arabic carries too few vowel marks for the exact engine —
- * which is most of the library. A Hebrew reader sounds it out the way they read
- * unpointed Hebrew, and the card says it is approximate.
- */
-function lettersOnly(plain: string): string | undefined {
-  const letters = [...plain]
-    .map((ch) => {
-      const mapping = CONSONANT_BY_CHAR.get(ch);
-      if (!mapping) return "";
-      return mapping.geresh ? `${mapping.hebrew}${GERESH}` : mapping.hebrew;
-    })
-    .join("");
-  if (!letters) return undefined;
-  // The last real letter takes its final form (ן ם ך ף ץ), skipping a geresh.
-  const chars = [...letters];
-  for (let i = chars.length - 1; i >= 0; i -= 1) {
-    if (chars[i] === GERESH) continue;
-    chars[i] = FINAL_FORMS.get(chars[i]) ?? chars[i];
-    break;
-  }
-  return chars.join("");
-}
-
 function helpFor(
   word: string,
   plain: string,
@@ -82,22 +55,13 @@ function helpFor(
   help: LanguageCode,
 ): { translit?: string; approximate?: true; meaning?: string } {
   const key = language === "en" ? plain.toLowerCase() : plain;
-  const entry = wordMeaning(language, key);
   const out: { translit?: string; approximate?: true; meaning?: string } = {};
 
   if (language === "ar") {
-    // The engine first: it works off the marks actually on this word. The
-    // meaning table's transliteration is the dictionary form and is used only
-    // when the page's spelling carries too few vowels to read.
-    const fromEngine = transliterateWord(word);
-    const exact = fromEngine.status === "ok" && fromEngine.hebrew ? fromEngine.hebrew : entry?.translit;
-    if (exact) out.translit = exact;
-    else {
-      const approx = lettersOnly(plain);
-      if (approx) {
-        out.translit = approx;
-        out.approximate = true;
-      }
+    const reading = arabicWordTranslit(word);
+    if (reading) {
+      out.translit = reading.text;
+      if (reading.approximate) out.approximate = true;
     }
   }
 

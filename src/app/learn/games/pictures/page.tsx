@@ -19,6 +19,7 @@ import { redirect } from "next/navigation";
 import GameFrame from "@learn/components/games/GameFrame";
 import PictureMatch from "@learn/components/games/PictureMatch";
 import { gameLabelsFor } from "@learn/components/games/labels";
+import { sentenceTranslits } from "@learn/lib/translit/sentence";
 import { uiLanguage } from "@learn/lib/ui-language";
 import { loadGamesLearner } from "../learner";
 import { loadSection } from "../section";
@@ -38,9 +39,16 @@ export default async function PicturesPage() {
 
   const section = await loadSection(context.learner, context.states);
 
+  const translits = sentenceTranslits(
+    section.pictureRounds.flatMap((round) =>
+      round.kind === "picture" ? [round.item.text] : round.item.choices.map((choice) => choice.text),
+    ),
+    section.material.learning,
+  );
+
   return (
     <GameFrame id="pictures" status={section.statuses.pictures} uiLanguage={context.ui}>
-      <PictureMatch rounds={section.pictureRounds} uiLanguage={context.ui} />
+      <PictureMatch rounds={section.pictureRounds} translits={translits} uiLanguage={context.ui} />
     </GameFrame>
   );
 }

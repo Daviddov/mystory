@@ -31,23 +31,27 @@
  * A round keeps its own count and nothing else: no streak, no points, no goal.
  */
 import SayAloud from "@learn/components/learn/SayAloud";
-import Translit from "@learn/components/learn/Translit";
 import { useState } from "react";
 import { rulesFor, scriptOf } from "@learn/lib/lang";
 import type { LanguageCode } from "@learn/lib/lang";
+import type { SentenceTranslits } from "@learn/lib/translit/sentence";
 import learn from "@learn/components/learn/learn.module.css";
 import styles from "./games.module.css";
+import HearSentence from "./HearSentence";
 import { gameLabelsFor } from "./labels";
 import type { PictureRound } from "./pictures";
+import { SentenceReading, TranslitToggle } from "./SentenceReading";
 import type { PictureOption } from "./types";
 
 export interface PictureMatchProps {
   rounds: readonly PictureRound[];
+  /** Hebrew-letter readings by sentence, built on the server. */
+  translits: SentenceTranslits;
   /** The language the learner reads the app in. */
   uiLanguage: LanguageCode;
 }
 
-export default function PictureMatch({ rounds, uiLanguage }: PictureMatchProps) {
+export default function PictureMatch({ rounds, translits, uiLanguage }: PictureMatchProps) {
   const labels = gameLabelsFor(uiLanguage);
   const [index, setIndex] = useState(0);
   const [picked, setPicked] = useState<string | null>(null);
@@ -83,17 +87,27 @@ export default function PictureMatch({ rounds, uiLanguage }: PictureMatchProps) 
         {labels.questionOf(index + 1, rounds.length)}
       </p>
 
+      <TranslitToggle translits={translits} uiLanguage={uiLanguage} />
+
       <div className={learn.reviewCard}>
         {round.kind === "picture" ? (
           <>
-            <p
-              className={learn.sentence}
-              lang={round.item.lang}
-              dir={rulesFor(round.item.lang).dir}
-            >
-              {round.item.text}
-            </p>
-            <Translit text={round.item.text} language={round.item.lang} block />
+            <div className={styles.sentenceRow}>
+              <HearSentence
+                key={round.item.id}
+                text={round.item.text}
+                language={round.item.lang}
+                label={labels.listenPlay}
+              />
+              <p
+                className={learn.sentence}
+                lang={round.item.lang}
+                dir={rulesFor(round.item.lang).dir}
+              >
+                {round.item.text}
+              </p>
+            </div>
+            <SentenceReading text={round.item.text} translits={translits} uiLanguage={uiLanguage} />
             <p className={learn.sectionLede}>
               <SayAloud text={labels.whichPicture} language={uiLanguage} />
             </p>
@@ -136,7 +150,12 @@ export default function PictureMatch({ rounds, uiLanguage }: PictureMatchProps) 
                       ? styles.optionWrong
                       : "";
                 return (
-                  <li key={choice.text}>
+                  <li key={choice.text} className={styles.sentenceRow}>
+                    <HearSentence
+                      text={choice.text}
+                      language={round.item.lang}
+                      label={labels.listenPlay}
+                    />
                     <button
                       type="button"
                       className={`${styles.option} ${mark}`}
@@ -146,7 +165,11 @@ export default function PictureMatch({ rounds, uiLanguage }: PictureMatchProps) 
                       onClick={() => answer(choice.text, choice.correct)}
                     >
                       {choice.text}
-                      <Translit text={choice.text} language={round.item.lang} block />
+                      <SentenceReading
+                        text={choice.text}
+                        translits={translits}
+                        uiLanguage={uiLanguage}
+                      />
                       {answered && choice.correct && (
                         <span className={styles.optionMark}>{labels.theRightSentence}</span>
                       )}

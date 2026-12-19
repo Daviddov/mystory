@@ -21,19 +21,23 @@
  * before the next item.
  */
 import SayAloud from "@learn/components/learn/SayAloud";
-import Translit from "@learn/components/learn/Translit";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { rulesFor } from "@learn/lib/lang";
 import type { LanguageCode } from "@learn/lib/lang";
+import type { SentenceTranslits } from "@learn/lib/translit/sentence";
 import learn from "@learn/components/learn/learn.module.css";
 import styles from "./games.module.css";
+import HearSentence from "./HearSentence";
 import { gameLabelsFor } from "./labels";
 import { PictureButton } from "./PictureMatch";
+import { SentenceReading, TranslitToggle } from "./SentenceReading";
 import { RACE_SECONDS } from "./types";
 import type { PicturePickItem } from "./types";
 
 export interface PictureRaceProps {
   items: readonly PicturePickItem[];
+  /** Hebrew-letter readings by sentence, built on the server. */
+  translits: SentenceTranslits;
   /** The language the learner reads the app in. */
   uiLanguage: LanguageCode;
   /** Length of one round. Default RACE_SECONDS. */
@@ -47,6 +51,7 @@ const REVEAL_MS = 650;
 
 export default function PictureRace({
   items,
+  translits,
   uiLanguage,
   seconds = RACE_SECONDS,
 }: PictureRaceProps) {
@@ -156,11 +161,21 @@ export default function PictureRace({
         <SayAloud text={labels.howTo.race} language={uiLanguage} />
       </p>
 
+      <TranslitToggle translits={translits} uiLanguage={uiLanguage} />
+
       <div className={learn.reviewCard}>
-        <p className={learn.sentence} lang={item.lang} dir={rulesFor(item.lang).dir}>
-          {item.text}
-        </p>
-        <Translit text={item.text} language={item.lang} block />
+        <div className={styles.sentenceRow}>
+          <HearSentence
+            key={item.id}
+            text={item.text}
+            language={item.lang}
+            label={labels.listenPlay}
+          />
+          <p className={learn.sentence} lang={item.lang} dir={rulesFor(item.lang).dir}>
+            {item.text}
+          </p>
+        </div>
+        <SentenceReading text={item.text} translits={translits} uiLanguage={uiLanguage} />
         <ul className={styles.pictureGrid}>
           {item.options.map((option) => (
             <li key={option.id}>

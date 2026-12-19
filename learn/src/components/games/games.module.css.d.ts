@@ -9,6 +9,8 @@
  */
 declare const styles: {
   readonly hearCard: string;
+  readonly sentenceRow: string;
+  readonly translitToggle: string;
   readonly hearDone: string;
   readonly hearMeaning: string;
   readonly hearSpeaker: string;
